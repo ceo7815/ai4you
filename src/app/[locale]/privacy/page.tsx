@@ -3,7 +3,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/site";
-import { PageHero } from "@/components/r/page";
+import { PageHero, TalkButtons } from "@/components/r/page";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -23,12 +23,13 @@ export default async function PrivacyPage() {
   const t = await getTranslations();
   return (
     <>
-      <PageHero crumb={t("r.footer.privacy")} title={t("privacy.heading")} />
-      <section className="p-sec p-sec-tight">
-        <div className="r-wrap">
-          <p className="p-lead p-empty">{t("privacy.body")}</p>
-        </div>
-      </section>
+      <PageHero
+        crumb={t("r.footer.privacy")}
+        title={t("r.footer.privacy")}
+        eyebrow={<span className="e-note">{t("r.soon.label")}</span>}
+        actions={<TalkButtons />}
+      />
+      {/* Policy text comes from Thomas after legal review ([חסר]); nothing invented here. */}
     </>
   );
 }

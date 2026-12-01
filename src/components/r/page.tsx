@@ -2,141 +2,154 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
-import { serviceIcons, serviceSlugs } from "@/lib/services";
 import { whatsappHref } from "@/lib/whatsapp";
-import { LogoMark } from "./logo";
 import { Split } from "./split";
 
-/** Soft moving light behind a hero. Decorative. */
-export function Aurora() {
+export const pad = (n: number) => String(n).padStart(2, "0");
+
+export function ArrowIcon({ size = 16 }: { size?: number }) {
+  return <ArrowRight size={size} strokeWidth={1.6} className="e-ico" aria-hidden />;
+}
+
+/** 1px rule that draws in from the reading start when it scrolls into view. */
+export function Rule({ ink = false, className = "" }: { ink?: boolean; className?: string }) {
+  return <span aria-hidden data-inview className={`e-rule ${ink ? "e-rule-ink" : ""} ${className}`} />;
+}
+
+/** Numbered mono label, e.g. (03) */
+export function Label({ n, text }: { n: number | string; text?: string }) {
   return (
-    <div className="p-aurora" aria-hidden>
-      <i />
-      <i />
-      <i />
-    </div>
+    <p className="e-label" data-reveal>
+      <span className="e-num">{typeof n === "number" ? pad(n) : n}</span>
+      {text ? <span className="e-label-txt">{text}</span> : null}
+    </p>
   );
 }
 
-/** Glass core with the five service icons orbiting it. Decorative, language neutral. */
-export function Orbit({ id = "orb" }: { id?: string }) {
+/** Section shell: top rule that draws in, generous vertical rhythm. */
+export function Sec({
+  id,
+  labelledBy,
+  paper = false,
+  tight = false,
+  children,
+}: {
+  id?: string;
+  labelledBy?: string;
+  paper?: boolean;
+  tight?: boolean;
+  children: ReactNode;
+}) {
   return (
-    <div className="p-orbit" aria-hidden data-pointer-root>
-      <span className="p-orbit-ring" />
-      <span className="p-orbit-ring" />
-      <span className="p-orbit-ring" />
-      <span className="p-orbit-spin" data-depth="10">
-        {serviceSlugs.map((slug, i) => {
-          const Icon = serviceIcons[slug];
-          return (
-            <span key={slug} className="p-orbit-pos" style={{ ["--a" as string]: `${i * 72}deg` }}>
-              <span className="p-orbit-sat">
-                <Icon size={20} strokeWidth={1.8} />
-              </span>
-            </span>
-          );
-        })}
-      </span>
-      <span className="p-orbit-core" data-depth="-16">
-        <LogoMark id={id} className="p-orbit-mark" />
-      </span>
-    </div>
+    <section id={id} aria-labelledby={labelledBy} className={`e-sec ${paper ? "e-sec-paper" : ""} ${tight ? "e-sec-tight" : ""}`}>
+      <div className="r-wrap">
+        {paper ? null : <Rule />}
+        <div className="e-sec-body">{children}</div>
+      </div>
+    </section>
   );
 }
 
-/** Shared hero for every inner page: crumbs, word-split title, lead, optional actions and visual. */
+/** Section heading on the 12-col grid: label in the first quarter, title and sub after it. */
+export function SecHead({
+  id,
+  n,
+  title,
+  sub,
+  children,
+}: {
+  id: string;
+  n: number;
+  title: string;
+  sub?: string;
+  children?: ReactNode;
+}) {
+  return (
+    <header className="e-head">
+      <Label n={n} />
+      <div className="e-head-main">
+        <h2 id={id} className="e-h2" data-split>
+          <Split text={title} />
+        </h2>
+        {sub ? (
+          <p className="e-lead" data-reveal>
+            {sub}
+          </p>
+        ) : null}
+      </div>
+      {children ? <div className="e-head-aside" data-reveal>{children}</div> : null}
+    </header>
+  );
+}
+
+/** Shared hero for every inner page: crumbs + label row, big masked title, lead and actions on the grid. */
 export async function PageHero({
   crumb,
   title,
   lead,
   eyebrow,
   actions,
-  visual,
 }: {
   crumb: string;
   title: string;
   lead?: string;
   eyebrow?: ReactNode;
   actions?: ReactNode;
-  visual?: ReactNode;
 }) {
   const locale = await getLocale();
   const t = await getTranslations();
   return (
-    <section className="p-page-hero" aria-labelledby="h-page">
-      <Aurora />
-      <div className="r-wrap p-page-grid" data-has-visual={visual ? "true" : undefined}>
-        <div className="p-page-copy">
-          <nav className="p-crumbs p-load" aria-label="Breadcrumb">
+    <section className="e-phero" aria-labelledby="h-page">
+      <div className="r-wrap">
+        <div className="e-phero-top p-load">
+          <nav className="e-crumbs" aria-label="Breadcrumb">
             <Link href={`/${locale}`}>{t("r.nav.home")}</Link>
             <span aria-hidden>/</span>
             <span aria-current="page">{crumb}</span>
           </nav>
-          {eyebrow ? (
-            <p className="p-eyebrow p-load" style={{ ["--d" as string]: "80ms" }}>
-              <span className="p-ping" aria-hidden />
-              {eyebrow}
-            </p>
-          ) : null}
-          <h1 id="h-page" className="r-h1 p-page-title p-split-load">
-            <Split text={title} />
-          </h1>
-          {lead ? (
-            <p className="p-lead p-load" style={{ ["--d" as string]: "380ms" }}>
-              {lead}
-            </p>
-          ) : null}
-          {actions ? (
-            <div className="r-hero-btns p-load" style={{ ["--d" as string]: "520ms" }}>
-              {actions}
-            </div>
-          ) : null}
+          {eyebrow ? <p className="e-mono">{eyebrow}</p> : null}
         </div>
-        {visual ? (
-          <div className="p-page-visual p-load" style={{ ["--d" as string]: "200ms" }}>
-            {visual}
+        <h1 id="h-page" className="e-title p-split-load">
+          <Split text={title} />
+        </h1>
+        {lead || actions ? (
+          <div className="e-phero-foot">
+            {lead ? (
+              <p className="e-lead p-load" style={{ ["--d" as string]: "420ms" }}>
+                {lead}
+              </p>
+            ) : null}
+            {actions ? (
+              <div className="e-actions p-load" style={{ ["--d" as string]: "560ms" }}>
+                {actions}
+              </div>
+            ) : null}
           </div>
         ) : null}
+        <span aria-hidden className="e-rule e-rule-ink e-rule-load e-phero-rule" />
       </div>
     </section>
   );
 }
 
-/** Section heading with the word-split reveal. */
-export function SecHead({ id, title, sub, children }: { id: string; title: string; sub?: string; children?: ReactNode }) {
-  return (
-    <div className="r-split-head p-sec-head">
-      <h2 id={id} className="r-h2" data-split>
-        <Split text={title} />
-      </h2>
-      {sub ? (
-        <p className="r-split-sub" data-reveal>
-          {sub}
-        </p>
-      ) : null}
-      {children}
-    </div>
-  );
-}
-
-export function ArrowIcon({ size = 16 }: { size?: number }) {
-  return <ArrowRight size={size} className="r-btn-ico rtl:-scale-x-100" aria-hidden />;
-}
-
-/** Primary + WhatsApp pair used across pages. */
-export async function TalkButtons({ toForm = false }: { toForm?: boolean }) {
+/** Primary (solid) + WhatsApp (underlined text link). */
+export async function TalkButtons({ toForm = false, inverse = false }: { toForm?: boolean; inverse?: boolean }) {
   const locale = await getLocale();
   const t = await getTranslations();
   return (
     <>
-      <span className="p-pulse">
-        <Link href={toForm ? "#contact-form" : `/${locale}/contact`} className="r-btn r-btn-primary">
-          <span>{t("cta.letsTalk")}</span> <ArrowIcon />
-        </Link>
-      </span>
-      <a href={whatsappHref(t("whatsapp.prefill"))} className="r-btn r-btn-glass" target="_blank" rel="noopener noreferrer">
+      <Link href={toForm ? "#contact-form" : `/${locale}/contact`} className="e-btn">
+        <span>{t("cta.letsTalk")}</span>
+        <ArrowIcon />
+      </Link>
+      <a
+        href={whatsappHref(t("whatsapp.prefill"))}
+        className={`e-link ${inverse ? "e-link-inv" : ""}`}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         <WhatsAppGlyph />
-        {t("cta.whatsapp")}
+        <span>{t("cta.whatsapp")}</span>
       </a>
     </>
   );
@@ -150,22 +163,21 @@ export function WhatsAppGlyph() {
   );
 }
 
-/** Closing call to action: glass band with a slowly turning light border. */
-export async function CtaBand({ heading, line, toForm = false }: { heading: string; line: string; toForm?: boolean }) {
+/** Closing call to action: near-black band, big type, one solid button and one text link. */
+export async function CtaBand({ heading, line, toForm = false, id = "talk" }: { heading: string; line: string; toForm?: boolean; id?: string }) {
   return (
-    <section className="r-talk-wrap p-cta-sec" aria-labelledby="h-cta">
+    <section id={id} className="e-cta" aria-labelledby={`h-${id}`}>
       <div className="r-wrap">
-        <div className="r-talk p-talk" data-reveal>
-          <span className="p-talk-ring" aria-hidden />
-          <span className="p-talk-orb" aria-hidden />
-          <div>
-            <h2 id="h-cta" className="r-h2" data-split>
-              <Split text={heading} />
-            </h2>
-            <p>{line}</p>
-          </div>
-          <div className="r-talk-btns">
-            <TalkButtons toForm={toForm} />
+        <p className="e-label" data-reveal>
+          <span className="e-num">AI4U</span>
+        </p>
+        <h2 id={`h-${id}`} className="e-cta-title" data-split>
+          <Split text={heading} />
+        </h2>
+        <div className="e-cta-foot" data-reveal>
+          <p>{line}</p>
+          <div className="e-actions">
+            <TalkButtons toForm={toForm} inverse />
           </div>
         </div>
       </div>

@@ -5,7 +5,8 @@ import { getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/site";
 import { isServiceSlug, serviceSlugs } from "@/lib/services";
-import { PageHero } from "@/components/r/page";
+import Link from "next/link";
+import { ArrowIcon, PageHero, Sec, SecHead, pad } from "@/components/r/page";
 
 type Props = { params: Promise<{ locale: string; category: string }> };
 
@@ -27,15 +28,45 @@ export default async function BlogCategoryPage({ params }: Props) {
 
   return (
     <>
-      <PageHero crumb={t("nav.blog")} title={t(`services.${category}.name`)} />
-      <section className="p-sec p-sec-tight">
-        <div className="r-wrap">
-          <p className="p-lead p-empty">{t("blog.empty")}</p>
-          <p className="r-page-back">
-            <a href={`/${locale}/blog`}>{t("nav.blog")}</a>
-          </p>
-        </div>
-      </section>
+      <PageHero
+        crumb={t("nav.blog")}
+        title={t(`services.${category}.name`)}
+        lead={t("r.soon.blog")}
+        eyebrow={<span className="e-note">{t("r.soon.label")}</span>}
+        actions={
+          <>
+            <Link href={`/${locale}/services/${category}`} className="e-btn">
+              <span>{t("cta.details")}</span>
+              <ArrowIcon />
+            </Link>
+            <Link href={`/${locale}/blog`} className="e-link">
+              <span>{t("nav.blog")}</span>
+              <ArrowIcon />
+            </Link>
+          </>
+        }
+      />
+      <Sec labelledBy="h-more" tight>
+        <SecHead id="h-more" n={1} title={t("r.soon.topics")} />
+        <ol className="e-rows e-rows-sm" data-stagger>
+          {serviceSlugs
+            .filter((s) => s !== category)
+            .map((slug, i) => (
+              <li key={slug} data-reveal>
+                <Link href={`/${locale}/blog/category/${slug}`} className="e-row">
+                  <span className="e-row-num">{pad(i + 1)}</span>
+                  <span className="e-row-name" dir="ltr">
+                    {t(`services.${slug}.name`)}
+                  </span>
+                  <span className="e-row-text">{t(`r.services.lines.${slug}`)}</span>
+                  <span className="e-row-arrow">
+                    <ArrowIcon size={20} />
+                  </span>
+                </Link>
+              </li>
+            ))}
+        </ol>
+      </Sec>
     </>
   );
 }

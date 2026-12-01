@@ -4,7 +4,8 @@ import { getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/site";
 import { serviceSlugs } from "@/lib/services";
-import { PageHero } from "@/components/r/page";
+import Link from "next/link";
+import { ArrowIcon, CtaBand, PageHero, Sec, SecHead, pad } from "@/components/r/page";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -23,21 +24,32 @@ export default async function BlogPage({ params }: Props) {
 
   return (
     <>
-      <PageHero crumb={t("nav.blog")} title={t("blog.heading")} />
-      <section className="p-sec p-sec-tight">
-        <div className="r-wrap">
-          <ul className="p-chips" data-stagger>
-            {serviceSlugs.map((slug) => (
-              <li key={slug} data-reveal>
-                <a href={`/${locale}/blog/category/${slug}`} dir="ltr" className="p-chip" data-magnetic>
+      <PageHero
+        crumb={t("nav.blog")}
+        title={t("blog.heading")}
+        lead={t("r.soon.blog")}
+        eyebrow={<span className="e-note">{t("r.soon.label")}</span>}
+      />
+      <Sec labelledBy="h-topics" tight>
+        <SecHead id="h-topics" n={1} title={t("r.soon.topics")} />
+        <ol className="e-rows" data-stagger>
+          {serviceSlugs.map((slug, i) => (
+            <li key={slug} data-reveal>
+              <Link href={`/${locale}/blog/category/${slug}`} className="e-row">
+                <span className="e-row-num">{pad(i + 1)}</span>
+                <span className="e-row-name" dir="ltr">
                   {t(`services.${slug}.name`)}
-                </a>
-              </li>
-            ))}
-          </ul>
-          <p className="p-lead p-empty">{t("blog.empty")}</p>
-        </div>
-      </section>
+                </span>
+                <span className="e-row-text">{t(`r.services.lines.${slug}`)}</span>
+                <span className="e-row-arrow">
+                  <ArrowIcon size={22} />
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </Sec>
+      <CtaBand heading={t("r.cta.title")} line={t("r.cta.sub")} />
     </>
   );
 }

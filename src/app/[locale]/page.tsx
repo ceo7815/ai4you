@@ -1,12 +1,22 @@
 import type { Metadata } from "next";
-import { ArrowRight } from "lucide-react";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor, siteUrl } from "@/lib/site";
 import { serviceSlugs } from "@/lib/services";
-import { HeroVisual } from "@/components/r/hero-visual";
-import { CasesSection, HowSection, InsightsSection, Marquee, ServicesSection, TalkBand } from "@/components/r/home";
+import {
+  CasesSection,
+  CompareSection,
+  ControlSection,
+  ExperienceSection,
+  FaqSection,
+  HowSection,
+  InsightsSection,
+  LastingSection,
+  OwnershipSection,
+  ServicesSection,
+} from "@/components/r/home";
+import { ArrowIcon, CtaBand, pad } from "@/components/r/page";
 import { Split } from "@/components/r/split";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -32,44 +42,51 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function HomePage() {
   const t = await getTranslations();
-  const labels = Object.fromEntries(serviceSlugs.map((s) => [s, t(`services.${s}.name`)]));
+  const faq = t.raw("home.faq") as { q: string; a: string }[];
 
   return (
     <>
-      <section data-hero className="r-hero p-hero" aria-labelledby="h-hero">
-        <div className="p-aurora" aria-hidden>
-          <i />
-          <i />
-          <i />
-        </div>
-        <HeroVisual labels={labels} caption={t("r.hero.tiles")} />
-        <div className="r-wrap r-hero-grid">
-          <div className="r-hero-copy">
-            <h1 id="h-hero" className="r-h1 p-split-load">
-              <Split text={t("r.hero.title")} />
-            </h1>
-            <p className="r-hero-sub p-load" style={{ ["--d" as string]: "380ms" }}>
+      <section data-hero className="e-hero" aria-labelledby="h-hero">
+        <div className="r-wrap">
+          <ol className="e-hero-meta e-mono p-load" aria-label={t("r.hero.tiles")}>
+            {serviceSlugs.map((s, i) => (
+              <li key={s}>
+                <span>{pad(i + 1)}</span>
+                <span dir="ltr">{t(`services.${s}.name`)}</span>
+              </li>
+            ))}
+          </ol>
+          <h1 id="h-hero" className="e-display p-split-load">
+            <Split text={t("r.hero.title")} />
+          </h1>
+          <div className="e-hero-foot">
+            <p className="e-lead p-load" style={{ ["--d" as string]: "520ms" }}>
               {t("r.hero.sub")}
             </p>
-            <div className="r-hero-btns p-load" style={{ ["--d" as string]: "520ms" }}>
-              <span className="p-pulse">
-                <a href="#talk" className="r-btn r-btn-primary">
-                  <span>{t("r.hero.talk")}</span> <ArrowRight size={16} className="r-btn-ico rtl:-scale-x-100" aria-hidden />
-                </a>
-              </span>
-              <a href="#services" className="r-btn r-btn-glass">
-                {t("r.hero.explore")}
+            <div className="e-actions p-load" style={{ ["--d" as string]: "640ms" }}>
+              <a href="#talk" className="e-btn">
+                <span>{t("r.hero.talk")}</span>
+                <ArrowIcon />
+              </a>
+              <a href="#services" className="e-link">
+                <span>{t("r.hero.explore")}</span>
+                <ArrowIcon />
               </a>
             </div>
           </div>
         </div>
       </section>
-      <Marquee items={serviceSlugs.map((s) => labels[s] ?? s)} />
-      <ServicesSection />
-      <HowSection />
-      <CasesSection />
-      <InsightsSection />
-      <TalkBand />
+      <ServicesSection n={1} />
+      <ExperienceSection n={2} />
+      <CompareSection n={3} />
+      <HowSection n={4} />
+      <ControlSection n={5} />
+      <CasesSection n={6} />
+      <LastingSection n={7} />
+      <OwnershipSection n={8} />
+      <InsightsSection n={9} />
+      <FaqSection n={10} title={t("r.faq.title")} items={faq} />
+      <CtaBand heading={t("r.cta.title")} line={t("r.cta.sub")} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

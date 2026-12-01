@@ -3,7 +3,8 @@ import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/site";
-import { CtaBand, Orbit, PageHero, SecHead } from "@/components/r/page";
+import { CtaBand, PageHero, Sec, SecHead, pad } from "@/components/r/page";
+import { ControlSection, LastingSection } from "@/components/r/home";
 
 type Step = { title: string; text: string };
 type Props = { params: Promise<{ locale: string }> };
@@ -24,53 +25,33 @@ export default async function HowWeWorkPage({ params }: Props) {
 
   return (
     <>
-      <PageHero crumb={t("nav.howWeWork")} title={t("howWeWork.heading")} lead={t("howWeWork.line")} visual={<Orbit id="how-orb" />} />
-
-      <section data-scrub-root className="p-sec" aria-labelledby="h-practice">
-        <div className="r-wrap">
-          <SecHead id="h-practice" title={t("howWeWork.practiceTitle")} />
-          <div className="p-tl">
-            <span className="p-tl-line" aria-hidden>
-              <span data-progress data-scrub data-axis="y" />
-            </span>
-            <ol className="p-tl-list" data-stagger>
-              {steps.map((step, i) => (
-                <li key={step.title} data-reveal className="p-tl-item">
-                  <span className="p-tl-node" aria-hidden>
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <article className="p-gcard p-card" data-tilt>
-                    <span className="p-spot" aria-hidden />
-                    <h3>{step.title}</h3>
-                    <p>{step.text}</p>
-                  </article>
-                </li>
-              ))}
-            </ol>
-          </div>
-        </div>
-      </section>
-
-      <section className="p-sec p-sec-tint" aria-labelledby="h-values">
-        <div className="r-wrap">
-          <SecHead id="h-values" title={t("howWeWork.valuesTitle")} />
-          <ul className="p-grid p-grid-2" data-stagger>
-            {values.map((value, i) => (
-              <li key={value.title} data-reveal>
-                <article className="p-gcard p-card" data-tilt>
-                  <span className="p-spot" aria-hidden />
-                  <span className="p-gcard-num" aria-hidden>
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <h3>{value.title}</h3>
-                  <p>{value.text}</p>
-                </article>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
+      <PageHero crumb={t("nav.howWeWork")} title={t("howWeWork.heading")} lead={t("howWeWork.line")} />
+      <Sec labelledBy="h-practice">
+        <SecHead id="h-practice" n={1} title={t("howWeWork.practiceTitle")} />
+        <ol className="e-cols" data-cols="3" data-stagger>
+          {steps.map((step, i) => (
+            <li key={step.title} data-reveal>
+              <span className="e-col-big">{pad(i + 1)}</span>
+              <h3 className="e-h3">{step.title}</h3>
+              <p className="e-body">{step.text}</p>
+            </li>
+          ))}
+        </ol>
+      </Sec>
+      <Sec labelledBy="h-values" paper>
+        <SecHead id="h-values" n={2} title={t("howWeWork.valuesTitle")} />
+        <ul className="e-cols" data-cols="4" data-stagger>
+          {values.map((value, i) => (
+            <li key={value.title} data-reveal>
+              <span className="e-col-n">{pad(i + 1)}</span>
+              <h3 className="e-h3">{value.title}</h3>
+              <p className="e-body">{value.text}</p>
+            </li>
+          ))}
+        </ul>
+      </Sec>
+      <ControlSection n={3} />
+      <LastingSection n={4} />
       <CtaBand heading={t("howWeWork.ctaHeading")} line={t("howWeWork.ctaLine")} />
     </>
   );
