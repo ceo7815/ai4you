@@ -6,8 +6,8 @@ import { usePathname } from "next/navigation";
 const DESKTOP = "(min-width: 64rem) and (prefers-reduced-motion: no-preference)";
 
 /**
- * 3.7 / 4.6: GSAP + ScrollTrigger scrub and Lenis run on desktop only, loaded on demand.
- * Phone and reduced motion never download them.
+ * 3.7 / 4.6: GSAP + ScrollTrigger scrub runs on desktop only, loaded on demand.
+ * Native scroll only (no smooth-scroll library). Phone and reduced motion never download GSAP.
  */
 export function DesktopMotion() {
   const pathname = usePathname();
@@ -18,19 +18,9 @@ export function DesktopMotion() {
     let cleanup: (() => void) | undefined;
 
     const start = async () => {
-      const [{ gsap }, { ScrollTrigger }, { default: Lenis }] = await Promise.all([
-        import("gsap"),
-        import("gsap/ScrollTrigger"),
-        import("lenis"),
-      ]);
+      const [{ gsap }, { ScrollTrigger }] = await Promise.all([import("gsap"), import("gsap/ScrollTrigger")]);
       if (disposed) return;
       gsap.registerPlugin(ScrollTrigger);
-
-      const lenis = new Lenis({ lerp: 0.11, anchors: { offset: -88 } });
-      lenis.on("scroll", ScrollTrigger.update);
-      const tick = (time: number) => lenis.raf(time * 1000);
-      gsap.ticker.add(tick);
-      gsap.ticker.lagSmoothing(0);
 
       const mm = gsap.matchMedia();
       mm.add(DESKTOP, () => {
@@ -84,7 +74,7 @@ export function DesktopMotion() {
             onComplete: () => title.classList.add("is-lit"),
           });
         }
-        gsap.from("[data-hero-aside] > li", {
+        if (document.querySelector("[data-hero-aside] > li")) gsap.from("[data-hero-aside] > li", {
           y: 22,
           autoAlpha: 0,
           stagger: 0.09,
@@ -107,8 +97,6 @@ export function DesktopMotion() {
 
       cleanup = () => {
         mm.revert();
-        gsap.ticker.remove(tick);
-        lenis.destroy();
       };
     };
 

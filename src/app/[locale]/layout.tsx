@@ -1,5 +1,6 @@
 import "@/styles/globals.css";
 import "@/styles/redesign.css";
+import "@/styles/premium.css";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
@@ -13,10 +14,10 @@ import { Footer } from "@/components/r/footer";
 import { RevealObserver } from "@/components/motion/reveal-observer";
 import { DesktopMotion } from "@/components/motion/desktop-motion";
 
-/** 3.10: preload only the heading face of the active locale. */
-const headingFont: Record<Locale, string> = {
-  en: "/fonts/geist-latin.woff2",
-  ar: "/fonts/plex-arabic-arabic-600.woff2",
+/** 3.10: preload only the faces the first screen paints in the active locale (body + display heading), so headings do not reflow (CLS). */
+const headingFont: Record<Locale, string[]> = {
+  en: ["/fonts/geist-latin.woff2", "/fonts/schibsted-grotesk-latin.woff2"],
+  ar: ["/fonts/plex-arabic-arabic-600.woff2", "/fonts/plex-arabic-latin-600.woff2"],
 };
 
 type Props = { children: ReactNode; params: Promise<{ locale: string }> };
@@ -53,7 +54,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
 
-  preload(headingFont[locale], { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
+  for (const href of headingFont[locale]) preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
   const t = await getTranslations({ locale });
 
   return (

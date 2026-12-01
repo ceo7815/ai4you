@@ -782,6 +782,14 @@
     "pages": {
       "casesTitle": "Case Studies",
       "insightsTitle": "Insights"
+    },
+    "faq": {
+      "title": "Frequently asked questions"
+    },
+    "soon": {
+      "label": "Coming soon",
+      "blog": "The first articles are being written. These are the topics we will cover.",
+      "topics": "Topics"
     }
   }
 }

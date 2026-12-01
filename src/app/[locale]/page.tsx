@@ -6,7 +6,21 @@ import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor, siteUrl } from "@/lib/site";
 import { serviceSlugs } from "@/lib/services";
 import { HeroVisual } from "@/components/r/hero-visual";
-import { CasesSection, HowSection, InsightsSection, ServicesSection, TalkBand } from "@/components/r/home";
+import {
+  CasesSection,
+  CompareSection,
+  ControlSection,
+  ExperienceSection,
+  FaqSection,
+  HowSection,
+  InsightsSection,
+  LastingSection,
+  Marquee,
+  OwnershipSection,
+  ServicesSection,
+  TalkBand,
+} from "@/components/r/home";
+import { Split } from "@/components/r/split";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -35,29 +49,43 @@ export default async function HomePage() {
 
   return (
     <>
-      <section data-hero className="r-hero" aria-labelledby="h-hero">
+      <section data-hero className="r-hero p-hero" aria-labelledby="h-hero">
+        <div className="p-aurora" aria-hidden>
+          <i />
+          <i />
+          <i />
+        </div>
+        <HeroVisual labels={labels} caption={t("r.hero.tiles")} />
         <div className="r-wrap r-hero-grid">
           <div className="r-hero-copy">
-            <h1 id="h-hero" className="r-h1">
-              {t("r.hero.title")}
+            <h1 id="h-hero" className="r-h1 p-split-load">
+              <Split text={t("r.hero.title")} />
             </h1>
-            <p className="r-hero-sub">{t("r.hero.sub")}</p>
-            <div className="r-hero-btns">
+            <p className="r-hero-sub p-load" style={{ ["--d" as string]: "380ms" }}>
+              {t("r.hero.sub")}
+            </p>
+            <div className="r-hero-btns p-load" style={{ ["--d" as string]: "520ms" }}>
               <a href="#talk" className="r-btn r-btn-primary">
-                {t("r.hero.talk")} <ArrowRight size={16} className="rtl:-scale-x-100" aria-hidden />
+                <span>{t("r.hero.talk")}</span> <ArrowRight size={16} className="r-btn-ico rtl:-scale-x-100" aria-hidden />
               </a>
               <a href="#services" className="r-btn r-btn-glass">
                 {t("r.hero.explore")}
               </a>
             </div>
           </div>
-          <HeroVisual labels={labels} caption={t("r.hero.tiles")} />
         </div>
       </section>
+      <Marquee items={serviceSlugs.map((s) => labels[s] ?? s)} />
       <ServicesSection />
+      <ExperienceSection />
+      <CompareSection />
       <HowSection />
+      <ControlSection />
       <CasesSection />
+      <LastingSection />
+      <OwnershipSection />
       <InsightsSection />
+      <FaqSection title={t("r.faq.title")} items={t.raw("home.faq") as { q: string; a: string }[]} tint />
       <TalkBand />
       <script
         type="application/ld+json"

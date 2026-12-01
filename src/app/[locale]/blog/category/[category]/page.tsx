@@ -5,6 +5,8 @@ import { getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/site";
 import { isServiceSlug, serviceSlugs } from "@/lib/services";
+import Link from "next/link";
+import { ArrowIcon, PageHero, SecHead } from "@/components/r/page";
 
 type Props = { params: Promise<{ locale: string; category: string }> };
 
@@ -25,14 +27,39 @@ export default async function BlogCategoryPage({ params }: Props) {
   const t = await getTranslations();
 
   return (
-    <section className="container-site pt-30 pb-20 lg:pt-40">
-      <p className="type-label text-accent-700">
-        <a href={`/${locale}/blog`}>{t("nav.blog")}</a>
-      </p>
-      <h1 dir="ltr" className="type-h1 mt-4 text-start text-ink rtl:text-end">
-        {t(`services.${category}.name`)}
-      </h1>
-      <p className="mt-8 max-w-text text-lg text-muted">{t("blog.empty")}</p>
-    </section>
+    <>
+      <PageHero
+        crumb={t("nav.blog")}
+        title={t(`services.${category}.name`)}
+        lead={t("r.soon.blog")}
+        eyebrow={t("r.soon.label")}
+        actions={
+          <>
+            <Link href={`/${locale}/services/${category}`} className="r-btn r-btn-primary">
+              <span>{t("cta.details")}</span> <ArrowIcon />
+            </Link>
+            <Link href={`/${locale}/blog`} className="r-btn r-btn-glass">
+              {t("nav.blog")}
+            </Link>
+          </>
+        }
+      />
+      <section className="p-sec p-sec-tight" aria-labelledby="h-more">
+        <div className="r-wrap">
+          <SecHead id="h-more" title={t("r.soon.topics")} />
+          <ul className="p-chips" data-stagger>
+            {serviceSlugs
+              .filter((s) => s !== category)
+              .map((slug) => (
+                <li key={slug} data-reveal>
+                  <Link href={`/${locale}/blog/category/${slug}`} dir="ltr" className="p-chip">
+                    {t(`services.${slug}.name`)}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+      </section>
+    </>
   );
 }

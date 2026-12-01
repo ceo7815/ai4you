@@ -2,15 +2,15 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { routing, type Locale } from "@/i18n/routing";
+import { routing } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/site";
 import { isServiceSlug, serviceIcons, serviceSlugs, type ServiceSlug } from "@/lib/services";
-import { ServiceStage } from "@/components/home/service-stage";
-import { whatsappHref } from "@/lib/whatsapp";
-import { buttonClasses, WhatsAppButton } from "@/components/ui/button";
-import { Accordion } from "@/components/ui/accordion";
-import { CtaPanel } from "@/components/ui/cta-panel";
+import { cardImg, imgProps } from "@/lib/redesign";
 import { Steps } from "@/components/ui/steps";
+import Link from "next/link";
+import { ArrowIcon, CtaBand, PageHero, SecHead, TalkButtons } from "@/components/r/page";
+import { FaqSection } from "@/components/r/home";
+import { Split } from "@/components/r/split";
 
 type Example = { field: string; quote: string; answer: string };
 type Step = { title: string; text: string };
@@ -40,88 +40,124 @@ export default async function ServicePage({ params }: Props) {
   const t = await getTranslations();
   const key = `servicePage.items.${slug as ServiceSlug}` as const;
   const Icon = serviceIcons[slug];
+  const name = t(`services.${slug}.name`);
   const examples = t.raw(`${key}.examples`) as Example[];
   const steps = t.raw(`${key}.steps`) as Step[];
   const faq = t.raw(`${key}.faq`) as Faq[];
 
   return (
     <>
-      <section className="relative overflow-hidden">
-        <div className="container-site relative grid items-center gap-10 pt-30 pb-14 lg:grid-cols-2 lg:gap-16 lg:pt-40 lg:pb-20">
-          <div>
-            <p className="type-label inline-flex items-center gap-2 text-accent-700">
-              <span className="grid size-8 place-items-center rounded-full bg-accent-50">
-                <Icon aria-hidden className="size-4" />
-              </span>
-              <span dir="ltr">{t(`services.${slug}.name`)}</span>
-            </p>
-            <h1 className="type-h1 hero-in mt-5 text-ink">{t(`services.${slug}.line`)}</h1>
-            <div className="hero-in mt-8 flex flex-col gap-3 sm:flex-row" style={{ ["--d" as string]: "0.12s" }}>
-              <a href={`/${locale}/contact`} className={buttonClasses({ size: "hero", block: true })}>
-                {t("cta.letsTalk")}
-              </a>
-              <WhatsAppButton href={whatsappHref(t("whatsapp.prefill"))} size="hero" block>
-                {t("cta.whatsapp")}
-              </WhatsAppButton>
+      <PageHero
+        crumb={name}
+        eyebrow={
+          <>
+            <Icon size={15} strokeWidth={2} aria-hidden />
+            <span dir="ltr">{name}</span>
+          </>
+        }
+        title={t(`services.${slug}.line`)}
+        actions={<TalkButtons />}
+        visual={
+          <div className="p-frame" data-pointer-root>
+            <div className="p-frame-img" data-depth="-12">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                alt=""
+                {...imgProps(cardImg[slug], "(min-width: 960px) 40vw, 92vw")}
+                fetchPriority="high"
+                decoding="async"
+              />
             </div>
+            <span className="p-frame-chip" data-depth="14">
+              <span className="p-gcard-icon">
+                <Icon size={20} strokeWidth={1.8} aria-hidden />
+              </span>
+              <span dir="ltr">{name}</span>
+            </span>
+            <span className="p-frame-dot" aria-hidden data-depth="22" />
           </div>
-          <ServiceStage slug={slug} />
-        </div>
-      </section>
+        }
+      />
 
-      <section className="section-y bg-sand">
-        <div className="container-site max-w-none">
-          <div className="mx-auto max-w-text">
-            <h2 data-reveal className="type-label text-accent-700">
-              {t("servicePage.problem")}
-            </h2>
-            <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-4 text-xl text-ink lg:text-2xl">
-              {t(`${key}.problem`)}
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="section-y bg-paper">
-        <div className="container-site grid gap-8 lg:grid-cols-12 lg:gap-16">
-          <h2 data-reveal className="type-h2 text-ink lg:col-span-5">
-            {t("servicePage.build")}
+      <section className="p-sec p-sec-tint" aria-labelledby="h-problem">
+        <div className="r-wrap p-statement">
+          <h2 id="h-problem" className="p-label" data-reveal>
+            <span className="p-ping" aria-hidden />
+            {t("servicePage.problem")}
           </h2>
-          <p data-reveal style={{ ["--i" as string]: 1 }} className="text-lg text-muted lg:col-span-7">
-            {t(`${key}.build`)}
+          <p className="p-statement-text" data-split>
+            <Split text={t(`${key}.problem`)} />
           </p>
         </div>
       </section>
 
-      <section className="section-y bg-sand">
-        <div className="container-site">
-          <ul className="grid gap-4 lg:grid-cols-2">
-            {examples.map((ex, i) => (
-              <li key={ex.field} data-reveal style={{ ["--i" as string]: i }} className="rounded-3xl border border-line bg-paper p-6 lg:p-8">
-                <p className="type-label text-accent-700">{ex.field}</p>
-                <blockquote className="mt-4 text-lg font-medium text-ink">“{ex.quote}”</blockquote>
-                <p className="mt-4 text-[0.9375rem] text-muted">{ex.answer}</p>
+      <section className="p-sec" aria-labelledby="h-build">
+        <div className="r-wrap p-build">
+          <h2 id="h-build" className="r-h2" data-split>
+            <Split text={t("servicePage.build")} />
+          </h2>
+          <div className="p-gcard p-build-card" data-reveal>
+            <span className="p-gcard-icon">
+              <Icon size={22} strokeWidth={1.8} aria-hidden />
+            </span>
+            <p>{t(`${key}.build`)}</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="p-sec p-sec-tint">
+        <div className="r-wrap">
+          <ul className="p-grid p-grid-2" data-stagger>
+            {examples.map((ex) => (
+              <li key={ex.field} data-reveal>
+                <article className="p-gcard p-quote p-card" data-tilt>
+                  <span className="p-spot" aria-hidden />
+                  <p className="p-label">{ex.field}</p>
+                  <blockquote>“{ex.quote}”</blockquote>
+                  <p>{ex.answer}</p>
+                </article>
               </li>
             ))}
           </ul>
         </div>
       </section>
 
-      <section className="section-y bg-paper">
-        <div className="container-site">
+      <section className="p-sec">
+        <div className="r-wrap">
           <Steps steps={steps} />
         </div>
       </section>
 
-      <section className="section-y bg-sand">
-        <div className="container-site">
-          <div className="mx-auto max-w-narrow">
-            <Accordion items={faq} defaultOpen={0} />
-          </div>
+      <FaqSection title={t("r.faq.title")} items={faq} tint />
+
+      <section className="p-sec" aria-labelledby="h-more">
+        <div className="r-wrap">
+          <SecHead id="h-more" title={t("r.services.title")} />
+          <ul className="p-grid p-grid-4" data-stagger>
+            {serviceSlugs
+              .filter((s) => s !== slug)
+              .map((s) => {
+                const SIcon = serviceIcons[s];
+                return (
+                  <li key={s} data-reveal>
+                    <Link href={`/${locale}/services/${s}`} className="p-gcard p-card" data-tilt>
+                      <span className="p-gcard-icon">
+                        <SIcon size={22} strokeWidth={1.8} aria-hidden />
+                      </span>
+                      <h3 dir="ltr">{t(`services.${s}.name`)}</h3>
+                      <p className="p-topic-line">{t(`r.services.lines.${s}`)}</p>
+                      <span className="p-gcard-link">
+                        {t("cta.details")} <ArrowIcon size={15} />
+                      </span>
+                    </Link>
+                  </li>
+                );
+              })}
+          </ul>
         </div>
       </section>
 
-      <CtaPanel heading={t(`${key}.ctaHeading`)} line={t(`${key}.ctaLine`)} />
+      <CtaBand heading={t(`${key}.ctaHeading`)} line={t(`${key}.ctaLine`)} />
     </>
   );
 }

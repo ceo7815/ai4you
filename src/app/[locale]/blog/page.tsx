@@ -3,7 +3,9 @@ import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/site";
-import { serviceSlugs } from "@/lib/services";
+import Link from "next/link";
+import { serviceIcons, serviceSlugs } from "@/lib/services";
+import { ArrowIcon, CtaBand, PageHero, SecHead } from "@/components/r/page";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -21,24 +23,33 @@ export default async function BlogPage({ params }: Props) {
   const t = await getTranslations();
 
   return (
-    <section className="container-site pt-30 pb-20 lg:pt-40">
-      <h1 data-reveal className="type-h1 text-ink">
-        {t("blog.heading")}
-      </h1>
-      <ul className="mt-8 flex gap-2 overflow-x-auto scroll-row pb-2">
-        {serviceSlugs.map((slug) => (
-          <li key={slug} className="shrink-0">
-            <a
-              href={`/${locale}/blog/category/${slug}`}
-              dir="ltr"
-              className="inline-flex min-h-11 items-center rounded-full border border-line-strong px-4 text-sm font-medium text-muted transition-colors hover:border-accent-500 hover:text-accent-700"
-            >
-              {t(`services.${slug}.name`)}
-            </a>
-          </li>
-        ))}
-      </ul>
-      <p className="mt-16 max-w-text text-lg text-muted">{t("blog.empty")}</p>
-    </section>
+    <>
+      <PageHero crumb={t("nav.blog")} title={t("blog.heading")} lead={t("r.soon.blog")} eyebrow={t("r.soon.label")} />
+      <section className="p-sec p-sec-tight" aria-labelledby="h-topics">
+        <div className="r-wrap">
+          <SecHead id="h-topics" title={t("r.soon.topics")} />
+          <ul className="p-grid p-grid-3" data-stagger>
+            {serviceSlugs.map((slug) => {
+              const Icon = serviceIcons[slug];
+              return (
+                <li key={slug} data-reveal>
+                  <Link href={`/${locale}/blog/category/${slug}`} className="p-gcard p-card" data-tilt>
+                    <span className="p-gcard-icon">
+                      <Icon size={22} strokeWidth={1.8} aria-hidden />
+                    </span>
+                    <h3 dir="ltr">{t(`services.${slug}.name`)}</h3>
+                    <p className="p-topic-line">{t(`r.services.lines.${slug}`)}</p>
+                    <span className="p-gcard-link">
+                      {t("r.soon.label")} <ArrowIcon size={15} />
+                    </span>
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </section>
+      <CtaBand heading={t("r.cta.title")} line={t("r.cta.sub")} />
+    </>
   );
 }

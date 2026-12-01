@@ -90,14 +90,14 @@ export function ContactForm({ copy, locale, withMessage = false }: { copy: FormC
 
       <Field label={copy.phone} error={err.phone === "phone" ? copy.errorPhone : err.phone ? copy.errorRequired : undefined} id="lead-phone">
         <div dir="ltr" className="flex gap-2">
-          <select name="prefix" aria-label={copy.prefix} defaultValue="+971" className={cn(field, "w-28 shrink-0")}>
+          <select name="prefix" aria-label={copy.prefix} defaultValue="+971" className={field.replace("w-full", "w-28 shrink-0")}>
             {PREFIXES.map((p) => (
               <option key={p} value={p}>
                 {p}
               </option>
             ))}
           </select>
-          <input id="lead-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" required className={field} aria-invalid={Boolean(err.phone)} />
+          <input id="lead-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" required className={cn(field, "min-w-0 flex-1")} aria-invalid={Boolean(err.phone)} />
         </div>
       </Field>
 

@@ -5,7 +5,7 @@ import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/site";
 import { serviceSlugs } from "@/lib/services";
 import { whatsappHref } from "@/lib/whatsapp";
-import { WhatsAppButton } from "@/components/ui/button";
+import { PageHero, WhatsAppGlyph } from "@/components/r/page";
 import { ContactForm, type FormCopy } from "@/components/forms/contact-form";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -45,39 +45,37 @@ export default async function ContactPage({ params }: Props) {
   };
 
   return (
-    <section className="container-site pt-30 pb-16 lg:pt-40 lg:pb-24">
-      <h1 data-reveal className="type-h1 max-w-text text-ink">
-        {t("contact.heading")}
-      </h1>
-      <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-6 max-w-text text-lg text-muted">
-        {t("contact.paragraph")}
-      </p>
-      <div className="mt-12 grid gap-12 lg:grid-cols-12">
-        <div className="lg:col-span-7">
-          <ContactForm copy={form} locale={locale} withMessage />
-        </div>
-        <aside className="lg:col-span-5">
-          <h2 className="type-h2 text-ink">{t("contact.afterTitle")}</h2>
-          <ol className="mt-6 grid gap-5">
-            {after.map((step, i) => (
-              <li key={step.title} className="grid grid-cols-[2rem_1fr] gap-3">
-                <span className="font-mono text-sm text-accent-700">{String(i + 1).padStart(2, "0")}</span>
-                <div>
-                  <p className="font-semibold text-ink">{step.title}</p>
-                  <p className="mt-1 text-sm text-muted">{step.text}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-          <div className="mt-10 rounded-3xl bg-sand p-6">
-            <p className="font-semibold text-ink">{t("contact.talkTitle")}</p>
-            <WhatsAppButton href={whatsappHref(t("whatsapp.prefill"))} block className="mt-4">
-              {t("cta.whatsapp")}
-            </WhatsAppButton>
-            {/* Phone, email and office stay hidden until Tomas supplies them ([חסר]). */}
+    <>
+      <PageHero crumb={t("r.nav.letsTalk")} title={t("contact.heading")} lead={t("contact.paragraph")} />
+      <section className="p-sec p-contact-sec">
+        <div className="r-wrap p-contact">
+          <div className="p-gcard p-form" data-reveal>
+            <ContactForm copy={form} locale={locale} withMessage />
           </div>
-        </aside>
-      </div>
-    </section>
+          <aside className="p-contact-side" data-reveal style={{ ["--i" as string]: 1 }}>
+            <h2 className="p-side-h">{t("contact.afterTitle")}</h2>
+            <ol className="p-after" data-stagger>
+              {after.map((step, i) => (
+                <li key={step.title} data-reveal>
+                  <span className="p-steps-node">{String(i + 1).padStart(2, "0")}</span>
+                  <div>
+                    <p className="p-after-t">{step.title}</p>
+                    <p>{step.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <div className="p-gcard p-talk-now">
+              <p className="p-after-t">{t("contact.talkTitle")}</p>
+              <a href={whatsappHref(t("whatsapp.prefill"))} className="r-btn r-btn-glass" target="_blank" rel="noopener noreferrer">
+                <WhatsAppGlyph />
+                {t("cta.whatsapp")}
+              </a>
+              {/* Phone, email and office stay hidden until Thomas supplies them ([חסר]). */}
+            </div>
+          </aside>
+        </div>
+      </section>
+    </>
   );
 }
