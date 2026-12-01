@@ -51,7 +51,10 @@ export default async function ServicePage({ params }: Props) {
         crumb={name}
         eyebrow={
           <>
-            {pad(idx + 1)} / {pad(serviceSlugs.length)} <span dir="ltr">{name}</span>
+            <span dir="ltr">
+              {pad(idx + 1)} / {pad(serviceSlugs.length)}
+            </span>{" "}
+            <span dir="ltr">{name}</span>
           </>
         }
         title={t(`services.${slug}.line`)}
