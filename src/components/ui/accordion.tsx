@@ -13,13 +13,13 @@ export function Accordion({ items, defaultOpen = 0 }: { items: { q: string; a: s
   const base = useId();
 
   return (
-    <ul className="divide-y divide-line border-y border-line">
+    <ul className="p-faq" data-stagger>
       {items.map((item, i) => {
         const isOpen = open === i;
         const btn = `${base}-b${i}`;
         const panel = `${base}-p${i}`;
         return (
-          <li key={item.q} data-reveal style={{ ["--i" as string]: i }}>
+          <li key={item.q} data-reveal className="p-faq-item" data-open={isOpen || undefined}>
             <h3>
               <button
                 id={btn}
@@ -27,15 +27,12 @@ export function Accordion({ items, defaultOpen = 0 }: { items: { q: string; a: s
                 aria-expanded={isOpen}
                 aria-controls={panel}
                 onClick={() => setOpen(isOpen ? null : i)}
-                className="group flex min-h-16 w-full items-center justify-between gap-6 py-5 text-start text-lg font-semibold text-ink lg:py-6 lg:text-xl"
+                className="p-faq-q"
               >
                 <span>{item.q}</span>
                 <span
                   aria-hidden
-                  className={cn(
-                    "grid size-9 shrink-0 place-items-center rounded-full border border-line-strong text-accent-700 transition-[rotate,border-color,background-color] duration-300 ease-out-soft group-hover:border-accent-500",
-                    isOpen && "rotate-45 border-accent-500 bg-accent-50",
-                  )}
+                  className="p-faq-ico"
                 >
                   <Plus className="size-4" />
                 </span>
@@ -52,7 +49,7 @@ export function Accordion({ items, defaultOpen = 0 }: { items: { q: string; a: s
               )}
             >
               <div className="overflow-hidden">
-                <p className="max-w-text pb-6 text-muted">{item.a}</p>
+                <p className="p-faq-a">{item.a}</p>
               </div>
             </div>
           </li>

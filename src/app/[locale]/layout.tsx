@@ -1,5 +1,6 @@
 import "@/styles/globals.css";
 import "@/styles/redesign.css";
+import "@/styles/premium.css";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
@@ -12,6 +13,7 @@ import { Header } from "@/components/r/header";
 import { Footer } from "@/components/r/footer";
 import { RevealObserver } from "@/components/motion/reveal-observer";
 import { DesktopMotion } from "@/components/motion/desktop-motion";
+import { PremiumMotion } from "@/components/motion/premium-motion";
 
 /** 3.10: preload only the heading face of the active locale. */
 const headingFont: Record<Locale, string> = {
@@ -77,6 +79,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <Footer />
         <RevealObserver />
         <DesktopMotion />
+        <PremiumMotion />
       </body>
     </html>
   );
