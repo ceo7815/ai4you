@@ -17,7 +17,7 @@ import { DesktopMotion } from "@/components/motion/desktop-motion";
 /** 3.10: preload only the faces the first screen paints in the active locale (body + display heading), so headings do not reflow (CLS). */
 const headingFont: Record<Locale, string[]> = {
   en: ["/fonts/geist-latin.woff2", "/fonts/schibsted-grotesk-latin.woff2"],
-  ar: ["/fonts/plex-arabic-arabic-600.woff2"],
+  ar: ["/fonts/plex-arabic-arabic-600.woff2", "/fonts/plex-arabic-latin-600.woff2"],
 };
 
 type Props = { children: ReactNode; params: Promise<{ locale: string }> };
