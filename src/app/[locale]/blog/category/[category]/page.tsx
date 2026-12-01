@@ -6,7 +6,7 @@ import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/site";
 import { isServiceSlug, serviceSlugs } from "@/lib/services";
 import Link from "next/link";
-import { ArrowIcon, PageHero, Sec, SecHead, pad } from "@/components/r/page";
+import { ArrowIcon, PageHero, SecHead } from "@/components/r/page";
 
 type Props = { params: Promise<{ locale: string; category: string }> };
 
@@ -32,41 +32,34 @@ export default async function BlogCategoryPage({ params }: Props) {
         crumb={t("nav.blog")}
         title={t(`services.${category}.name`)}
         lead={t("r.soon.blog")}
-        eyebrow={<span className="e-note">{t("r.soon.label")}</span>}
+        eyebrow={t("r.soon.label")}
         actions={
           <>
-            <Link href={`/${locale}/services/${category}`} className="e-btn">
-              <span>{t("cta.details")}</span>
-              <ArrowIcon />
+            <Link href={`/${locale}/services/${category}`} className="r-btn r-btn-primary">
+              <span>{t("cta.details")}</span> <ArrowIcon />
             </Link>
-            <Link href={`/${locale}/blog`} className="e-link">
-              <span>{t("nav.blog")}</span>
-              <ArrowIcon />
+            <Link href={`/${locale}/blog`} className="r-btn r-btn-glass">
+              {t("nav.blog")}
             </Link>
           </>
         }
       />
-      <Sec labelledBy="h-more" tight>
-        <SecHead id="h-more" n={1} title={t("r.soon.topics")} />
-        <ol className="e-rows e-rows-sm" data-stagger>
-          {serviceSlugs
-            .filter((s) => s !== category)
-            .map((slug, i) => (
-              <li key={slug} data-reveal>
-                <Link href={`/${locale}/blog/category/${slug}`} className="e-row">
-                  <span className="e-row-num">{pad(i + 1)}</span>
-                  <span className="e-row-name" dir="ltr">
+      <section className="p-sec p-sec-tight" aria-labelledby="h-more">
+        <div className="r-wrap">
+          <SecHead id="h-more" title={t("r.soon.topics")} />
+          <ul className="p-chips" data-stagger>
+            {serviceSlugs
+              .filter((s) => s !== category)
+              .map((slug) => (
+                <li key={slug} data-reveal>
+                  <Link href={`/${locale}/blog/category/${slug}`} dir="ltr" className="p-chip">
                     {t(`services.${slug}.name`)}
-                  </span>
-                  <span className="e-row-text">{t(`r.services.lines.${slug}`)}</span>
-                  <span className="e-row-arrow">
-                    <ArrowIcon size={20} />
-                  </span>
-                </Link>
-              </li>
-            ))}
-        </ol>
-      </Sec>
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </div>
+      </section>
     </>
   );
 }

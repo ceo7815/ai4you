@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { Clock } from "lucide-react";
 import { hasLocale } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { routing, type Locale } from "@/i18n/routing";
 import { alternatesFor } from "@/lib/site";
-import { CtaBand, PageHero, Sec, SecHead } from "@/components/r/page";
-import { InsightRows } from "@/components/r/home";
+import { imgProps, insightImgs } from "@/lib/redesign";
+import { CtaBand, PageHero } from "@/components/r/page";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -17,18 +18,33 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function InsightsPage() {
   const t = await getTranslations();
+  const items = t.raw("r.insights.items") as { tag: string; t: string; min: number }[];
   return (
     <>
-      <PageHero
-        crumb={t("r.nav.insights")}
-        title={t("r.pages.insightsTitle")}
-        lead={t("blog.heading")}
-        eyebrow={<span className="e-note">{t("r.soon.label")}</span>}
-      />
-      <Sec labelledBy="h-ins" tight>
-        <SecHead id="h-ins" n={1} title={t("r.soon.topics")} sub={t("r.soon.blog")} />
-        <InsightRows asLinks={false} />
-      </Sec>
+      <PageHero crumb={t("r.nav.insights")} title={t("r.pages.insightsTitle")} lead={t("r.soon.blog")} eyebrow={t("r.soon.label")} />
+      <section className="p-sec p-sec-tight">
+        <div className="r-wrap">
+          <ul className="r-ins-grid" data-stagger>
+            {items.map((item, i) => (
+              <li key={item.t} data-reveal>
+                <article className="r-ins-card p-card" data-tilt>
+                  <span className="p-spot" aria-hidden />
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img alt="" loading="lazy" decoding="async" {...imgProps(insightImgs[i] ?? insightImgs[0], "200px", true)} />
+                  <span className="r-ins-body">
+                    <span className="r-ins-tag">{item.tag}</span>
+                    <span className="r-ins-title">{item.t}</span>
+                    <span className="r-ins-read">
+                      <Clock size={12} aria-hidden />
+                      {t("r.soon.label")}
+                    </span>
+                  </span>
+                </article>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
       <CtaBand heading={t("r.cta.title")} line={t("r.cta.sub")} />
     </>
   );

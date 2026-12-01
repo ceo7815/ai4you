@@ -23,12 +23,7 @@ export default async function PrivacyPage() {
   const t = await getTranslations();
   return (
     <>
-      <PageHero
-        crumb={t("r.footer.privacy")}
-        title={t("r.footer.privacy")}
-        eyebrow={<span className="e-note">{t("r.soon.label")}</span>}
-        actions={<TalkButtons />}
-      />
+      <PageHero crumb={t("r.footer.privacy")} title={t("r.footer.privacy")} eyebrow={t("r.soon.label")} actions={<TalkButtons />} />
       {/* Policy text comes from Thomas after legal review ([חסר]); nothing invented here. */}
     </>
   );
