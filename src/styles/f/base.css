@@ -1,0 +1,85 @@
+/*
+ * AI4U Website (Figma page "AI4U Website" 18:1347). Values come 1:1 from the Figma frames:
+ * desktop 1440 (content 1200, side 120) and mobile 390 (content 350, side 20).
+ * Every colour, radius, shadow and easing used by the components lives in these tokens.
+ */
+:root {
+  --f-ink: #0b1b2e;
+  --f-body: #33475b;
+  --f-muted: #5f7182;
+  --f-deep: #0d4a8f;
+  --f-sky: #31b9ff;
+  --f-teal: #2cb5c5;
+  --f-teal-text: #1f7f8a;
+  --f-line: #dce3ea;
+  --f-line-2: #dce9f5;
+  --f-night: #020c1b;
+  --f-pale: #c9dced;
+  --f-amber: #e8a23a;
+  --f-amber-text: #8a5300;
+  --f-green: #22c55e;
+  --f-cta-ink: #0b0c0e;
+  --f-ice: #eef4fa;
+  --f-glass: rgb(255 255 255 / 0.65);
+  --f-glass-edge: rgb(255 255 255 / 0.9);
+  --f-inset: inset 0 1px 0 rgb(255 255 255 / 0.8);
+  --f-shadow-card: 0 18px 48px rgb(13 74 143 / 0.07);
+  --f-shadow-card-2: 0 20px 48px rgb(13 74 143 / 0.09);
+  --f-shadow-soft: 0 14px 40px rgb(13 74 143 / 0.07);
+  --f-shadow-pill: 0 8px 24px rgb(13 74 143 / 0.08);
+  --f-grad-primary: linear-gradient(180deg, #1462b8 0%, #0d4a8f 100%);
+  --f-grad-royal: linear-gradient(135deg, #1360b3 0%, #0a3a73 100%);
+  --f-grad-chip: linear-gradient(135deg, rgb(49 185 255 / 0.16) 0%, rgb(13 74 143 / 0.08) 100%);
+  --f-grad-badge: linear-gradient(135deg, rgb(49 185 255 / 0.14) 0%, rgb(13 74 143 / 0.06) 100%);
+  --f-grad-night: linear-gradient(120deg, #020c1b 0%, #061a36 55%, #0d3f7a 100%);
+  --f-grad-case: linear-gradient(150deg, #020c1b 0%, #071e3d 60%, #0d4a8f 100%);
+  --f-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --f-wrap: 1200px;
+  --f-side: 20px;
+  --f-head: "Schibsted Grotesk", "Inter Fallback", system-ui, sans-serif;
+  --f-text: "Geist", "Inter Fallback", system-ui, sans-serif;
+  --f-mono: "Geist Mono", ui-monospace, monospace;
+}
+:root:lang(ar) {
+  --f-head: "IBM Plex Sans Arabic", "Schibsted Grotesk", system-ui, sans-serif;
+  --f-text: "IBM Plex Sans Arabic", "Geist", system-ui, sans-serif;
+}
+html { -webkit-text-size-adjust: 100%; }
+body.f {
+  margin: 0; background: #fff; color: var(--f-ink); font-family: var(--f-text); font-size: 16px; line-height: 26px;
+  -webkit-font-smoothing: antialiased; overflow-x: clip;
+}
+body.f a { color: inherit; text-decoration: none; }
+body.f :focus-visible { outline: 2px solid var(--f-sky); outline-offset: 3px; border-radius: 8px; }
+.f-skip { position: fixed; inset-inline-start: 16px; top: 12px; z-index: 80; transform: translateY(-120px); background: var(--f-ink); color: #fff; padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 14px; }
+.f-skip:focus-visible { transform: none; }
+.f-wrap { width: min(var(--f-wrap), calc(100% - 2 * var(--f-side))); margin-inline: auto; position: relative; }
+
+/* Type */
+.f-h1 { font-family: var(--f-head); font-weight: 700; color: var(--f-ink); margin: 0; font-size: 38px; line-height: 42px; letter-spacing: -0.025em; text-wrap: balance; }
+.f-h2 { font-family: var(--f-head); font-weight: 700; color: var(--f-ink); margin: 0; font-size: 30px; line-height: 36px; letter-spacing: -0.015em; text-wrap: balance; }
+.f-h3 { font-family: var(--f-head); font-weight: 600; margin: 0; font-size: 19px; line-height: 25px; letter-spacing: -0.003em; }
+.f-h3--lg { font-size: 22px; line-height: 28px; letter-spacing: -0.005em; }
+.f-lead { font-size: 17px; line-height: 26px; color: var(--f-body); margin: 0; }
+.f-p { font-size: 16px; line-height: 26px; color: var(--f-body); margin: 0; }
+.f-sm { font-size: 14px; line-height: 22px; color: var(--f-body); margin: 0; }
+.f-label { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+.f-mono { font-family: var(--f-mono); font-weight: 500; font-size: 12px; line-height: 16px; letter-spacing: 0.08em; }
+.f-hl { color: var(--f-deep); }
+.f-a1 { color: var(--f-deep); text-decoration: underline; text-underline-offset: 3px; }
+.f-ph, .f-tbc { color: var(--f-amber-text); }
+.f-dark .f-ph, .f-dark .f-tbc, .f-cta .f-ph, .f-cta .f-tbc { color: var(--f-amber); }
+.f-ltr { unicode-bidi: isolate; direction: ltr; }
+:lang(ar) .f-h1, :lang(ar) .f-h2, :lang(ar) .f-h3, :lang(ar) .f-label, :lang(ar) .f-mono { letter-spacing: 0; }
+:lang(ar) .f-h1 { line-height: 1.3; }
+:lang(ar) .f-h2 { line-height: 1.35; }
+:lang(ar) .f-p, :lang(ar) .f-sm, :lang(ar) .f-lead { line-height: 1.8; }
+@media (min-width: 1024px) {
+  .f-h1 { font-size: var(--h1, 64px); line-height: var(--h1-lh, 70px); }
+  .f-h2 { font-size: 46px; line-height: 52px; }
+  .f-lead { font-size: 19px; line-height: 30px; }
+}
+.f-eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--f-deep); }
+.f-eyebrow__i { opacity: 0.6; }
+.f-eyebrow__dash { width: 24px; height: 2px; border-radius: 1px; background: var(--f-sky); flex: none; }
+.f-dark .f-eyebrow { color: var(--f-sky); }

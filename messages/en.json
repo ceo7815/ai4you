@@ -1,6 +1,6 @@
 {
   "meta": {
-    "siteName": "AI4YOU",
+    "siteName": "AI4U",
     "homeTitle": "AI built for your business, working for you",
     "homeDescription": "Agents, systems and content built around exactly how your business works, so you can focus on what really matters."
   },
@@ -9,7 +9,7 @@
     "openMenu": "[TBC: Open menu]",
     "closeMenu": "[TBC: Close menu]",
     "privacy": "[TBC: Privacy policy]",
-    "rights": "AI4YOU ©",
+    "rights": "AI4U ©",
     "licence": "[TBC: business licence]",
     "phone": "[TBC: phone]",
     "email": "[TBC: email]",
@@ -33,7 +33,7 @@
     "seeAllSteps": "See all the steps"
   },
   "whatsapp": {
-    "prefill": "Hi AI4YOU, I'd like to talk about my business.",
+    "prefill": "Hi AI4U, I'd like to talk about my business.",
     "floatLabel": "Chat on WhatsApp"
   },
   "video": {
@@ -782,6 +782,3688 @@
     "pages": {
       "casesTitle": "Case Studies",
       "insightsTitle": "Insights"
+    }
+  },
+  "f": {
+    "common": {
+      "nav": {
+        "services": "Services",
+        "howWeWork": "How We Work",
+        "caseStudies": "Case Studies",
+        "insights": "Insights",
+        "about": "About",
+        "talk": "Let's Talk",
+        "en": "EN",
+        "ar": "/ AR"
+      },
+      "trust": [
+        {
+          "icon": "Languages",
+          "text": "Arabic & English"
+        },
+        {
+          "icon": "Map Pin",
+          "text": "Based In The UAE"
+        },
+        {
+          "icon": "Clock",
+          "text": "Clear Timeline And Price"
+        },
+        {
+          "icon": "Key Round",
+          "text": "You Own What We Build"
+        },
+        {
+          "icon": "Shield Check",
+          "text": "A Person Approves Key Decisions"
+        }
+      ],
+      "hub": {
+        "label": "One Partner",
+        "tag": "Five Services · One System",
+        "nodes": [
+          "AI Agents",
+          "Conversational AI Agents",
+          "AI Video & Content",
+          "AI Systems & Automation",
+          "AI Strategy & Consulting"
+        ]
+      },
+      "menu": {
+        "eyebrow": "Our Services",
+        "meta": "Five Services · One System",
+        "items": [
+          {
+            "title": "AI Agents",
+            "desc": "Agents that handle tasks end to end"
+          },
+          {
+            "title": "Conversational AI",
+            "desc": "Sales and service by voice and chat, 24/7"
+          },
+          {
+            "title": "AI Video & Content",
+            "desc": "Videos, Reels, ads and posts, on brand"
+          },
+          {
+            "title": "AI Systems & Automation",
+            "desc": "Custom systems that connect your tools"
+          },
+          {
+            "title": "AI Strategy & Consulting",
+            "desc": "A clear map of where AI adds value"
+          }
+        ],
+        "motto": "AI Should Work Around Your Business. Not The Other Way Around.",
+        "viewAll": "View all services",
+        "online": "Online"
+      },
+      "footer": {
+        "brand": "AI solutions built around your business. Based in the United Arab Emirates, working in Arabic and English.",
+        "colServices": "Services",
+        "services": [
+          "AI Agents",
+          "Conversational AI Agents",
+          "AI Video & Content",
+          "AI Systems & Automation",
+          "AI Strategy & Consulting"
+        ],
+        "colCompany": "Company",
+        "company": [
+          "About",
+          "How We Work",
+          "Case Studies",
+          "Insights",
+          "Contact"
+        ],
+        "colContact": "Contact",
+        "online": "Online",
+        "phone": "+971 50 825 5251",
+        "email": "[EMAIL]",
+        "site": "ai4u.ae",
+        "location": "United Arab Emirates",
+        "copyright": "© 2026 AI4U. All rights reserved.",
+        "privacy": "Privacy Policy",
+        "terms": "Terms Of Use",
+        "lang": "English  |  Arabic"
+      },
+      "contents": "Contents"
+    },
+    "pages": {
+      "home": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "hub",
+          "eyebrow": "Custom AI For UAE Businesses",
+          "title": "AI Built For Your Business, <hl>Working For You.</hl>",
+          "sub": "Custom AI agents, conversational AI, content and connected systems, designed around how your business already works. In Arabic and English, across the UAE.",
+          "buttons": [
+            "Let's Talk",
+            "Explore Our Services"
+          ],
+          "note": "Clear timeline and price before we start. You own what we build.",
+          "hrefs": [
+            "/contact",
+            "/services"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "serviceCards",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "Our Services",
+          "title": "Five Services. One Partner.",
+          "intro": "Built for small, medium and large businesses. Every solution is tailored to how you work and connected to the tools you already use.",
+          "items": [
+            {
+              "slug": "ai-agents",
+              "img": "svc-agents",
+              "icon": "Agents",
+              "n": "01",
+              "title": "AI Agents",
+              "desc": "Agents that handle emails, documents, follow-ups and reports, end to end.",
+              "link": "Explore Service"
+            },
+            {
+              "slug": "conversational-ai",
+              "img": "svc-conversational",
+              "icon": "Conversational",
+              "n": "02",
+              "title": "Conversational AI Agents",
+              "desc": "Sales and service by voice and chat, in Arabic and English, 24/7.",
+              "link": "Explore Service"
+            },
+            {
+              "slug": "ai-video-content",
+              "img": "svc-video",
+              "icon": "Video",
+              "n": "03",
+              "title": "AI Video & Content",
+              "desc": "Videos, Reels, ads and posts built on your brand DNA.",
+              "link": "Explore Service"
+            },
+            {
+              "slug": "ai-systems-automation",
+              "img": "svc-systems",
+              "icon": "Systems",
+              "n": "04",
+              "title": "AI Systems & Automation",
+              "desc": "Custom systems that connect your tools and automate your processes.",
+              "link": "Explore Service"
+            },
+            {
+              "slug": "ai-strategy-consulting",
+              "img": "svc-strategy",
+              "icon": "Strategy",
+              "n": "05",
+              "title": "AI Strategy & Consulting",
+              "desc": "A clear map of where AI adds value, and a plan to get there.",
+              "link": "Explore Service"
+            }
+          ],
+          "cta": {
+            "q": "Want to explore what we build?",
+            "label": "Explore All Services",
+            "href": "/services"
+          }
+        },
+        {
+          "type": "why",
+          "bg": "linear-gradient(180deg,rgba(244,249,254,1.0) 0%,rgba(238,245,252,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "Why AI4U",
+          "title": "AI That Works Around Your Business",
+          "intro": "We are a UAE team that builds custom AI around how your business really works. Seven rules guide every project, from the first conversation to long after delivery.",
+          "items": [
+            {
+              "n": "01",
+              "title": "Understand Before We Build",
+              "desc": "We learn how your business works before we suggest anything."
+            },
+            {
+              "n": "02",
+              "title": "Clear Timeline And Price",
+              "desc": "You know the plan, the timing and the cost before we start."
+            },
+            {
+              "n": "03",
+              "title": "Plain Language",
+              "desc": "No jargon. Every step is explained in words your team uses."
+            },
+            {
+              "n": "04",
+              "title": "We Train Your Team",
+              "desc": "Your people learn to use and manage what we build."
+            },
+            {
+              "n": "05",
+              "title": "Available After Delivery",
+              "desc": "We stay close, support you and keep improving the solution."
+            },
+            {
+              "n": "06",
+              "title": "You Own What We Build",
+              "desc": "The systems, content and data we create belong to you."
+            },
+            {
+              "n": "07",
+              "title": "Honest Promises Only",
+              "desc": "We never promise results we cannot deliver."
+            }
+          ],
+          "motto": {
+            "label": "Our Core Message",
+            "text": "AI Should Work Around Your Business. Not The Other Way Around."
+          },
+          "cta": {
+            "q": "Want to know who we are?",
+            "label": "About AI4U",
+            "href": "/about"
+          }
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "03",
+          "eyebrow": "How We Work",
+          "title": "From First Conversation To Lasting Value",
+          "intro": "A clear, collaborative process. You approve every step, and you always know what comes next.",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Search",
+              "n": "01",
+              "title": "Discover",
+              "desc": "We learn your business, your goals and how your team works today.",
+              "getLabel": "You Get",
+              "get": "A clear map of your needs and priorities."
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "Design",
+              "desc": "We shape the right solution and agree on scope, timeline and price.",
+              "getLabel": "You Get",
+              "get": "A written plan with a clear timeline and price."
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "Build",
+              "desc": "We build and test the solution around your workflows and tools.",
+              "getLabel": "You Get",
+              "get": "A working solution, tested with your team."
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "Implement",
+              "desc": "We go live smoothly and train your team to use it with confidence.",
+              "getLabel": "You Get",
+              "get": "A live solution and a trained team."
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "Refine",
+              "desc": "We support you, measure what matters and keep improving.",
+              "getLabel": "You Get",
+              "get": "Ongoing support and regular improvements."
+            }
+          ],
+          "cta": {
+            "q": "Want to understand how we work?",
+            "label": "Discover Our Process",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "cases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(245,249,253,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "Case Studies",
+          "title": "Built For Businesses Like Yours",
+          "intro": "Three common scenarios we solve. Full case studies are published only with real results and client permission.",
+          "items": [
+            {
+              "industry": "Real Estate",
+              "img": "[CASE IMAGE]",
+              "icon": "Building 2",
+              "title": "Faster Replies To Property Leads",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "Leads arrive from portals, WhatsApp and calls at all hours, and many wait too long for a reply."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "A conversational AI agent in Arabic and English that answers, qualifies and books viewings, connected to the CRM."
+                },
+                {
+                  "label": "The Result",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "Logistics",
+              "img": "[CASE IMAGE]",
+              "icon": "Truck",
+              "title": "Connected Operations, Less Manual Work",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "Orders, shipment updates and reports are handled by hand across separate systems."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "Connected systems and AI agents that update data, track orders and send real-time reports."
+                },
+                {
+                  "label": "The Result",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "Aesthetics Clinic",
+              "img": "[CASE IMAGE]",
+              "icon": "Sparkles",
+              "title": "Smoother Bookings And Steady Content",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "The front desk spends hours on WhatsApp questions, bookings and reminders."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "A WhatsApp and voice agent for bookings and reminders, plus on-brand content every month."
+                },
+                {
+                  "label": "The Result",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            }
+          ],
+          "cta": {
+            "q": "Curious what this looks like for you?",
+            "label": "View Case Studies",
+            "href": "/case-studies"
+          }
+        },
+        {
+          "type": "insightCards",
+          "bg": "linear-gradient(180deg,rgba(245,249,253,1.0) 0%,rgba(238,245,252,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "Insights",
+          "title": "Practical AI Insights",
+          "items": [
+            {
+              "img": "insight-use-cases",
+              "tag": "Use Cases",
+              "title": "5 Practical Ways To Use AI In Your Business Today",
+              "link": "Read Article"
+            },
+            {
+              "img": "insight-strategy",
+              "tag": "Strategy",
+              "title": "From Idea To Impact: Building An AI Roadmap",
+              "link": "Read Article"
+            },
+            {
+              "img": "insight-content",
+              "tag": "Content",
+              "title": "How AI Is Changing Business Content Creation",
+              "link": "Read Article"
+            }
+          ],
+          "cta": {
+            "q": "Want more practical AI ideas?",
+            "label": "Read Our Insights",
+            "href": "/insights"
+          }
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "06",
+          "eyebrow": "FAQ",
+          "title": "Questions, Answered",
+          "intro": "Anything else on your mind? Talk to us and we will answer in plain language.",
+          "action": "Ask Us A Question",
+          "items": [
+            {
+              "q": "Who is AI4U for?",
+              "a": "Small, medium and large businesses across the UAE that want AI built around how they already work."
+            },
+            {
+              "q": "Do you work in Arabic and English?",
+              "a": ""
+            },
+            {
+              "q": "How do you price a project?",
+              "a": ""
+            },
+            {
+              "q": "Will AI replace my team?",
+              "a": ""
+            },
+            {
+              "q": "Who owns what you build?",
+              "a": ""
+            },
+            {
+              "q": "What happens after launch?",
+              "a": ""
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "Next Step",
+          "title": "Let's Talk About Your Business.",
+          "body": "Tell us what you want to improve. We will listen first, then show you where AI can help, in plain language and with a clear plan.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "services": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "Our Services",
+          "title": "Five Services. One Partner.",
+          "sub": "Built for small, medium and large businesses. Every solution is tailored to how you work and connected to the tools you already use."
+        },
+        {
+          "type": "serviceRows",
+          "items": [
+            {
+              "slug": "ai-agents",
+              "img": "svc-agents",
+              "icon": "Agents",
+              "index": "01",
+              "eyebrow": "Service",
+              "title": "AI Agents",
+              "value": "An AI agent that runs complete workflows from start to finish, inside the systems you already have, and only brings you what truly needs your decision.",
+              "button": "Explore AI Agents"
+            },
+            {
+              "slug": "conversational-ai",
+              "img": "svc-conversational",
+              "icon": "Arrow Right",
+              "index": "02",
+              "eyebrow": "Service",
+              "title": "Conversational AI",
+              "value": "Agents that answer, serve and close with your customers by voice and chat, in Arabic and English, 24/7.",
+              "button": "Explore Conversational AI"
+            },
+            {
+              "slug": "ai-video-content",
+              "img": "svc-video",
+              "icon": "Video",
+              "index": "03",
+              "eyebrow": "Service",
+              "title": "AI Video & Content",
+              "value": "Videos, ads and social content produced with AI to a high standard, tailored to your brand, your audience and every platform it runs on.",
+              "button": "Explore AI Video & Content"
+            },
+            {
+              "slug": "ai-systems-automation",
+              "img": "svc-systems",
+              "icon": "Arrow Right",
+              "index": "04",
+              "eyebrow": "Service",
+              "title": "AI Systems & Automation",
+              "value": "A system that brings every part of your business into one place, so information flows on its own and you can see where everything stands.",
+              "button": "Explore AI Systems & Automation"
+            },
+            {
+              "slug": "ai-strategy-consulting",
+              "img": "svc-strategy",
+              "icon": "Strategy",
+              "index": "05",
+              "eyebrow": "Service",
+              "title": "AI Strategy & Consulting",
+              "value": "We learn your business in depth and give you an organised map of what to do, in what order and why.",
+              "button": "Explore AI Strategy & Consulting"
+            }
+          ],
+          "cta": {
+            "q": "Not sure which service fits your business?",
+            "label": "Let’s Talk",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "Next Step",
+          "title": "Let's Talk About Your Business.",
+          "body": "Tell us what you want to improve. We will listen first, then show you where AI can help, in plain language and with a clear plan.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "ai-agents": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "image",
+          "eyebrow": "Services  ·  AI Agents",
+          "title": "Agents That Complete Entire Tasks For You.",
+          "sub": "Custom AI agents that run real work from start to finish, on every platform your business uses. We learn how you operate first, then build exactly what you need.",
+          "buttons": [
+            "Let's Talk",
+            "Message Us On WhatsApp"
+          ],
+          "note": "Clear timeline and price before we start. You own what we build.",
+          "img": "svc-agents",
+          "status": "Agent Online",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "problem",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "The Problem",
+          "title": "Hours Lost To Work That Doesn’t Move You Forward",
+          "text": "You and your best people lose hours every day to repetitive work: documents, reports, follow-ups, system updates and reminders. It matters, but it doesn’t move the business forward. It just eats the time that should go to customers, sales and growth.",
+          "build": {
+            "label": "What Exactly We Build",
+            "title": "An AI Team Member For Every Kind Of Work",
+            "text": "An AI agent takes a complete workflow off your hands, from the first step to the last. It works inside the systems you already use, follows the rules you set, logs every action and brings you only what truly needs your decision. We build one agent or a full team of agents, for any department, any field and any size of business.",
+            "items": [
+              "Reads, summarises, fills in and files emails, documents, contracts and forms",
+              "Follows up with clients, suppliers and staff, including reminders",
+              "Researches, gathers data, analyses it and prepares reports",
+              "Enters and updates data across your business systems",
+              "Manages tasks, schedules and workflows",
+              "Works 24/7, and a person always approves the important decisions"
+            ]
+          }
+        },
+        {
+          "type": "features",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "Agent Types",
+          "title": "The Agents We Build",
+          "intro": "If a task follows a process, we can build an agent for it. These are the types our clients ask for most.",
+          "items": [
+            {
+              "icon": "Trending Up",
+              "n": "01",
+              "title": "Sales Agent",
+              "desc": "Follows up every lead, prepares proposals and keeps your pipeline moving while your team closes."
+            },
+            {
+              "icon": "Headset",
+              "n": "02",
+              "title": "Customer Support Agent",
+              "desc": "Resolves requests, tracks orders and updates customers, and escalates to your team when it matters."
+            },
+            {
+              "icon": "User Check",
+              "n": "03",
+              "title": "Lead Qualification Agent",
+              "desc": "Engages every new enquiry, asks the right questions and passes only qualified leads to your sales team."
+            },
+            {
+              "icon": "Calendar Days",
+              "n": "04",
+              "title": "Booking And Scheduling Agent",
+              "desc": "Arranges meetings, appointments and reminders around your calendar and your rules."
+            },
+            {
+              "icon": "Workflow",
+              "n": "05",
+              "title": "Operations And Back-Office Agent",
+              "desc": "Handles data entry, updates, approvals and the daily admin that keeps the business running."
+            },
+            {
+              "icon": "File Text",
+              "n": "06",
+              "title": "Documents And Contracts Agent",
+              "desc": "Reads, summarises, fills in and files emails, contracts and forms, and flags what needs a person."
+            },
+            {
+              "icon": "Chart Column",
+              "n": "07",
+              "title": "Research And Reporting Agent",
+              "desc": "Gathers information, analyses it and prepares clear reports and summaries on a schedule you set."
+            },
+            {
+              "icon": "Brain Circuit",
+              "n": "08",
+              "title": "Internal Knowledge Agent",
+              "desc": "Answers your team’s questions from your own documents, policies and procedures."
+            },
+            {
+              "icon": "Phone",
+              "n": "09",
+              "title": "Voice Agent",
+              "desc": "Answers and makes phone calls in natural speech, in Arabic and English, and hands over to your team when needed."
+            }
+          ],
+          "cta": {
+            "q": "Need something that is not on this list? Tell us the task. We will design the agent around it.",
+            "label": "Let’s Talk",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "platforms",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "Platforms",
+          "title": "On Every Platform Your Business Runs On",
+          "intro": "We set the agent up where your team and your customers already are, and connect it to the tools you already use. No need to change how you work.",
+          "items": [
+            {
+              "icon": "Social Whatsapp",
+              "title": "WhatsApp",
+              "desc": "Customer and team conversations"
+            },
+            {
+              "icon": "Globe",
+              "title": "Website",
+              "desc": "Chat and forms on your site"
+            },
+            {
+              "icon": "Social Instagram",
+              "title": "Instagram And Messenger",
+              "desc": "Direct messages and comments"
+            },
+            {
+              "icon": "Phone",
+              "title": "Phone",
+              "desc": "Inbound and outbound calls"
+            },
+            {
+              "icon": "Users",
+              "title": "CRM",
+              "desc": "Leads, deals and customer records"
+            },
+            {
+              "icon": "Message Circle",
+              "title": "Slack And Microsoft Teams",
+              "desc": "Inside your team’s channels"
+            },
+            {
+              "icon": "Mail",
+              "title": "Email And Calendar",
+              "desc": "Inboxes, invites and follow-ups"
+            },
+            {
+              "icon": "Database",
+              "title": "Internal Tools",
+              "desc": "Spreadsheets, databases and your own systems"
+            }
+          ],
+          "note": "Using something else? If it has an interface or an API, we can connect to it."
+        },
+        {
+          "type": "sizes",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "Built For Your Size",
+          "title": "From A Small Team To A Large Enterprise",
+          "intro": "The same standard of work, scaled to the way you operate.",
+          "items": [
+            {
+              "n": "01",
+              "title": "Small Businesses",
+              "desc": "One agent that takes over the task that costs you the most time. Simple to run, no technical team needed, and it grows when you do."
+            },
+            {
+              "n": "02",
+              "title": "Growing Companies",
+              "desc": "Several agents across sales, support and operations, connected to your CRM and to each other, with approval steps where you want them."
+            },
+            {
+              "n": "03",
+              "title": "Large Organisations",
+              "desc": "Teams of agents across departments, built into complex systems, with clear permissions, full activity logs and a staged rollout."
+            }
+          ]
+        },
+        {
+          "type": "statement",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "How We Start",
+          "title": "We Study Your Business Before We Build Anything.",
+          "body": "Every business works differently, so we never start with a template. We learn how your teams operate, where time goes and what your customers expect. Then we design the agent around that, and nothing more than you need."
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "06",
+          "eyebrow": "How We Work",
+          "title": "From First Call To A Working Agent",
+          "intro": "Five clear steps. You decide what the agent does on its own, and you can see every action it takes.",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "Discover",
+              "desc": "You tell us how your business works and where your time goes. We listen and ask until we understand the work the way you do."
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "Design",
+              "desc": "Together we define exactly what the agent does, which systems and platforms it works in, and when it hands over to you."
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "Build",
+              "desc": "We build the agent and test it on real cases from your business before it touches a single customer."
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "Launch",
+              "desc": "The agent goes live with your approval, and you can see every action it takes."
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "Optimise",
+              "desc": "We monitor, fix and improve it over time, and train your team to work with it."
+            }
+          ],
+          "cta": {
+            "q": "Want to understand how we work?",
+            "label": "Discover Our Process",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "useCases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "Where It Fits",
+          "title": "Sound Familiar?",
+          "intro": "Real situations from businesses like yours, and what the agent we build for you does about each one.",
+          "items": [
+            {
+              "index": "01",
+              "field": "Marketing Agencies",
+              "quote": "“At the end of every month my team and I spend two days preparing client reports instead of working on campaigns.”",
+              "label": "What We Build For You",
+              "answer": "The agent we build for you prepares a clear report for each client from all the data and sends it to you for approval. You just review it and press send."
+            },
+            {
+              "index": "02",
+              "field": "Recruitment",
+              "quote": "“I posted a job and hundreds of CVs came in. By the time I reached the best candidate, they had already been hired elsewhere.”",
+              "label": "What We Build For You",
+              "answer": "The agent we build for you reviews every CV the moment it arrives, flags the right candidates and offers them an interview slot."
+            },
+            {
+              "index": "03",
+              "field": "Accounting Firms",
+              "quote": "“Half of my assistant’s time goes on calling clients to send receipts and documents.”",
+              "label": "What We Build For You",
+              "answer": "The agent we build for you sends the requests, checks what has arrived and what is missing, and reminds each client until their file is complete."
+            },
+            {
+              "index": "04",
+              "field": "Insurance",
+              "quote": "“A long-standing client moved to another company, and only then did I find out his policy had expired and nobody had called him.”",
+              "label": "What We Build For You",
+              "answer": "The agent we build for you spots upcoming renewals and contacts the client in advance, so you speak with them before a competitor does."
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "08",
+          "eyebrow": "Your Rules",
+          "title": "You Stay In Control",
+          "items": [
+            {
+              "n": "01",
+              "title": "You Set The Rules",
+              "desc": "You decide what the agent may do on its own and what needs your approval."
+            },
+            {
+              "n": "02",
+              "title": "Every Action Logged",
+              "desc": "You can see what the agent did, when and why."
+            },
+            {
+              "n": "03",
+              "title": "A Person Decides",
+              "desc": "Important decisions always go to a person on your team."
+            },
+            {
+              "n": "04",
+              "title": "You Own It",
+              "desc": "The agents, the content and the data are yours."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "09",
+          "eyebrow": "FAQ",
+          "title": "Questions, Answered",
+          "intro": "Anything else on your mind? Talk to us and we will answer in plain language.",
+          "action": "Ask Us A Question",
+          "items": [
+            {
+              "q": "How is an agent different from regular software?",
+              "a": "Software does what you click. The agent we build for you completes an entire task on its own, from start to finish, and only brings you what needs your decision."
+            },
+            {
+              "q": "Can it work with the systems I already have?",
+              "a": "In most cases, yes. In the first call we check which systems and platforms you use and how to connect to them. We build around your setup, not the other way around."
+            },
+            {
+              "q": "What if it makes a mistake?",
+              "a": "You decide in advance what it may do on its own and what needs your approval, and you can see every action it takes. We test it on real cases before it goes live and keep improving it afterwards."
+            },
+            {
+              "q": "Will my team need to learn something new?",
+              "a": "Almost nothing. The agent works inside the tools your team already knows, and we train your team on anything new."
+            },
+            {
+              "q": "What is the difference between an AI agent and a conversational agent?",
+              "a": "An AI agent completes tasks and workflows in your business, such as documents, data, follow-ups and reports. A conversational agent talks with your customers by voice or chat. Many clients use both, and we can build them to work together."
+            },
+            {
+              "q": "Is it suitable for a small business, or only for large companies?",
+              "a": "Both. We start from what your business needs and build to its size. A small business may begin with one agent. A large organisation may run a team of them."
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "10",
+          "eyebrow": "Next Step",
+          "title": "Which Task Would You Like To Stop Doing Yourself?",
+          "body": "Tell us what takes up most of your time. We will learn how you work and show you how the agent we build for you can do it instead.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "conversational-ai": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "image",
+          "eyebrow": "Services  ·  Conversational AI",
+          "title": "Answers, Serves And Closes With Your Customers.",
+          "sub": "Conversational agents that handle full conversations by voice and chat, in any language and on any channel. We learn how your customers talk and how your business sells, then build the agent around both.",
+          "buttons": [
+            "Let's Talk",
+            "Message Us On WhatsApp"
+          ],
+          "note": "Clear timeline and price before we start. You own what we build.",
+          "img": "svc-conversational",
+          "status": "Replying Now",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "problem",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "The Problem",
+          "title": "Every Unanswered Message Is A Customer Lost",
+          "text": "Customers reach out all day, on WhatsApp, by phone and on your website, and you can’t always reply right away. A customer who waits goes to a competitor, and one who gets a partial answer doesn’t come back.",
+          "build": {
+            "label": "What Exactly We Build",
+            "title": "A Conversation Partner That Represents Your Brand",
+            "text": "A conversational agent manages communication with your customers from the first message to the close. It replies instantly, understands what each customer needs, gives service, books meetings and takes orders, in the voice and style of your brand. When a conversation needs a person, it hands over smoothly with the full context.",
+            "items": [
+              "Voice and chat, on the phone, WhatsApp, websites and social media",
+              "Arabic, English and other languages, 24/7",
+              "Answers questions, presents products and services, qualifies and sorts leads",
+              "Books meetings, takes orders, follows up and helps win customers back",
+              "Resolves issues, tracks orders and handles requests",
+              "Logs every conversation and connects to your CRM"
+            ]
+          }
+        },
+        {
+          "type": "features",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "Agent Types",
+          "title": "The Conversations We Handle",
+          "intro": "Every business talks to its customers differently. We build the agent for the conversations that matter in yours.",
+          "items": [
+            {
+              "icon": "Trending Up",
+              "n": "01",
+              "title": "Sales Agent",
+              "desc": "Presents your products and services, answers objections and moves each customer toward a decision."
+            },
+            {
+              "icon": "Headset",
+              "n": "02",
+              "title": "Customer Service Agent",
+              "desc": "Answers questions, resolves issues and handles requests at any hour, in your tone."
+            },
+            {
+              "icon": "User Check",
+              "n": "03",
+              "title": "Lead Qualification Agent",
+              "desc": "Speaks to every new enquiry, learns what they need and passes on the ones worth your time."
+            },
+            {
+              "icon": "Calendar Days",
+              "n": "04",
+              "title": "Booking And Appointment Agent",
+              "desc": "Fills your calendar with meetings, viewings, test drives and appointments, and sends the reminders."
+            },
+            {
+              "icon": "Truck",
+              "n": "05",
+              "title": "Order And Delivery Agent",
+              "desc": "Takes orders, tracks them and keeps customers updated without a call to your team."
+            },
+            {
+              "icon": "Repeat",
+              "n": "06",
+              "title": "Follow-Up And Win-Back Agent",
+              "desc": "Reaches out to customers who went quiet and brings them back with a personal message."
+            },
+            {
+              "icon": "Phone",
+              "n": "07",
+              "title": "Voice Agent",
+              "desc": "Answers and makes phone calls in natural speech, and routes complex calls to your team."
+            },
+            {
+              "icon": "Bell Ring",
+              "n": "08",
+              "title": "Reception And Concierge Agent",
+              "desc": "Greets every visitor, guest or caller, answers the common questions and directs them to the right person."
+            }
+          ],
+          "cta": {
+            "q": "Have a different conversation in mind? Tell us what your customers ask and we will build around it.",
+            "label": "Let’s Talk",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "platforms",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "Channels",
+          "title": "On Every Channel Your Customers Use",
+          "intro": "One agent can serve several channels at once, with the same knowledge and the same tone everywhere.",
+          "items": [
+            {
+              "icon": "Phone",
+              "title": "Phone",
+              "desc": "Inbound and outbound voice calls"
+            },
+            {
+              "icon": "Social Whatsapp",
+              "title": "WhatsApp",
+              "desc": "Chat, voice notes and follow-ups"
+            },
+            {
+              "icon": "Globe",
+              "title": "Website",
+              "desc": "Live chat on your site"
+            },
+            {
+              "icon": "Social Instagram",
+              "title": "Instagram And Messenger",
+              "desc": "Direct messages and comments"
+            },
+            {
+              "icon": "Mail",
+              "title": "Email",
+              "desc": "Replies and follow-ups"
+            },
+            {
+              "icon": "Message Square Text",
+              "title": "SMS",
+              "desc": "Reminders and confirmations"
+            },
+            {
+              "icon": "Calendar Days",
+              "title": "CRM And Calendar",
+              "desc": "Every conversation saved, every booking placed"
+            },
+            {
+              "icon": "Database",
+              "title": "Your Own Systems",
+              "desc": "Orders, stock, tickets and customer records"
+            }
+          ],
+          "lang": {
+            "title": "In Your Customers’ Language",
+            "text": "Arabic and English as standard, and other languages when your customers need them. The agent matches your brand’s voice, wording and style in each one."
+          }
+        },
+        {
+          "type": "sizes",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "Built For Your Size",
+          "title": "One Customer Line Or Thousands",
+          "intro": "From a single WhatsApp number to a multi-channel customer operation.",
+          "items": [
+            {
+              "n": "01",
+              "title": "Small Businesses",
+              "desc": "One agent on the channel your customers already use. It answers, books and follows up while you focus on the work."
+            },
+            {
+              "n": "02",
+              "title": "Growing Companies",
+              "desc": "Agents across sales and support, connected to your CRM and calendar, with clear rules for when a person steps in."
+            },
+            {
+              "n": "03",
+              "title": "Large Organisations",
+              "desc": "Multi-channel, multi-language agents across teams and brands, with full conversation records and controlled hand-over."
+            }
+          ]
+        },
+        {
+          "type": "statement",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "How We Start",
+          "title": "We Learn How Your Customers Talk Before We Write A Single Reply.",
+          "body": "What do they ask? What makes them decide? Where do they hesitate? We study your business, your customers and your way of speaking, then build the agent to sound like your best team member, on a good day."
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "06",
+          "eyebrow": "How We Work",
+          "title": "From Your Customers To A Live Agent",
+          "intro": "We learn how your customers talk, you set the tone and the rules, and you approve before anything goes live.",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "Discover",
+              "desc": "We learn what your customers ask, how they talk and what makes them decide."
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "Design",
+              "desc": "You decide how the agent speaks, what it may say and when it hands the conversation over to you."
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "Build",
+              "desc": "We connect it to your channels, your calendar and your CRM, and run test conversations for you to approve."
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "Launch",
+              "desc": "The agent goes live. Every conversation is saved, and you see which leads were booked and what was said."
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "Optimise",
+              "desc": "We review real conversations with you and keep improving answers, tone and hand-over."
+            }
+          ],
+          "cta": {
+            "q": "Want to understand how we work?",
+            "label": "Discover Our Process",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "useCases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "Where It Fits",
+          "title": "Sound Familiar?",
+          "intro": "Real situations from businesses like yours, and what the agent we build for you does about each one.",
+          "items": [
+            {
+              "index": "01",
+              "field": "Real Estate",
+              "quote": "“During the day I’m in meetings and property viewings, and I can’t keep up with every lead. I missed one, and by the time I got back to him he was already working with another broker.”",
+              "label": "What We Build For You",
+              "answer": "The agent we build for you answers every lead the moment it comes in, asks what they are looking for and their budget, and books a meeting in your calendar."
+            },
+            {
+              "index": "02",
+              "field": "Aesthetics Clinics",
+              "quote": "“When I’m in the middle of a treatment, I can’t answer WhatsApp. By the time I’m free, the client has already booked somewhere else.”",
+              "label": "What We Build For You",
+              "answer": "The agent we build for you replies straight away, explains the treatment, answers her questions and books the appointment."
+            },
+            {
+              "index": "03",
+              "field": "Hotels",
+              "quote": "“At check-in time the front desk is packed, and the phone and WhatsApp don’t stop: parking, breakfast hours, room changes.”",
+              "label": "What We Build For You",
+              "answer": "The agent we build for you answers all of these questions, and the front desk team looks after the guests standing in front of them."
+            },
+            {
+              "index": "04",
+              "field": "Car Dealerships",
+              "quote": "“On Fridays dozens of leads come in from the campaign, and by the time the sales team reaches them all, half no longer answer.”",
+              "label": "What We Build For You",
+              "answer": "The agent we build for you talks to every lead immediately, understands which car they want and books a test drive."
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "08",
+          "eyebrow": "Your Rules",
+          "title": "A Person Is Always One Step Away",
+          "items": [
+            {
+              "n": "01",
+              "title": "Smooth Hand-Over",
+              "desc": "When a customer needs a person, the conversation moves to your team with the full history."
+            },
+            {
+              "n": "02",
+              "title": "Your Tone, Your Rules",
+              "desc": "You decide what the agent may say, promise and offer."
+            },
+            {
+              "n": "03",
+              "title": "Full Records",
+              "desc": "Every conversation is logged and connected to your CRM."
+            },
+            {
+              "n": "04",
+              "title": "You Own It",
+              "desc": "The agent, the conversations and the customer data are yours."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "09",
+          "eyebrow": "FAQ",
+          "title": "Questions, Answered",
+          "intro": "Anything else on your mind? Talk to us and we will answer in plain language.",
+          "action": "Ask Us A Question",
+          "items": [
+            {
+              "q": "Will customers feel they are talking to a bot?",
+              "a": "The agent speaks in the tone you set and answers naturally and clearly. If you would like it to introduce itself as a digital assistant, it will."
+            },
+            {
+              "q": "Which languages does it speak?",
+              "a": "Arabic and English as standard, and other languages when your customers need them. It follows your brand’s wording in each."
+            },
+            {
+              "q": "What happens when it doesn’t know the answer?",
+              "a": "It tells the customer honestly and passes the conversation to your team with everything said so far. You set when and to whom."
+            },
+            {
+              "q": "Where does it work?",
+              "a": "On the phone, WhatsApp, your website, Instagram, Messenger and email, and it connects to your CRM and calendar. We set it up on the channels your customers actually use."
+            },
+            {
+              "q": "Can it make phone calls, or only answer them?",
+              "a": "Both. A voice agent can answer incoming calls and make outgoing ones, such as reminders and follow-ups, in the way you define."
+            },
+            {
+              "q": "Does it work for a small business, or only large ones?",
+              "a": "Both. A small business may start with one channel. A large organisation may run several languages and channels at once. We build to your size."
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "10",
+          "eyebrow": "Next Step",
+          "title": "How Many Customers Went Elsewhere Because You Couldn’t Reply In Time?",
+          "body": "The agent we build for you replies to every customer on time, serves them and closes with them, even when you’re busy.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "ai-video-content": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "image",
+          "eyebrow": "Services  ·  AI Video & Content",
+          "title": "Professional Video And Content, Without The Production Costs.",
+          "sub": "Videos, ads and social content built around your brand DNA, for every platform and every audience. We learn your brand first, then produce content that sounds and looks like you.",
+          "buttons": [
+            "Let's Talk",
+            "Message Us On WhatsApp"
+          ],
+          "note": "Clear timeline and price before we start. You own what we build.",
+          "img": "svc-video",
+          "status": "Rendering",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "problem",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "The Problem",
+          "title": "Content That Never Goes Out",
+          "text": "You know that without quality content on social media and in ads, your business isn’t seen. But a traditional production needs photographers, a studio, shoot days and editing, and it takes time. In the end the content either never goes out, or too little of it does.",
+          "build": {
+            "label": "What Exactly We Build",
+            "title": "Content Built Around Your Brand, End To End",
+            "text": "We take content from idea to finished files: concept, script, production, editing, voiceover and captions. Everything starts from your brand DNA: your voice, your message, your offers and your goals. We work from the material you already have or from scratch, at small or large scale, with consistent quality, and you approve every stage.",
+            "items": [
+              "Videos, Reels and ads for every platform",
+              "Scripts, carousels, posts, visuals and product images",
+              "Video editing, voiceover and captions",
+              "Content adapted to each platform and audience",
+              "Small or large production, with the same quality",
+              "Your approval at every stage"
+            ]
+          }
+        },
+        {
+          "type": "features",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "What We Create",
+          "title": "Everything Your Brand Needs To Be Seen",
+          "intro": "One team, every format, one consistent look and voice.",
+          "items": [
+            {
+              "icon": "Package",
+              "n": "01",
+              "title": "Product Videos",
+              "desc": "Short, polished videos that show your products at their best and are ready to run as ads."
+            },
+            {
+              "icon": "Megaphone",
+              "n": "02",
+              "title": "Ads And Campaigns",
+              "desc": "Concepts, scripts and creatives for paid campaigns, with variations to suit each audience."
+            },
+            {
+              "icon": "Smartphone",
+              "n": "03",
+              "title": "Reels And Short-Form",
+              "desc": "Vertical videos made for Instagram, TikTok and YouTube Shorts."
+            },
+            {
+              "icon": "Monitor Play",
+              "n": "04",
+              "title": "Brand And Explainer Videos",
+              "desc": "Clear stories about who you are and what you do, for your website, sales and presentations."
+            },
+            {
+              "icon": "User Round",
+              "n": "05",
+              "title": "Presenter And Avatar Videos",
+              "desc": "A presenter that speaks in your voice, so lessons, updates and announcements need no reshoot."
+            },
+            {
+              "icon": "Audio Lines",
+              "n": "06",
+              "title": "Voiceover, Dubbing And Captions",
+              "desc": "Natural voiceover and accurate captions, with versions in Arabic, English and other languages."
+            },
+            {
+              "icon": "Layout Grid",
+              "n": "07",
+              "title": "Social Content Systems",
+              "desc": "A steady flow of posts, carousels and stories planned around your goals and your calendar."
+            },
+            {
+              "icon": "Image",
+              "n": "08",
+              "title": "Images And Visuals",
+              "desc": "Product images, campaign visuals and branded graphics with a consistent look."
+            },
+            {
+              "icon": "Pen Line",
+              "n": "09",
+              "title": "Scripts And Copy",
+              "desc": "Scripts, captions and messages written in your brand voice."
+            }
+          ],
+          "cta": {
+            "q": "Not sure which format you need? We will recommend it after we learn about your business.",
+            "label": "Let’s Talk",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "platforms",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "Platforms",
+          "title": "Made For Every Platform You Publish On",
+          "intro": "Each platform has its own format, pace and audience. We prepare every piece for where it will run, so it looks native and not repurposed.",
+          "items": [
+            {
+              "icon": "Social Instagram",
+              "title": "Instagram",
+              "desc": "Reels, carousels, stories and posts"
+            },
+            {
+              "icon": "Social Tiktok",
+              "title": "TikTok",
+              "desc": "Short vertical video"
+            },
+            {
+              "icon": "Youtube",
+              "title": "YouTube",
+              "desc": "Long-form and Shorts"
+            },
+            {
+              "icon": "Social Linkedin",
+              "title": "LinkedIn",
+              "desc": "Professional and brand content"
+            },
+            {
+              "icon": "Social Facebook",
+              "title": "Facebook And Meta Ads",
+              "desc": "Campaign creatives"
+            },
+            {
+              "icon": "Target",
+              "title": "Google Ads",
+              "desc": "Video and display assets"
+            },
+            {
+              "icon": "Globe",
+              "title": "Your Website",
+              "desc": "Hero, product and explainer videos"
+            },
+            {
+              "icon": "Social Whatsapp",
+              "title": "WhatsApp And Email",
+              "desc": "Customer-ready content for direct channels"
+            }
+          ],
+          "note": "Every piece is delivered in the sizes and formats you need."
+        },
+        {
+          "type": "sizes",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "Built For Your Size",
+          "title": "One Brand Or Many",
+          "intro": "The same craft, from a first video to a full content operation.",
+          "items": [
+            {
+              "n": "01",
+              "title": "Small Businesses",
+              "desc": "Professional content without a studio or a team. Start with a few pieces, and grow at your own pace."
+            },
+            {
+              "n": "02",
+              "title": "Growing Companies",
+              "desc": "A regular content system across your channels, planned around your offers, launches and seasons."
+            },
+            {
+              "n": "03",
+              "title": "Large Organisations",
+              "desc": "Production at scale across brands, products and markets, with one consistent standard and a clear approval flow."
+            }
+          ]
+        },
+        {
+          "type": "statement",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "How We Start",
+          "title": "Your Brand Comes Before The Content.",
+          "body": "Before we produce anything, we study your brand: your voice, your message, your offers, your audience and your goals. Every video and visual is built from that, so it looks and sounds like you and not like a template."
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "06",
+          "eyebrow": "How We Work",
+          "title": "From Brief To Ready Files",
+          "intro": "You approve the idea and the script before production starts, and we revise until it is exactly what you wanted.",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "Discover",
+              "desc": "You tell us what you want to achieve, who it is for and where it will run. We study your brand DNA."
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "Design",
+              "desc": "We present the concept and the script for your approval before production starts."
+            },
+            {
+              "icon": "Sparkles",
+              "n": "03",
+              "title": "Produce",
+              "desc": "We create the videos and content, from your material or from scratch."
+            },
+            {
+              "icon": "Badge Check",
+              "n": "04",
+              "title": "Review",
+              "desc": "You watch, comment, and we revise until it is exactly what you wanted."
+            },
+            {
+              "icon": "Rocket",
+              "n": "05",
+              "title": "Deliver",
+              "desc": "You receive ready files in every format you need, and we plan what comes next."
+            }
+          ],
+          "cta": {
+            "q": "Want to understand how we work?",
+            "label": "Discover Our Process",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "useCases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "Where It Fits",
+          "title": "Sound Familiar?",
+          "intro": "Real situations from businesses like yours, and what we create for each one.",
+          "items": [
+            {
+              "index": "01",
+              "field": "Online Fashion",
+              "quote": "“My ads use ordinary photos, and I can see they aren’t driving sales. Shooting video for every product is too expensive.”",
+              "label": "What We Build For You",
+              "answer": "We create short product videos you can run as ads right away."
+            },
+            {
+              "index": "02",
+              "field": "Restaurants",
+              "quote": "“I know I should be posting on Instagram, but I don’t have the time or anyone to do it.”",
+              "label": "What We Build For You",
+              "answer": "We prepare regular social content for you from the photos and videos you already have."
+            },
+            {
+              "index": "03",
+              "field": "Courses And Training",
+              "quote": "“I filmed a course, and now every small update means going back to filming.”",
+              "label": "What We Build For You",
+              "answer": "Update a lesson without reshooting, with an avatar that speaks in your voice."
+            },
+            {
+              "index": "04",
+              "field": "Events",
+              "quote": "“The client asks for a recap video of the event, and my editor only delivers it two weeks later.”",
+              "label": "What We Build For You",
+              "answer": "Get a ready recap video quickly, without waiting for an editor."
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "08",
+          "eyebrow": "Our Standard",
+          "title": "Consistent Quality, Always Your Call",
+          "items": [
+            {
+              "n": "01",
+              "title": "Brand-True",
+              "desc": "Everything follows your brand DNA: voice, message, offers and goals."
+            },
+            {
+              "n": "02",
+              "title": "Approval At Every Stage",
+              "desc": "Concept, script and final cut all need your approval."
+            },
+            {
+              "n": "03",
+              "title": "Consistent At Any Scale",
+              "desc": "One piece or a hundred, held to the same standard."
+            },
+            {
+              "n": "04",
+              "title": "You Own It",
+              "desc": "The content we create for you is yours."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "09",
+          "eyebrow": "FAQ",
+          "title": "Questions, Answered",
+          "intro": "Anything else on your mind? Talk to us and we will answer in plain language.",
+          "action": "Ask Us A Question",
+          "items": [
+            {
+              "q": "Do I need to film anything?",
+              "a": "Not always. We can work with the photos, videos and material you already have, or create from scratch."
+            },
+            {
+              "q": "Can I ask for revisions?",
+              "a": "Yes. You approve the concept and the script before production, and we revise the result until it is what you wanted."
+            },
+            {
+              "q": "Who owns the content?",
+              "a": "You do. Everything we create for you belongs to you."
+            },
+            {
+              "q": "Will it fit every platform?",
+              "a": "Yes. We prepare each piece in the format, length and ratio each platform needs."
+            },
+            {
+              "q": "Can the content be in Arabic as well as English?",
+              "a": "Yes. Scripts, voiceover and captions can be made in Arabic, English and other languages, in your brand’s voice."
+            },
+            {
+              "q": "Can you produce at a large scale?",
+              "a": "Yes. We can produce a single piece or a continuous flow across many products, brands and channels, with consistent quality and your approval at each stage."
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "10",
+          "eyebrow": "Next Step",
+          "title": "You Need Content, But Production Takes Too Long?",
+          "body": "No photographers, no studio and no shoot days. Tell us about your brand and your audience, and we will create content that makes customers stop and look.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "ai-systems-automation": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "image",
+          "eyebrow": "Services  ·  AI Systems & Automation",
+          "title": "Complex Work Made Simple And Self-Running.",
+          "sub": "Custom systems and automation for businesses of every size, from a simple solution to the largest and most complex. We learn how your business really works, then build the system around it.",
+          "buttons": [
+            "Let's Talk",
+            "Message Us On WhatsApp"
+          ],
+          "note": "Clear timeline and price before we start. You own what we build.",
+          "img": "svc-systems",
+          "status": "All Systems Synced",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "problem",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "The Problem",
+          "title": "Tools That Don’t Talk To Each Other",
+          "text": "Your business runs on many tools that don’t talk to each other. Information is scattered, orders fall through the cracks, everything needs manual copying, and you have no clear picture of what is happening. As the business grows, the complexity grows with it.",
+          "build": {
+            "label": "What Exactly We Build",
+            "title": "Every Kind Of System, Built Around Your Business",
+            "text": "We build the systems your business runs on and automate the work between them. Information flows on its own, repetitive tasks run without manual effort, and you can see at any moment where everything stands. We connect what you already have, replace what no longer works, and embed AI where it adds real value. Whatever the size of the business or the complexity of the process, we build it to fit.",
+            "items": [
+              "CRM, customer management and sales management",
+              "Connection of all your systems, tools and platforms",
+              "Process automation across departments",
+              "Real-time dashboards, reports and analytics",
+              "Operations, inventory, procurement and logistics systems",
+              "AI embedded inside the systems you already use"
+            ]
+          }
+        },
+        {
+          "type": "features",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "What We Build",
+          "title": "The Systems Behind A Business That Runs Smoothly",
+          "intro": "These are the systems clients ask us for most. If your business needs something else, we design it.",
+          "items": [
+            {
+              "icon": "Users",
+              "n": "01",
+              "title": "CRM And Sales Systems",
+              "desc": "One view of every lead, deal and customer, with follow-ups that happen on time."
+            },
+            {
+              "icon": "Contact",
+              "n": "02",
+              "title": "Customer Management",
+              "desc": "Customer records, history and communication organised in one place and kept up to date."
+            },
+            {
+              "icon": "Plug Zap",
+              "n": "03",
+              "title": "System Integrations",
+              "desc": "Your tools connected, so information moves between them without manual copying."
+            },
+            {
+              "icon": "Workflow",
+              "n": "04",
+              "title": "Workflow And Process Automation",
+              "desc": "Repetitive steps, approvals and hand-offs run automatically across departments."
+            },
+            {
+              "icon": "Chart Column",
+              "n": "05",
+              "title": "Dashboards And Reporting",
+              "desc": "Live numbers and clear reports, so you see where the business stands at any moment."
+            },
+            {
+              "icon": "List Checks",
+              "n": "06",
+              "title": "Operations Systems",
+              "desc": "Planning, task and project tracking that give every team the same picture."
+            },
+            {
+              "icon": "Boxes",
+              "n": "07",
+              "title": "Inventory And Procurement",
+              "desc": "Stock, suppliers and purchasing connected, with alerts before problems appear."
+            },
+            {
+              "icon": "Truck",
+              "n": "08",
+              "title": "Logistics And Delivery",
+              "desc": "Orders, shipments and routes tracked from request to delivery."
+            },
+            {
+              "icon": "Cpu",
+              "n": "09",
+              "title": "AI Inside Your Systems",
+              "desc": "Intelligence added to the tools you already use: classification, summaries, predictions and assistants."
+            }
+          ],
+          "cta": {
+            "q": "Something more specific or more complex? That is where we do our best work.",
+            "label": "Let’s Talk",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "platforms",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "Integrations",
+          "title": "Connected To What You Already Use",
+          "intro": "Most businesses do not need to start over. We connect your existing tools into one working whole, and replace a piece only when it truly helps.",
+          "items": [
+            {
+              "icon": "Users",
+              "title": "CRM And Sales Tools",
+              "desc": "Leads, deals and pipelines"
+            },
+            {
+              "icon": "Banknote",
+              "title": "Accounting And ERP",
+              "desc": "Invoices, payments and finance"
+            },
+            {
+              "icon": "Shopping Cart",
+              "title": "E-Commerce And Marketplaces",
+              "desc": "Orders, products and stock"
+            },
+            {
+              "icon": "Mail",
+              "title": "Email And Calendar",
+              "desc": "Inboxes, invites and reminders"
+            },
+            {
+              "icon": "Social Whatsapp",
+              "title": "WhatsApp And Messaging",
+              "desc": "Customer and team channels"
+            },
+            {
+              "icon": "Database",
+              "title": "Spreadsheets And Databases",
+              "desc": "The data you already keep"
+            },
+            {
+              "icon": "Globe",
+              "title": "Forms, Websites And Apps",
+              "desc": "Where new information comes in"
+            },
+            {
+              "icon": "Server",
+              "title": "Custom And Legacy Systems",
+              "desc": "Through APIs, imports or purpose-built links"
+            }
+          ],
+          "note": "If it holds your data or does part of your work, we can connect it."
+        },
+        {
+          "type": "sizes",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "Built For Your Size",
+          "title": "From A Small Company To A Large Enterprise",
+          "intro": "The same discipline, scaled to your operation.",
+          "items": [
+            {
+              "n": "01",
+              "title": "Small Businesses",
+              "desc": "Simple systems that replace spreadsheets and manual chasing. Easy for your team to use from day one."
+            },
+            {
+              "n": "02",
+              "title": "Growing Companies",
+              "desc": "Connected systems and automation across sales, operations and finance, built so they keep working as you add people, products and branches."
+            },
+            {
+              "n": "03",
+              "title": "Large Organisations",
+              "desc": "Complex, multi-department systems with defined roles, permissions and reporting, delivered in stages and built to scale."
+            }
+          ]
+        },
+        {
+          "type": "statement",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "How We Start",
+          "title": "We Map How Your Business Really Works Before We Build.",
+          "body": "We sit with you and your team and follow the work as it actually happens, including everything done by hand. Only then do we design the system, so it fits your processes and not the other way around."
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "06",
+          "eyebrow": "How We Work",
+          "title": "From Manual Work To A System That Runs",
+          "intro": "We build piece by piece, so you see results along the way and not only at the end.",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "Discover",
+              "desc": "We sit with you and your team and see how the work really flows today, including everything done by hand."
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "Design",
+              "desc": "We present a clear plan: what we will build, what it replaces and what it will change for you."
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "Build",
+              "desc": "We build in stages and connect your tools, so you see progress as it happens."
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "Launch",
+              "desc": "We train your team until everyone works with the system confidently."
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "Optimise",
+              "desc": "We stay available for fixes and improvements, and the system grows with your business."
+            }
+          ],
+          "cta": {
+            "q": "Want to understand how we work?",
+            "label": "Discover Our Process",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "useCases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "Where It Fits",
+          "title": "Sound Familiar?",
+          "intro": "Real situations from businesses like yours, and what the system we build for you does about each one.",
+          "items": [
+            {
+              "index": "01",
+              "field": "Contracting",
+              "quote": "“I run several projects at once, and I don’t really know where I stand on costs until the project ends.”",
+              "label": "What We Build For You",
+              "answer": "We build you a single screen that shows, for each project, how much you’ve spent, how much you’ve received and what is left."
+            },
+            {
+              "index": "02",
+              "field": "Wholesale",
+              "quote": "“Customers order on WhatsApp, by phone and by email, and every now and then an order is forgotten and an angry customer calls.”",
+              "label": "What We Build For You",
+              "answer": "We build you a system that collects every order in one place, so none are forgotten."
+            },
+            {
+              "index": "03",
+              "field": "Law Firms",
+              "quote": "“All the case deadlines are scattered across calendars and emails, and I’m constantly checking I haven’t missed something.”",
+              "label": "What We Build For You",
+              "answer": "We build you a system that brings every deadline together and reminds you in advance."
+            },
+            {
+              "index": "04",
+              "field": "Gyms",
+              "quote": "“A member stops coming, nobody notices, and two months later they cancel.”",
+              "label": "What We Build For You",
+              "answer": "The system we build for you spots who hasn’t come in for a while and sends them a personal message that brings them back."
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "08",
+          "eyebrow": "Our Standard",
+          "title": "Built To Last, And Yours To Keep",
+          "items": [
+            {
+              "n": "01",
+              "title": "You Own It",
+              "desc": "The systems we build and the data in them belong to you."
+            },
+            {
+              "n": "02",
+              "title": "Grows With You",
+              "desc": "Built so new users, products, branches and processes can be added."
+            },
+            {
+              "n": "03",
+              "title": "Your Team Is Trained",
+              "desc": "We train your people until they use the system confidently."
+            },
+            {
+              "n": "04",
+              "title": "A Person Approves",
+              "desc": "You decide which steps run automatically and which need approval."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "09",
+          "eyebrow": "FAQ",
+          "title": "Questions, Answered",
+          "intro": "Anything else on your mind? Talk to us and we will answer in plain language.",
+          "action": "Ask Us A Question",
+          "items": [
+            {
+              "q": "Do I need to replace my systems?",
+              "a": "Not necessarily. In most cases we connect and organise what you already have, and suggest a replacement only where it clearly helps."
+            },
+            {
+              "q": "What if the business grows?",
+              "a": "The system is built to grow with you. New users, products, branches and processes can be added without starting over."
+            },
+            {
+              "q": "Who owns the system in the end?",
+              "a": "You do. What we build for you belongs to you."
+            },
+            {
+              "q": "What about my business data?",
+              "a": "Your data stays yours. You decide who can see and do what, and we explain how it is handled in plain language."
+            },
+            {
+              "q": "Do you only work with large companies?",
+              "a": "No. We build for small businesses, growing companies and large enterprises. The scope changes with the size, the standard of work does not."
+            },
+            {
+              "q": "Can you build something very specific to my industry?",
+              "a": "Yes. We start by learning how your industry and your business work, and then design the system to fit. If something is not the right idea, we will tell you."
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "10",
+          "eyebrow": "Next Step",
+          "title": "How Many Hours A Week Go On Work That Keeps Repeating Itself?",
+          "body": "We turn the most complex processes in your business into a simple system that runs on its own, so your team is free for what really matters.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "ai-strategy-consulting": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "image",
+          "eyebrow": "Services  ·  AI Strategy & Consulting",
+          "title": "Know Exactly What Your Business Should Do With AI.",
+          "sub": "We learn your business in depth, from a small company to a large organisation, and give you a clear plan: what to do, in what order and why. Then we stay with you as far as you want to go.",
+          "buttons": [
+            "Let's Talk",
+            "Message Us On WhatsApp"
+          ],
+          "note": "Clear timeline and price before we start. You own what we build.",
+          "img": "svc-strategy",
+          "status": "Plan Ready",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "problem",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "The Problem",
+          "title": "Everyone Talks About AI. Where Do You Start?",
+          "text": "Everyone is talking about AI, and you feel you have to get into it. But it isn’t clear where to start, what will really help your business and what will just waste money. Without direction, it is easy to buy tools nobody uses.",
+          "build": {
+            "label": "What Exactly We Build",
+            "title": "A Clear Plan, Built Around Your Whole Business",
+            "text": "We start with a complete understanding of your business and connect it to practical solutions and a clear way forward. We identify where AI will create the most value for you and where it isn’t worth the investment, and we give you an organised plan in order of priority. The plan is yours, and it fits the full complexity of your organisation.",
+            "items": [
+              "Full business mapping, from a small business to an enterprise",
+              "Where AI can deliver the most value, and where it cannot",
+              "Clear guidance on what to do and how to do it",
+              "A prioritised action plan",
+              "The right tools and technologies for your case",
+              "Implementation support, team training and ongoing measurement"
+            ]
+          }
+        },
+        {
+          "type": "features",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "What We Do",
+          "title": "Guidance At Every Stage Of Your AI Journey",
+          "intro": "Use one part or all of it. Every engagement starts from your business, not from a package.",
+          "items": [
+            {
+              "icon": "Map",
+              "n": "01",
+              "title": "Business Mapping",
+              "desc": "We study how your organisation works today: teams, processes, tools and goals."
+            },
+            {
+              "icon": "Search",
+              "n": "02",
+              "title": "Opportunity Assessment",
+              "desc": "We find where AI will save the most time and money, and where it is not worth it."
+            },
+            {
+              "icon": "List Checks",
+              "n": "03",
+              "title": "Prioritised Action Plan",
+              "desc": "A clear roadmap in order of impact, with what to do first and why."
+            },
+            {
+              "icon": "Cpu",
+              "n": "04",
+              "title": "Tool And Technology Selection",
+              "desc": "An honest recommendation of the right tools for your needs, size and budget."
+            },
+            {
+              "icon": "Shield Check",
+              "n": "05",
+              "title": "Safe And Responsible Use",
+              "desc": "Clear rules for data, approvals and human oversight, so you can start without risk."
+            },
+            {
+              "icon": "Handshake",
+              "n": "06",
+              "title": "Implementation Support",
+              "desc": "We guide your team through delivery, or build it for you if you wish."
+            },
+            {
+              "icon": "Graduation Cap",
+              "n": "07",
+              "title": "Team Training",
+              "desc": "Practical training in plain language, so your people use AI with confidence."
+            },
+            {
+              "icon": "Trending Up",
+              "n": "08",
+              "title": "Measurement And Improvement",
+              "desc": "We define what success looks like, track it and keep refining."
+            }
+          ],
+          "cta": {
+            "q": "The plan is yours. You decide whether to carry it out with us, on your own or with someone else.",
+            "label": "Let’s Talk",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "platforms",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "Scope",
+          "title": "Every Part Of The Business Is On The Table",
+          "intro": "AI can help in more places than most owners expect, and in fewer than the tools’ sellers suggest. We look at the whole picture, and tell you plainly where it matters.",
+          "items": [
+            {
+              "icon": "Megaphone",
+              "title": "Sales And Marketing",
+              "desc": "Leads, content, follow-up and campaigns"
+            },
+            {
+              "icon": "Headset",
+              "title": "Customer Service",
+              "desc": "Enquiries, support and retention"
+            },
+            {
+              "icon": "Workflow",
+              "title": "Operations",
+              "desc": "Processes, scheduling and delivery"
+            },
+            {
+              "icon": "Banknote",
+              "title": "Finance And Admin",
+              "desc": "Documents, reporting and back-office work"
+            },
+            {
+              "icon": "Users",
+              "title": "HR And Recruitment",
+              "desc": "Hiring, onboarding and internal requests"
+            },
+            {
+              "icon": "Chart Column",
+              "title": "Data And Reporting",
+              "desc": "What you track and how you decide"
+            },
+            {
+              "icon": "Cpu",
+              "title": "Technology And Tools",
+              "desc": "What you use, what overlaps, what is missing"
+            },
+            {
+              "icon": "User Round",
+              "title": "People And Skills",
+              "desc": "Readiness, training and adoption"
+            }
+          ]
+        },
+        {
+          "type": "sizes",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "Built For Your Size",
+          "title": "The Right Plan For Your Size",
+          "intro": "Recommendations are shaped by the scale, budget and complexity of your business.",
+          "items": [
+            {
+              "n": "01",
+              "title": "Small Businesses",
+              "desc": "A short, practical plan that shows the few things most worth doing first, without wasted spend."
+            },
+            {
+              "n": "02",
+              "title": "Growing Companies",
+              "desc": "A structured roadmap across teams, so AI grows with the business in the right order."
+            },
+            {
+              "n": "03",
+              "title": "Large Organisations",
+              "desc": "A full assessment across departments and systems, with a phased plan that respects your complexity."
+            }
+          ]
+        },
+        {
+          "type": "statement",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "How We Start",
+          "title": "A Good Plan Starts With Good Questions.",
+          "body": "We spend the time to understand your business, your processes, your people and your goals before we recommend anything. That is why our advice is specific to you, and why we can say honestly when something is not worth doing."
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "06",
+          "eyebrow": "How We Work",
+          "title": "From Questions To A Clear Plan",
+          "intro": "Five steps that end with an organised plan in order of priority. The plan is yours.",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "Discover",
+              "desc": "We learn your business, your processes and your goals."
+            },
+            {
+              "icon": "Search",
+              "n": "02",
+              "title": "Assess",
+              "desc": "We mark where AI will save you the most time and money, and where it isn’t worth the investment."
+            },
+            {
+              "icon": "Layers",
+              "n": "03",
+              "title": "Plan",
+              "desc": "You receive an organised plan in order of priority, with what to do first and why."
+            },
+            {
+              "icon": "Handshake",
+              "n": "04",
+              "title": "Support",
+              "desc": "If you wish, we guide you through implementation, train your team, or build it for you."
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "Measure",
+              "desc": "We track the results against the goals we set together, and keep improving."
+            }
+          ],
+          "cta": {
+            "q": "Want to understand how we work?",
+            "label": "Discover Our Process",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "useCases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "Where It Fits",
+          "title": "Sound Familiar?",
+          "intro": "Real situations from businesses like yours, and how a clear plan helps each one.",
+          "items": [
+            {
+              "index": "01",
+              "field": "Retail",
+              "quote": "“I hear everyone is bringing in AI, but I don’t know where to start and I don’t want to burn money on tools.”",
+              "label": "What We Build For You",
+              "answer": "We go through your business with you and show you the three things most worth doing first."
+            },
+            {
+              "index": "02",
+              "field": "Finance",
+              "quote": "“I want to use AI, but I’m worried about what will happen to my clients’ data.”",
+              "label": "What We Build For You",
+              "answer": "We build you a plan that shows what can be done safely and how to start without risk."
+            },
+            {
+              "index": "03",
+              "field": "Manufacturing",
+              "quote": "“I feel the work on the factory floor isn’t efficient, but I can’t point to where.”",
+              "label": "What We Build For You",
+              "answer": "We map the processes with you and show you where the time and money go."
+            },
+            {
+              "index": "04",
+              "field": "Travel Agencies",
+              "quote": "“My team spends hours preparing quotes, and most customers never book.”",
+              "label": "What We Build For You",
+              "answer": "We show you how to shorten quote preparation, so your team can work on more customers."
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "08",
+          "eyebrow": "What You Get",
+          "title": "Clarity You Can Act On",
+          "items": [
+            {
+              "n": "01",
+              "title": "A Clear Picture",
+              "desc": "Where your business stands and where AI fits in it."
+            },
+            {
+              "n": "02",
+              "title": "A Prioritised Plan",
+              "desc": "What to do first, what comes next and why."
+            },
+            {
+              "n": "03",
+              "title": "Honest Advice",
+              "desc": "What is worth doing, and what is not."
+            },
+            {
+              "n": "04",
+              "title": "It Is Yours",
+              "desc": "The plan belongs to you, whoever carries it out."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "09",
+          "eyebrow": "FAQ",
+          "title": "Questions, Answered",
+          "intro": "Anything else on your mind? Talk to us and we will answer in plain language.",
+          "action": "Ask Us A Question",
+          "items": [
+            {
+              "q": "Do I have to build with you after the consultation?",
+              "a": "No. The plan is yours, and you decide whether to implement it with us, on your own or with someone else."
+            },
+            {
+              "q": "Do I need technical knowledge to work with you?",
+              "a": "No. We explain everything in plain language, and we guide you through each decision."
+            },
+            {
+              "q": "What do I get at the end?",
+              "a": "An organised plan that shows what is worth doing, in what order and why."
+            },
+            {
+              "q": "Is it suitable for a small business?",
+              "a": "Yes. The recommendations are built around your business’s size and budget."
+            },
+            {
+              "q": "Do you work with large organisations as well?",
+              "a": "Yes. We map the business in full, across departments and systems, and build a phased plan that fits its complexity."
+            },
+            {
+              "q": "Can you help us carry out the plan?",
+              "a": "Yes, if you wish. We can guide your team through implementation, train them, and build the solutions ourselves, from agents and automation to content."
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "10",
+          "eyebrow": "Next Step",
+          "title": "Not Sure Where To Start? This Is Exactly The Place.",
+          "body": "One conversation with us, and you’ll know what your business should do with AI.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "about": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "hub",
+          "eyebrow": "About AI4U",
+          "title": "Years Of Experience. Hundreds Of Solutions. Every Field.",
+          "sub": "AI4U has been developing artificial intelligence solutions for businesses for several years: intelligent agents, operations and automation systems, and content and video, for businesses of every sector and size.",
+          "buttons": [
+            "Let's Talk",
+            "Message Us On WhatsApp"
+          ],
+          "note": "Clear timeline and price before we start. You own what we build.",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "story",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "Our Story",
+          "title": "AI Only Succeeds When It Is Built Around Your Business",
+          "lead": "In years of designing and building intelligent agents, automation systems, content and video, we have learned one thing: AI only succeeds when it is built around the way a business really works.",
+          "text": "That is why every solution we deliver starts with a deep understanding of the business, is built with care, and is embedded until it becomes a natural part of everyday work.",
+          "motto": {
+            "label": "Our Core Message",
+            "text": "AI Should Work Around Your Business. Not The Other Way Around."
+          }
+        },
+        {
+          "type": "serviceCards",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "What We Do",
+          "title": "Five Services. One Partner.",
+          "intro": "Every solution is built around the way your business really works, and embedded until it becomes a natural part of everyday work.",
+          "items": [
+            {
+              "slug": "ai-agents",
+              "img": "svc-agents",
+              "icon": "Agents",
+              "n": "01",
+              "title": "AI Agents",
+              "desc": "Agents that handle emails, documents, follow-ups and reports, end to end.",
+              "link": "Explore Service"
+            },
+            {
+              "slug": "conversational-ai",
+              "img": "svc-conversational",
+              "icon": "Conversational",
+              "n": "02",
+              "title": "Conversational AI Agents",
+              "desc": "Sales and service by voice and chat, in Arabic and English, 24/7.",
+              "link": "Explore Service"
+            },
+            {
+              "slug": "ai-video-content",
+              "img": "svc-video",
+              "icon": "Video",
+              "n": "03",
+              "title": "AI Video & Content",
+              "desc": "Videos, Reels, ads and posts built on your brand DNA.",
+              "link": "Explore Service"
+            },
+            {
+              "slug": "ai-systems-automation",
+              "img": "svc-systems",
+              "icon": "Systems",
+              "n": "04",
+              "title": "AI Systems & Automation",
+              "desc": "Custom systems that connect your tools and automate your processes.",
+              "link": "Explore Service"
+            },
+            {
+              "slug": "ai-strategy-consulting",
+              "img": "svc-strategy",
+              "icon": "Strategy",
+              "n": "05",
+              "title": "AI Strategy & Consulting",
+              "desc": "A clear map of where AI adds value, and a plan to get there.",
+              "link": "Explore Service"
+            }
+          ],
+          "cta": {
+            "q": "Want to explore what we build?",
+            "label": "Explore All Services",
+            "href": "/services"
+          }
+        },
+        {
+          "type": "why",
+          "bg": "linear-gradient(180deg,rgba(244,249,254,1.0) 0%,rgba(238,245,252,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "Why AI4U",
+          "title": "Why Businesses Choose Us",
+          "intro": "We know the challenges of businesses first-hand, and we can tell the difference between a solution that looks good in a presentation and one that holds up in real work.",
+          "items": [
+            {
+              "n": "01",
+              "title": "Proven Experience In The Field",
+              "desc": "We have worked with businesses across many different fields, and we know their challenges first-hand."
+            },
+            {
+              "n": "02",
+              "title": "Understanding Before Building",
+              "desc": "We learn your processes, your customers and your team before we propose a solution."
+            },
+            {
+              "n": "03",
+              "title": "Built Precisely For You",
+              "desc": "No ready-made templates. Every agent, system and piece of content is designed around your business."
+            },
+            {
+              "n": "04",
+              "title": "Full Control And Transparency",
+              "desc": "You decide what the system does on its own and what comes to you, and you can always see why."
+            },
+            {
+              "n": "05",
+              "title": "Your Ownership",
+              "desc": "The system, the content and the data belong to you. Your business and customer data always stays yours."
+            },
+            {
+              "n": "06",
+              "title": "A Long-Term Partnership",
+              "desc": "We keep monitoring, measuring and improving, so the solution grows with your business."
+            }
+          ],
+          "cta": {
+            "q": "Want to see how we work?",
+            "label": "See How We Work",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "04",
+          "eyebrow": "How We Work",
+          "title": "From First Conversation To Lasting Value",
+          "intro": "A clear, collaborative process. You approve every step, and you always know what comes next.",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Search",
+              "n": "01",
+              "title": "Discover",
+              "desc": "We learn your business, your goals and how your team works today.",
+              "getLabel": "You Get",
+              "get": "A clear map of your needs and priorities."
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "Design",
+              "desc": "We shape the right solution and agree on scope, timeline and price.",
+              "getLabel": "You Get",
+              "get": "A written plan with a clear timeline and price."
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "Build",
+              "desc": "We build and test the solution around your workflows and tools.",
+              "getLabel": "You Get",
+              "get": "A working solution, tested with your team."
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "Implement",
+              "desc": "We go live smoothly and train your team to use it with confidence.",
+              "getLabel": "You Get",
+              "get": "A live solution and a trained team."
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "Refine",
+              "desc": "We support you, measure what matters and keep improving.",
+              "getLabel": "You Get",
+              "get": "Ongoing support and regular improvements."
+            }
+          ],
+          "cta": {
+            "q": "Want to understand how we work?",
+            "label": "Discover Our Process",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "Next Step",
+          "title": "Let’s Get To Know Your Business.",
+          "body": "Tell us what you are looking for, and we’ll show you how our experience becomes a solution that works for you.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "how-we-work": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "How We Work",
+          "title": "To Build It Right, We Have To Understand Your Business As Well As You Do.",
+          "sub": "Before we build anything, we learn how your business really works: who your customers are, where the time goes and what is holding you back. Only then do we decide what to build.",
+          "buttons": [
+            "Let's Talk",
+            "Message Us On WhatsApp"
+          ],
+          "note": "Clear timeline and price before we start. You own what we build.",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "01",
+          "eyebrow": "In Practice",
+          "title": "What It Looks Like In Practice",
+          "intro": "Six clear steps. You see and approve every stage, and you always know what comes next.",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "Listen",
+              "desc": "A conversation where you tell us about your business, and we ask until we understand it as well as you do."
+            },
+            {
+              "icon": "Search",
+              "n": "02",
+              "title": "Map",
+              "desc": "We look at how the work flows today, including everything done by hand."
+            },
+            {
+              "icon": "Layers",
+              "n": "03",
+              "title": "Propose",
+              "desc": "You get a clear proposal of what we will build, why, and what it will change in your day to day."
+            },
+            {
+              "icon": "Box",
+              "n": "04",
+              "title": "Build With You",
+              "desc": "We build in stages, and you see and approve every stage."
+            },
+            {
+              "icon": "Graduation Cap",
+              "n": "05",
+              "title": "Implement",
+              "desc": "We teach you and your team to work with what we built."
+            },
+            {
+              "icon": "Life Buoy",
+              "n": "06",
+              "title": "Stay With You",
+              "desc": "We keep monitoring, fixing and improving."
+            }
+          ]
+        },
+        {
+          "type": "why",
+          "bg": "linear-gradient(180deg,rgba(244,249,254,1.0) 0%,rgba(238,245,252,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "Our Principles",
+          "title": "What Matters \nTo Us",
+          "intro": "Four principles guide every project, from the first conversation to long after delivery.",
+          "items": [
+            {
+              "n": "01",
+              "title": "Transparency",
+              "desc": "You always know what we are building, where we stand and what the system is doing."
+            },
+            {
+              "n": "02",
+              "title": "You Stay In Control",
+              "desc": "You decide what the agent or system does on its own and what comes to you."
+            },
+            {
+              "n": "03",
+              "title": "It’s All Yours",
+              "desc": "The system, the content and the data belong to you."
+            },
+            {
+              "n": "04",
+              "title": "Plain Language",
+              "desc": "No technical jargon. We explain everything so it is clear."
+            }
+          ],
+          "cta": {
+            "q": "Want to know who we are?",
+            "label": "About AI4U",
+            "href": "/about"
+          }
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "Next Step",
+          "title": "Want To See How It Would Look In Your Business?",
+          "body": "Tell us about your business, and we’ll show you the right place to start.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "case-studies": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "Case Studies",
+          "title": "What AI Looks Like Inside A Real Business.",
+          "sub": "Scenarios that show what we build and how it works day to day. Names and results are added only after a real project, with the client’s permission.",
+          "buttons": [
+            "Let's Talk",
+            "Message Us On WhatsApp"
+          ],
+          "note": "Clear timeline and price before we start. You own what we build.",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "cases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(245,249,253,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "Scenarios",
+          "title": "Built For Businesses Like Yours",
+          "intro": "Every scenario follows the same path: the challenge, what we build, and the result, which we publish only with permission.",
+          "items": [
+            {
+              "industry": "Real Estate",
+              "img": "[CASE IMAGE]",
+              "icon": "Building 2",
+              "title": "Faster Replies To Property Leads",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "Leads arrive from portals, WhatsApp and calls at all hours, and many wait too long for a reply."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "A conversational AI agent in Arabic and English that answers, qualifies and books viewings, connected to the CRM."
+                },
+                {
+                  "label": "The Result",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "Logistics",
+              "img": "[CASE IMAGE]",
+              "icon": "Truck",
+              "title": "Connected Operations, Less Manual Work",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "Orders, shipment updates and reports are handled by hand across separate systems."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "Connected systems and AI agents that update data, track orders and send real-time reports."
+                },
+                {
+                  "label": "The Result",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "Aesthetics Clinic",
+              "img": "[CASE IMAGE]",
+              "icon": "Sparkles",
+              "title": "Smoother Bookings And Steady Content",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "The front desk spends hours on WhatsApp questions, bookings and reminders."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "A WhatsApp and voice agent for bookings and reminders, plus on-brand content every month."
+                },
+                {
+                  "label": "The Result",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "Customer Service",
+              "img": "[CASE IMAGE]",
+              "icon": "Message Circle",
+              "title": "A Smarter Customer Service Experience",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "Customers wait for answers outside working hours, and simple questions keep the team away from the complex ones."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "A conversational AI agent that answers common questions instantly in Arabic and English, and hands complex cases to the team with the full conversation."
+                },
+                {
+                  "label": "The Result",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "Operations",
+              "img": "[CASE IMAGE]",
+              "icon": "Layers",
+              "title": "Streamlining Operations With Automation",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "Information lives in separate tools, and the team copies data by hand from one system to another."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "A connected system that moves information between tools on its own and shows the status of every task in one place."
+                },
+                {
+                  "label": "The Result",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "Marketing",
+              "img": "[CASE IMAGE]",
+              "icon": "Sparkles",
+              "title": "AI Powered Content For A Campaign",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "A campaign needs a steady flow of videos and posts, and a traditional production takes too long to keep up."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "AI video and social content built on the brand, delivered in every format and size the campaign needs."
+                },
+                {
+                  "label": "The Result",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            }
+          ],
+          "cta": {
+            "q": "Have a similar challenge in your business?",
+            "label": "Let’s Talk",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "02",
+          "eyebrow": "How We Work",
+          "title": "From First Conversation To Lasting Value",
+          "intro": "A clear, collaborative process. You approve every step, and you always know what comes next.",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Search",
+              "n": "01",
+              "title": "Discover",
+              "desc": "We learn your business, your goals and how your team works today.",
+              "getLabel": "You Get",
+              "get": "A clear map of your needs and priorities."
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "Design",
+              "desc": "We shape the right solution and agree on scope, timeline and price.",
+              "getLabel": "You Get",
+              "get": "A written plan with a clear timeline and price."
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "Build",
+              "desc": "We build and test the solution around your workflows and tools.",
+              "getLabel": "You Get",
+              "get": "A working solution, tested with your team."
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "Implement",
+              "desc": "We go live smoothly and train your team to use it with confidence.",
+              "getLabel": "You Get",
+              "get": "A live solution and a trained team."
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "Refine",
+              "desc": "We support you, measure what matters and keep improving.",
+              "getLabel": "You Get",
+              "get": "Ongoing support and regular improvements."
+            }
+          ],
+          "cta": {
+            "q": "Want to understand how we work?",
+            "label": "Discover Our Process",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "Next Step",
+          "title": "Let’s Build Your Story Next.",
+          "body": "Tell us what you want to improve, and we’ll show you what it could look like in your business.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "insights": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "Insights",
+          "title": "Practical AI Ideas For Your Business.",
+          "sub": "Short, clear articles on where AI helps, how to start and what to avoid. No jargon, just ideas you can use."
+        },
+        {
+          "type": "insightsList",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "All Articles",
+          "filters": [
+            "All",
+            "Use Cases",
+            "Strategy",
+            "Content"
+          ],
+          "items": [
+            {
+              "img": "insight-use-cases",
+              "tag": "Use Cases",
+              "time": "6 min read",
+              "title": "5 Practical Ways To Use AI In Your Business Today",
+              "excerpt": "Small, practical first steps that sit close to the work your team already does every day.",
+              "link": "Read Article"
+            },
+            {
+              "img": "insight-strategy",
+              "tag": "Strategy",
+              "time": "8 min read",
+              "title": "From Idea To Impact: Building An AI Roadmap",
+              "excerpt": "How to decide what to build first, what to leave for later and what isn’t worth the investment.",
+              "link": "Read Article"
+            },
+            {
+              "img": "insight-content",
+              "tag": "Content",
+              "time": "5 min read",
+              "title": "How AI Is Changing Business Content Creation",
+              "excerpt": "Video, ads and social content without a production day, built on your brand and your material.",
+              "link": "Read Article"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "Next Step",
+          "title": "Let's Talk About Your Business.",
+          "body": "Tell us what you want to improve. We will listen first, then show you where AI can help, in plain language and with a clear plan.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "article": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "Insights  ·  Use Cases",
+          "title": "5 Practical Ways To Use AI In Your Business Today",
+          "sub": "AI does not have to start with a big project. The most useful first steps are small, practical and close to the work your team already does.",
+          "meta": "6 min read  ·  [PUBLISH DATE]  ·  By the AI4U team"
+        },
+        {
+          "type": "article",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "toc": {
+            "index": "01",
+            "label": "In This Article",
+            "items": [
+              "Reply To Every Customer On Time",
+              "Take Repetitive Admin Off Your Team",
+              "Create Content Without A Production Day",
+              "Connect The Tools You Already Use",
+              "Start With A Clear Plan"
+            ]
+          },
+          "motto": {
+            "label": "Next Step",
+            "text": "Want to see which of these fits your business first?",
+            "button": "Let’s Talk"
+          },
+          "blocks": [
+            {
+              "k": "intro",
+              "text": "The businesses that get the most from AI rarely start with the most ambitious idea. They start where time is lost every day, where customers wait, or where work is done by hand again and again. Here are five places to begin."
+            },
+            {
+              "k": "point",
+              "n": "01",
+              "title": "Reply To Every Customer On Time",
+              "text": "A conversational agent answers WhatsApp and website messages the moment they arrive, in Arabic and English. It books meetings, answers common questions and hands complex conversations to your team with the full context."
+            },
+            {
+              "k": "point",
+              "n": "02",
+              "title": "Take Repetitive Admin Off Your Team",
+              "text": "Reports, reminders, follow-ups and document requests follow clear rules. An AI agent can run them from start to finish inside the systems you already use, and bring you only what needs a decision."
+            },
+            {
+              "k": "point",
+              "n": "03",
+              "title": "Create Content Without A Production Day",
+              "text": "AI video and content let you publish product videos, ads and social posts from the material you already have, tailored to your brand, your audience and every platform."
+            },
+            {
+              "k": "quote",
+              "text": "AI should work around your business. Not the other way around."
+            },
+            {
+              "k": "point",
+              "n": "04",
+              "title": "Connect The Tools You Already Use",
+              "text": "When orders, leads and tasks live in separate tools, things fall through the cracks. A connected system brings them into one place and keeps everyone working from the same picture."
+            },
+            {
+              "k": "point",
+              "n": "05",
+              "title": "Start With A Clear Plan",
+              "text": "Before buying tools, map where AI will create real value in your business and where it isn’t worth it. A focused assessment saves time, money and frustration."
+            },
+            {
+              "k": "rule"
+            },
+            {
+              "k": "closing",
+              "text": "The right place to start is different for every business. If you are not sure where yours is, one conversation is usually enough to find it."
+            }
+          ],
+          "img": "insight-use-cases"
+        },
+        {
+          "type": "related",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "Keep Reading",
+          "title": "Related Insights",
+          "items": [
+            {
+              "img": "insight-strategy",
+              "tag": "Strategy",
+              "title": "From Idea To Impact: Building An AI Roadmap",
+              "link": "Read Article"
+            },
+            {
+              "img": "insight-content",
+              "tag": "Content",
+              "title": "How AI Is Changing Business Content Creation",
+              "link": "Read Article"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "Next Step",
+          "title": "Let's Talk About Your Business.",
+          "body": "Tell us what you want to improve. We will listen first, then show you where AI can help, in plain language and with a clear plan.",
+          "buttons": [
+            "Let's Talk",
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "contact",
+          "eyebrow": "Contact",
+          "title": "Every Good Solution Starts With One Conversation.",
+          "sub": "Tell us about your business, your challenges and what you would like to improve. We’ll get back to you for a focused call and show you which solutions can create the most value.",
+          "buttons": [
+            "Send, And We’ll Get Back To You"
+          ],
+          "direct": [
+            {
+              "icon": "Social Whatsapp",
+              "label": "WhatsApp",
+              "value": "+971 50 825 5251"
+            },
+            {
+              "icon": "Mail",
+              "label": "Email",
+              "value": "[EMAIL]"
+            },
+            {
+              "icon": "Map Pin",
+              "label": "Location",
+              "value": "United Arab Emirates"
+            }
+          ],
+          "formNote": "No commitment and no pressure. Your details are used only to get back to you.",
+          "form": {
+            "title": "Tell Us About Your Business",
+            "note": "All fields are required unless marked optional.",
+            "labels": [
+              "Full Name",
+              "Business Name",
+              "Phone",
+              "Email",
+              "What Are You Interested In?",
+              "AI Agents",
+              "Conversational AI",
+              "AI Video & Content",
+              "AI Systems & Automation",
+              "AI Strategy & Consulting",
+              "Not Sure Yet",
+              "Message (Optional)"
+            ],
+            "placeholders": [
+              "Your full name",
+              "Your business",
+              "50 123 4567",
+              "name@company.com",
+              "Briefly tell us what you need"
+            ],
+            "send": "Send, And We’ll Get Back To You"
+          },
+          "hrefs": [
+            "/contact"
+          ]
+        },
+        {
+          "type": "afterSend",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "What Happens Next",
+          "title": "What Happens After You Send",
+          "intro": "A short, focused process. You get a clear recommendation, whatever you decide.",
+          "items": [
+            {
+              "n": "01",
+              "title": "We Review Your Request",
+              "desc": "We learn about your business before the call, so it is focused from the first minute."
+            },
+            {
+              "n": "02",
+              "title": "Intro Call",
+              "desc": "We understand your needs, your processes and your goals."
+            },
+            {
+              "n": "03",
+              "title": "A Clear Direction",
+              "desc": "You get our professional recommendation on the right next step for your business."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "Next Step",
+          "title": "Prefer To Talk Now?",
+          "body": "Message us on WhatsApp and we’ll pick it up from there.",
+          "buttons": [
+            "Chat On WhatsApp"
+          ],
+          "hrefs": [
+            "wa"
+          ]
+        }
+      ],
+      "privacy": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "Legal",
+          "title": "Privacy Policy",
+          "sub": "How AI4U collects, uses and protects the information you share with us.",
+          "note": "Effective date: [EFFECTIVE DATE]",
+          "noteIcon": "calendar"
+        },
+        {
+          "type": "legal",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "tocLabel": "On This Page",
+          "intro": [
+            {
+              "k": "lead",
+              "text": "AI4U (\"AI4U\", \"we\", \"us\", or \"our\") is an AI agency operating in the United Arab Emirates. This Privacy Policy explains how we collect, use, store, and share personal data when you visit <a1>ai4u.ae</a1> (the \"Website\"), submit the Website contact form, or message us on WhatsApp at +971 50 825 5251."
+            },
+            {
+              "k": "p",
+              "text": "This Policy is intended to align with Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (the \"PDPL\") and other applicable UAE laws."
+            },
+            {
+              "k": "p",
+              "text": "The data controller is STRATEX DIGITAL FZE LLC, trade license no. 2629813812888, registered at Ajman Free Zone, Ajman, United Arab Emirates."
+            },
+            {
+              "k": "p",
+              "text": "For privacy questions, email [EMAIL] or write to the address above. You may also contact us on WhatsApp at +971 50 825 5251."
+            }
+          ],
+          "sections": [
+            {
+              "n": "01",
+              "title": "The Data We Collect",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "We collect only what we need to respond to you and to operate the Website."
+                },
+                {
+                  "k": "h",
+                  "text": "Information You Give Us"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "Contact form: your name, business name, phone number, email address, the service you are interested in, and your message.",
+                    "WhatsApp: your WhatsApp number, your name as shown on WhatsApp, and the content of your messages to us.",
+                    "Email or other direct contact: the details and message you choose to send."
+                  ]
+                },
+                {
+                  "k": "h",
+                  "text": "Information Collected Automatically"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "Technical and usage data, such as IP address, browser type, device type, pages visited, referring site, and approximate location derived from your IP address.",
+                    "Cookie and similar technology data, as described in section 5."
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "We do not ask you to send special categories of personal data (such as health, biometric, or religious data) through the Website. Please do not include such information in a form or message."
+                }
+              ]
+            },
+            {
+              "n": "02",
+              "title": "How We Use Your Data",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "We use personal data to:"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "Respond to inquiries and discuss our services with you.",
+                    "Understand which service you are interested in and prepare a relevant reply.",
+                    "Operate, secure, and improve the Website.",
+                    "Measure how the Website is used, including through analytics tools.",
+                    "Comply with legal and regulatory obligations in the UAE.",
+                    "Keep records of our communications with you."
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "We do not sell your personal data. We do not use it for automated decision-making that produces legal or similarly significant effects about you."
+                }
+              ]
+            },
+            {
+              "n": "03",
+              "title": "Legal Bases",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "Under the PDPL, we process personal data on one or more of these bases:"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "Your consent, for example when you submit the contact form, message us on WhatsApp, or accept optional cookies.",
+                    "Steps taken at your request before entering into a contract, when you ask us about our services.",
+                    "Our legitimate interests in operating a professional website, responding to business inquiries, and keeping the Website secure, provided these interests do not override your rights.",
+                    "Compliance with a legal obligation that applies to us."
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "You may withdraw consent at any time by contacting us at [EMAIL]. Withdrawal does not affect processing that already took place."
+                }
+              ]
+            },
+            {
+              "n": "04",
+              "title": "Who We Share Data With",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "We share personal data only with parties who help us operate the Website and communicate with you, and only as needed for that purpose:"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "Meta Platforms, for WhatsApp Business messaging when you contact us at +971 50 825 5251. Meta processes that communication under its own terms and privacy policy.",
+                    "Website hosting and infrastructure providers that store and serve the Website.",
+                    "Analytics providers that help us understand Website usage.",
+                    "AI and cloud service providers that may support internal operations, for example drafting a reply or organizing an inquiry. We do not use your inquiry to train public AI models.",
+                    "Professional advisers (such as lawyers or accountants) and competent authorities, when required by law or to protect our legal rights."
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "These parties act as processors or independent controllers, as applicable. We require processors to protect your data and to use it only on our instructions."
+                }
+              ]
+            },
+            {
+              "n": "05",
+              "title": "Cookies",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "The Website may use cookies and similar technologies:"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "Essential cookies, which are needed for the Website to function and stay secure.",
+                    "Analytics cookies, to understand how visitors use the Website."
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "Essential cookies do not require consent. Analytics or other non-essential cookies are used only if you consent, where consent is required. You can control cookies in your browser settings. Blocking some cookies may affect how the Website works."
+                }
+              ]
+            },
+            {
+              "n": "06",
+              "title": "How Long We Keep Data",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "We keep personal data only for as long as needed for the purposes above:"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "Contact form, WhatsApp, and email inquiries: for as long as needed to handle your request, and then for a reasonable period in our business records (typically up to 24 months), unless a longer period is required by law or by a later engagement.",
+                    "If we enter into a service agreement with you, related records are kept for the term of that agreement and for any period required by UAE law after it ends.",
+                    "Analytics and technical logs: for a short period, typically up to 12 months."
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "When we no longer need the data, we delete it or irreversibly anonymize it."
+                }
+              ]
+            },
+            {
+              "n": "07",
+              "title": "Security",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "We take appropriate technical and organizational measures to protect personal data against unauthorized access, loss, misuse, or alteration. No method of transmission or storage is completely secure. If a data breach occurs that must be reported under the PDPL, we will notify the UAE Data Office and affected individuals as required."
+                }
+              ]
+            },
+            {
+              "n": "08",
+              "title": "Transfers Outside The UAE",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "Some of our service providers may process or store data outside the United Arab Emirates. When we transfer personal data outside the UAE, we do so in line with the PDPL. That may include transferring to a jurisdiction that the UAE Data Office considers adequate, using appropriate contractual or other legally recognized safeguards, or relying on another lawful ground permitted under the PDPL, such as your consent where required."
+                }
+              ]
+            },
+            {
+              "n": "09",
+              "title": "Your Rights",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "Subject to the PDPL and any permitted exceptions, you have the right to:"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "Request access to the personal data we hold about you.",
+                    "Request correction of inaccurate or incomplete data.",
+                    "Request erasure of your data in certain cases.",
+                    "Request restriction of, or object to, certain processing.",
+                    "Withdraw consent where processing is based on consent.",
+                    "Request data portability, where applicable.",
+                    "Lodge a complaint with the UAE Data Office."
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "To exercise these rights, contact us at [EMAIL]. We may need to verify your identity before we respond. We will respond within the time required by law."
+                }
+              ]
+            },
+            {
+              "n": "10",
+              "title": "Children",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "The Website and our services are directed at businesses and adults. We do not knowingly collect personal data from children under 18. If you believe a child has provided us with personal data, please contact us and we will delete it."
+                }
+              ]
+            },
+            {
+              "n": "11",
+              "title": "Changes To This Policy",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "We may update this Privacy Policy from time to time. The updated version will be posted on this page with a new effective date. Please review it periodically."
+                }
+              ]
+            },
+            {
+              "n": "12",
+              "title": "Contact",
+              "blocks": [
+                {
+                  "k": "box",
+                  "items": [
+                    "STRATEX DIGITAL FZE LLC",
+                    "Trade license no.: 2629813812888",
+                    "Registered address: Ajman Free Zone, Ajman, United Arab Emirates",
+                    "Email: [EMAIL]",
+                    "WhatsApp: +971 50 825 5251",
+                    "Website: <a1>https://ai4u.ae</a1>"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "Legal",
+          "title": "Terms Of Use",
+          "sub": "The terms that apply when you use the AI4U website and our services.",
+          "note": "Effective date: [EFFECTIVE DATE]",
+          "noteIcon": "calendar"
+        },
+        {
+          "type": "legal",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "tocLabel": "On This Page",
+          "intro": [
+            {
+              "k": "lead",
+              "text": "These Terms of Use (\"Terms\") govern your access to and use of the website <a1>ai4u.ae</a1> (the \"Website\"), operated by STRATEX DIGITAL FZE LLC (\"AI4U\", \"we\", \"us\", or \"our\"), trade license no. 2629813812888, registered at Ajman Free Zone, Ajman, United Arab Emirates."
+            },
+            {
+              "k": "p",
+              "text": "By using the Website, you agree to these Terms. If you do not agree, please do not use the Website."
+            }
+          ],
+          "sections": [
+            {
+              "n": "01",
+              "title": "About AI4U And This Website",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "AI4U is an AI agency in the United Arab Emirates. We design and build custom AI solutions for businesses, including:"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "AI Agents",
+                    "Conversational AI Agents (including WhatsApp and web, in Arabic and English)",
+                    "AI Video and Content",
+                    "AI Systems and Automation",
+                    "AI Strategy and Consulting"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "The Website is provided for general information and to help you contact us. It does not itself create a client relationship or a commitment to provide services."
+                }
+              ]
+            },
+            {
+              "n": "02",
+              "title": "Use Of The Website",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "You may use the Website for lawful, professional purposes only. You agree not to:"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "Misuse the Website, attempt to disrupt it, or gain unauthorized access to it or to related systems.",
+                    "Submit false, misleading, or unlawful information through the contact form or any other channel.",
+                    "Copy, scrape, or republish Website content except as allowed in these Terms or by law.",
+                    "Use the Website in any way that violates UAE law."
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "We may suspend or restrict access to the Website at any time, including for maintenance or security."
+                }
+              ]
+            },
+            {
+              "n": "03",
+              "title": "Inquiries And Contact",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "You may contact us through the Website contact form (name, business name, phone, email, service interest, and message), by WhatsApp at +971 50 825 5251, or at [EMAIL]."
+                },
+                {
+                  "k": "p",
+                  "text": "An inquiry, a WhatsApp message, or a request for information does not create a binding engagement. We will review messages and respond when appropriate. We are not obliged to accept every request."
+                },
+                {
+                  "k": "p",
+                  "text": "How we handle personal data is explained in our Privacy Policy."
+                }
+              ]
+            },
+            {
+              "n": "04",
+              "title": "Services And Separate Agreements",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "Descriptions of services, processes, and examples on the Website are for information only. They are not an offer, a quotation, or a guarantee of a particular result, timeline, or price."
+                },
+                {
+                  "k": "p",
+                  "text": "Any work we do for you is governed only by a separate written proposal or service agreement that both parties sign (the \"Agreement\"). If there is any difference between the Website and an Agreement, the Agreement prevails."
+                },
+                {
+                  "k": "p",
+                  "text": "Until an Agreement is signed, neither party is obliged to proceed with a project."
+                }
+              ]
+            },
+            {
+              "n": "05",
+              "title": "Intellectual Property",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "All content on the Website, including text, graphics, logos, layout, images, and other materials, is owned by us or our licensors and is protected by applicable intellectual property laws. You may view and use the Website for personal or internal business information. You may not copy, modify, distribute, or create derivative works from Website content without our prior written consent, except where the law allows it."
+                },
+                {
+                  "k": "p",
+                  "text": "The AI4U name and logo are our brand assets. You may not use them without our prior written permission."
+                }
+              ]
+            },
+            {
+              "n": "06",
+              "title": "Client Work And Ownership Of Deliverables",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "When we work with a client under an Agreement, ownership of deliverables, systems, content, and data is as set out in that Agreement. As a general principle, and subject to the Agreement, clients own the deliverables we build for them and the business data they provide. We retain ownership of our pre-existing tools, methods, templates, know-how, and any materials we do not assign under the Agreement."
+                },
+                {
+                  "k": "p",
+                  "text": "Nothing on the Website transfers any ownership or license beyond the limited right to use the Website as described in these Terms."
+                }
+              ]
+            },
+            {
+              "n": "07",
+              "title": "AI Output",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "Our work may involve artificial intelligence tools and models, including tools provided by third parties. AI-generated or AI-assisted output can contain errors, be incomplete, or require human review."
+                },
+                {
+                  "k": "p",
+                  "text": "Website content that describes AI capabilities is general in nature. Any AI output we deliver as part of a project is provided under the relevant Agreement, and the client is responsible for reviewing it before use in their business, unless the Agreement says otherwise. We do not warrant that AI output will be accurate, complete, or fit for a particular purpose, except to the extent expressly agreed in writing."
+                }
+              ]
+            },
+            {
+              "n": "08",
+              "title": "Limitation Of Liability",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "The Website is provided \"as is\" and \"as available.\" We do not warrant that it will be uninterrupted, error-free, or free of harmful components."
+                },
+                {
+                  "k": "p",
+                  "text": "To the fullest extent permitted by UAE law:"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "We are not liable for any indirect, incidental, special, or consequential loss, or for loss of profit, revenue, data, or business opportunity, arising from your use of the Website or reliance on its content.",
+                    "Our total liability arising from your use of the Website is limited to AED 1,000."
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "This section applies to the Website only. Liability for paid services is governed by the relevant Agreement. Nothing in these Terms excludes or limits liability that cannot be excluded or limited under UAE law, including liability for fraud or willful misconduct."
+                }
+              ]
+            },
+            {
+              "n": "09",
+              "title": "Third-Party Links And Services",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "The Website may link to third-party sites or services, including WhatsApp. Those sites and services are not under our control and have their own terms and privacy policies. We are not responsible for their content, availability, or practices. Your use of WhatsApp is also subject to Meta's terms."
+                }
+              ]
+            },
+            {
+              "n": "10",
+              "title": "Governing Law And Disputes",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "These Terms are governed by the laws of the United Arab Emirates and the laws of the Emirate of Ajman. The courts of Ajman, United Arab Emirates, have exclusive jurisdiction over disputes arising from these Terms or your use of the Website, without prejudice to any mandatory jurisdiction rules that apply."
+                }
+              ]
+            },
+            {
+              "n": "11",
+              "title": "Changes",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "We may update these Terms from time to time. The updated version will be posted on this page with a new effective date. Continued use of the Website after a change means you accept the updated Terms."
+                }
+              ]
+            },
+            {
+              "n": "12",
+              "title": "Contact",
+              "blocks": [
+                {
+                  "k": "box",
+                  "items": [
+                    "STRATEX DIGITAL FZE LLC",
+                    "Trade license no.: 2629813812888",
+                    "Registered address: Ajman Free Zone, Ajman, United Arab Emirates",
+                    "Email: [EMAIL]",
+                    "WhatsApp: +971 50 825 5251",
+                    "Website: <a1>https://ai4u.ae</a1>"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }

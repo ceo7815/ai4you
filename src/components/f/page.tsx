@@ -1,0 +1,47 @@
+import type { Metadata } from "next";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Sections } from "./sections";
+import type { Ctx } from "./hero";
+import { getCommon, getPage, type PageKey, type Section } from "@/lib/f/content";
+import { plain } from "./rich";
+import { alternatesFor } from "@/lib/site";
+import type { Locale } from "@/i18n/routing";
+
+/** Strings the contact form needs on the client (no NextIntlClientProvider in the layout). */
+async function formStrings(locale: string): Promise<Ctx["form"]> {
+  const t = await getTranslations({ locale: locale as Locale, namespace: "form" });
+  const ph = (en: string) => (locale === "ar" ? `[يُستكمل: ${en}]` : `[TBC: ${en}]`);
+  return {
+    sending: t("sending"),
+    errorRequired: t("errorRequired"),
+    errorPhone: t("errorPhone"),
+    errorServer: t("errorServer"),
+    errorEmail: ph("invalid email error"),
+    success: ph("success message"),
+  };
+}
+
+export async function ctxFor(locale: string, page: string): Promise<Ctx> {
+  const t = await getTranslations({ locale: locale as Locale, namespace: "whatsapp" });
+  return { locale, page, wa: t("prefill"), common: await getCommon(locale), form: page === "contact" ? await formStrings(locale) : undefined };
+}
+
+export async function FPage({ locale, page, sections, h1Key }: { locale: string; page: PageKey; sections?: Section[]; h1Key?: string }) {
+  setRequestLocale(locale as Locale);
+  const data = sections ?? (await getPage(locale, page));
+  const ctx = await ctxFor(locale, h1Key ?? page);
+  return <Sections sections={data} ctx={ctx} />;
+}
+
+export async function fMeta(locale: string, page: PageKey, path: string, sections?: Section[]): Promise<Metadata> {
+  const data = sections ?? (await getPage(locale, page));
+  const hero = data?.[0];
+  const title = plain(hero?.title);
+  const description = plain(hero?.sub);
+  return {
+    title: page === "home" ? { absolute: `AI4U · ${title}` } : title,
+    description,
+    alternates: alternatesFor(locale as Locale, path),
+    openGraph: { title, description },
+  };
+}

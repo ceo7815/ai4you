@@ -1,0 +1,20 @@
+/* Motion (Figma frame 31:2848). Reveal only applies when JS has run (html.js). */
+@keyframes f-pulse { 0% { stroke-dashoffset: 18; opacity: 0; } 6% { opacity: 1; } 40% { stroke-dashoffset: -260; opacity: 1; } 46%, 100% { stroke-dashoffset: -280; opacity: 0; } }
+@keyframes f-breath { 0%, 100% { opacity: 0.7; } 50% { opacity: 1; } }
+@keyframes f-orbit { to { transform: rotate(360deg); } }
+@keyframes f-float { from { transform: translate(0, 0); } to { transform: translate(var(--dx, 6px), var(--dy, -10px)); } }
+@keyframes f-draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+html.js [data-r] { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; transition-delay: calc(var(--i, 0) * 80ms); }
+html.js [data-r][data-in] { opacity: 1; transform: none; }
+html.js .f-rail__track { transform: scaleX(0); }
+html.js [data-in] .f-rail__track, html.js .f-rail[data-in] .f-rail__track { animation: f-draw 1.2s var(--f-ease) 0.2s forwards; }
+html.js [data-r][data-in].f-scard:hover, html.js [data-r][data-in].f-case:hover { transform: translateY(-6px); }
+html.js [data-r][data-in].f-card:hover, html.js [data-r][data-in].f-feat:hover, html.js [data-r][data-in].f-pcard:hover, html.js [data-r][data-in].f-icard:hover { transform: translateY(-4px); }
+html.js [data-r][data-in]:is(.f-scard, .f-case, .f-card, .f-feat, .f-pcard, .f-icard) { transition: opacity 0.6s ease-out, transform 0.35s var(--f-ease), box-shadow 0.35s var(--f-ease); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  html.js [data-r] { opacity: 1; transform: none; }
+  html.js .f-rail__track { transform: none; }
+  .f-hub__pulse { opacity: 0; }
+  .f-hub__glow { opacity: 1; }
+}

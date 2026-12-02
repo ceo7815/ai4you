@@ -1,11 +1,11 @@
 {
   "meta": {
-    "siteName": "AI4YOU",
+    "siteName": "AI4U",
     "homeTitle": "ذكاء اصطناعي مبني لأعمالك ويعمل من أجلك",
     "homeDescription": "وكلاء وأنظمة ومحتوى نبنيها وفق طريقة عمل شركتك بالضبط، لتتفرغ لما يهم حقاً."
   },
   "ui": {
-    "rights": "AI4YOU ©"
+    "rights": "AI4U ©"
   },
   "nav": {
     "services": "خدماتنا",
@@ -44,7 +44,7 @@
     }
   },
   "whatsapp": {
-    "prefill": "مرحباً AI4YOU، أود التحدث عن شركتي."
+    "prefill": "مرحباً AI4U، أود التحدث عن شركتي."
   },
   "video": {
     "soundOn": "تشغيل الصوت"

@@ -8,6 +8,7 @@ const schema = z.object({
     .trim()
     .regex(/^\+[1-9]\d{6,14}$/),
   business: z.string().trim().min(1).max(160),
+  email: z.string().trim().email().max(200),
   interest: z.enum([...serviceSlugs, "not-sure"]),
   message: z.string().trim().max(2000).optional(),
   locale: z.enum(["en", "ar"]),
@@ -20,7 +21,7 @@ export type ContactState =
   | { status: "success" }
   | {
       status: "error";
-      fields: Partial<Record<"name" | "phone" | "business" | "interest", "required" | "phone">>;
+      fields: Partial<Record<"name" | "phone" | "business" | "email" | "interest", "required" | "phone" | "email">>;
       server?: boolean;
     };
 
@@ -36,6 +37,7 @@ export function parseLead(formData: FormData): { state: ContactState; lead?: Lea
     name: String(formData.get("name") ?? ""),
     phone: local ? `${prefix}${local}` : "",
     business: String(formData.get("business") ?? ""),
+    email: String(formData.get("email") ?? ""),
     interest: String(formData.get("interest") ?? ""),
     message: String(formData.get("message") ?? "") || undefined,
     locale: String(formData.get("locale") ?? "en"),
@@ -50,6 +52,7 @@ export function parseLead(formData: FormData): { state: ContactState; lead?: Lea
       const key = issue.path[0];
       if (key === "name" || key === "business" || key === "interest") fields[key] = "required";
       if (key === "phone") fields.phone = local ? "phone" : "required";
+      if (key === "email") fields.email = raw.email.trim() ? "email" : "required";
     }
     return { state: { status: "error", fields } };
   }

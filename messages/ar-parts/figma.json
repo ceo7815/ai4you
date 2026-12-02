@@ -1,0 +1,3684 @@
+{
+  "f": {
+    "common": {
+      "nav": {
+        "services": "خدماتنا",
+        "howWeWork": "كيف نعمل",
+        "caseStudies": "دراسات الحالة",
+        "insights": "رؤى",
+        "about": "من نحن",
+        "talk": "لنتحدث",
+        "en": "EN",
+        "ar": "/ AR"
+      },
+      "trust": [
+        {
+          "icon": "Languages",
+          "text": "[يُستكمل: Arabic & English]"
+        },
+        {
+          "icon": "Map Pin",
+          "text": "[يُستكمل: Based In The UAE]"
+        },
+        {
+          "icon": "Clock",
+          "text": "[يُستكمل: Clear Timeline And Price]"
+        },
+        {
+          "icon": "Key Round",
+          "text": "[يُستكمل: You Own What We Build]"
+        },
+        {
+          "icon": "Shield Check",
+          "text": "[يُستكمل: A Person Approves Key Decisions]"
+        }
+      ],
+      "hub": {
+        "label": "[يُستكمل: One Partner]",
+        "tag": "[يُستكمل: Five Services · One System]",
+        "nodes": [
+          "AI Agents",
+          "Conversational AI Agents",
+          "AI Video & Content",
+          "AI Systems & Automation",
+          "AI Strategy & Consulting"
+        ]
+      },
+      "menu": {
+        "eyebrow": "خدماتنا",
+        "meta": "[يُستكمل: Five Services · One System]",
+        "items": [
+          {
+            "title": "AI Agents",
+            "desc": "[يُستكمل: Agents that handle tasks end to end]"
+          },
+          {
+            "title": "Conversational AI",
+            "desc": "[يُستكمل: Sales and service by voice and chat, 24/7]"
+          },
+          {
+            "title": "AI Video & Content",
+            "desc": "[يُستكمل: Videos, Reels, ads and posts, on brand]"
+          },
+          {
+            "title": "AI Systems & Automation",
+            "desc": "[يُستكمل: Custom systems that connect your tools]"
+          },
+          {
+            "title": "AI Strategy & Consulting",
+            "desc": "[يُستكمل: A clear map of where AI adds value]"
+          }
+        ],
+        "motto": "[يُستكمل: AI Should Work Around Your Business. Not The Other Way Around.]",
+        "viewAll": "[يُستكمل: View all services]",
+        "online": "[يُستكمل: Online]"
+      },
+      "footer": {
+        "brand": "[يُستكمل: AI solutions built around your business. Based in the United Arab Emirates, working in Arabic and English.]",
+        "colServices": "خدماتنا",
+        "services": [
+          "AI Agents",
+          "Conversational AI Agents",
+          "AI Video & Content",
+          "AI Systems & Automation",
+          "AI Strategy & Consulting"
+        ],
+        "colCompany": "[يُستكمل: Company]",
+        "company": [
+          "من نحن",
+          "كيف نعمل",
+          "دراسات الحالة",
+          "رؤى",
+          "[يُستكمل: Contact]"
+        ],
+        "colContact": "[يُستكمل: Contact]",
+        "online": "[يُستكمل: Online]",
+        "phone": "+971 50 825 5251",
+        "email": "[EMAIL]",
+        "site": "ai4u.ae",
+        "location": "[يُستكمل: United Arab Emirates]",
+        "copyright": "[يُستكمل: © 2026 AI4U. All rights reserved.]",
+        "privacy": "سياسة الخصوصية",
+        "terms": "شروط الاستخدام",
+        "lang": "[يُستكمل: English  |  Arabic]"
+      },
+      "contents": "[يُستكمل: Contents]"
+    },
+    "pages": {
+      "home": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "hub",
+          "eyebrow": "[يُستكمل: Custom AI For UAE Businesses]",
+          "title": "ذكاء اصطناعي مبني لأعمالك ويعمل من أجلك",
+          "sub": "[يُستكمل: Custom AI agents, conversational AI, content and connected systems, designed around how your business already works. In Arabic and English, across the UAE.]",
+          "buttons": [
+            "لنتحدث",
+            "استكشف خدماتنا"
+          ],
+          "note": "[يُستكمل: Clear timeline and price before we start. You own what we build.]",
+          "hrefs": [
+            "/contact",
+            "/services"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "serviceCards",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "خدماتنا",
+          "title": "[يُستكمل: Five Services. One Partner.]",
+          "intro": "[يُستكمل: Built for small, medium and large businesses. Every solution is tailored to how you work and connected to the tools you already use.]",
+          "items": [
+            {
+              "slug": "ai-agents",
+              "img": "svc-agents",
+              "icon": "Agents",
+              "n": "01",
+              "title": "AI Agents",
+              "desc": "[يُستكمل: Agents that handle emails, documents, follow-ups and reports, end to end.]",
+              "link": "[يُستكمل: Explore Service]"
+            },
+            {
+              "slug": "conversational-ai",
+              "img": "svc-conversational",
+              "icon": "Conversational",
+              "n": "02",
+              "title": "Conversational AI Agents",
+              "desc": "[يُستكمل: Sales and service by voice and chat, in Arabic and English, 24/7.]",
+              "link": "[يُستكمل: Explore Service]"
+            },
+            {
+              "slug": "ai-video-content",
+              "img": "svc-video",
+              "icon": "Video",
+              "n": "03",
+              "title": "AI Video & Content",
+              "desc": "[يُستكمل: Videos, Reels, ads and posts built on your brand DNA.]",
+              "link": "[يُستكمل: Explore Service]"
+            },
+            {
+              "slug": "ai-systems-automation",
+              "img": "svc-systems",
+              "icon": "Systems",
+              "n": "04",
+              "title": "AI Systems & Automation",
+              "desc": "[يُستكمل: Custom systems that connect your tools and automate your processes.]",
+              "link": "[يُستكمل: Explore Service]"
+            },
+            {
+              "slug": "ai-strategy-consulting",
+              "img": "svc-strategy",
+              "icon": "Strategy",
+              "n": "05",
+              "title": "AI Strategy & Consulting",
+              "desc": "[يُستكمل: A clear map of where AI adds value, and a plan to get there.]",
+              "link": "[يُستكمل: Explore Service]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to explore what we build?]",
+            "label": "[يُستكمل: Explore All Services]",
+            "href": "/services"
+          }
+        },
+        {
+          "type": "why",
+          "bg": "linear-gradient(180deg,rgba(244,249,254,1.0) 0%,rgba(238,245,252,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "[يُستكمل: Why AI4U]",
+          "title": "[يُستكمل: AI That Works Around Your Business]",
+          "intro": "[يُستكمل: We are a UAE team that builds custom AI around how your business really works. Seven rules guide every project, from the first conversation to long after delivery.]",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: Understand Before We Build]",
+              "desc": "[يُستكمل: We learn how your business works before we suggest anything.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Clear Timeline And Price]",
+              "desc": "[يُستكمل: You know the plan, the timing and the cost before we start.]"
+            },
+            {
+              "n": "03",
+              "title": "لغة بسيطة",
+              "desc": "[يُستكمل: No jargon. Every step is explained in words your team uses.]"
+            },
+            {
+              "n": "04",
+              "title": "[يُستكمل: We Train Your Team]",
+              "desc": "[يُستكمل: Your people learn to use and manage what we build.]"
+            },
+            {
+              "n": "05",
+              "title": "[يُستكمل: Available After Delivery]",
+              "desc": "[يُستكمل: We stay close, support you and keep improving the solution.]"
+            },
+            {
+              "n": "06",
+              "title": "[يُستكمل: You Own What We Build]",
+              "desc": "[يُستكمل: The systems, content and data we create belong to you.]"
+            },
+            {
+              "n": "07",
+              "title": "[يُستكمل: Honest Promises Only]",
+              "desc": "[يُستكمل: We never promise results we cannot deliver.]"
+            }
+          ],
+          "motto": {
+            "label": "[يُستكمل: Our Core Message]",
+            "text": "[يُستكمل: AI Should Work Around Your Business. Not The Other Way Around.]"
+          },
+          "cta": {
+            "q": "[يُستكمل: Want to know who we are?]",
+            "label": "[يُستكمل: About AI4U]",
+            "href": "/about"
+          }
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "03",
+          "eyebrow": "كيف نعمل",
+          "title": "[يُستكمل: From First Conversation To Lasting Value]",
+          "intro": "[يُستكمل: A clear, collaborative process. You approve every step, and you always know what comes next.]",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Search",
+              "n": "01",
+              "title": "اكتشف",
+              "desc": "[يُستكمل: We learn your business, your goals and how your team works today.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A clear map of your needs and priorities.]"
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "صمّم",
+              "desc": "[يُستكمل: We shape the right solution and agree on scope, timeline and price.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A written plan with a clear timeline and price.]"
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "ابنِ",
+              "desc": "[يُستكمل: We build and test the solution around your workflows and tools.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A working solution, tested with your team.]"
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "نطبّق",
+              "desc": "[يُستكمل: We go live smoothly and train your team to use it with confidence.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A live solution and a trained team.]"
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "حسّن",
+              "desc": "[يُستكمل: We support you, measure what matters and keep improving.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: Ongoing support and regular improvements.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to understand how we work?]",
+            "label": "[يُستكمل: Discover Our Process]",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "cases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(245,249,253,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "دراسات الحالة",
+          "title": "[يُستكمل: Built For Businesses Like Yours]",
+          "intro": "[يُستكمل: Three common scenarios we solve. Full case studies are published only with real results and client permission.]",
+          "items": [
+            {
+              "industry": "العقارات",
+              "img": "[CASE IMAGE]",
+              "icon": "Building 2",
+              "title": "[يُستكمل: Faster Replies To Property Leads]",
+              "blocks": [
+                {
+                  "label": "[يُستكمل: The Challenge]",
+                  "text": "[يُستكمل: Leads arrive from portals, WhatsApp and calls at all hours, and many wait too long for a reply.]"
+                },
+                {
+                  "label": "[يُستكمل: What We Build]",
+                  "text": "[يُستكمل: A conversational AI agent in Arabic and English that answers, qualifies and books viewings, connected to the CRM.]"
+                },
+                {
+                  "label": "[يُستكمل: The Result]",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "[يُستكمل: Logistics]",
+              "img": "[CASE IMAGE]",
+              "icon": "Truck",
+              "title": "[يُستكمل: Connected Operations, Less Manual Work]",
+              "blocks": [
+                {
+                  "label": "[يُستكمل: The Challenge]",
+                  "text": "[يُستكمل: Orders, shipment updates and reports are handled by hand across separate systems.]"
+                },
+                {
+                  "label": "[يُستكمل: What We Build]",
+                  "text": "[يُستكمل: Connected systems and AI agents that update data, track orders and send real-time reports.]"
+                },
+                {
+                  "label": "[يُستكمل: The Result]",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "[يُستكمل: Aesthetics Clinic]",
+              "img": "[CASE IMAGE]",
+              "icon": "Sparkles",
+              "title": "[يُستكمل: Smoother Bookings And Steady Content]",
+              "blocks": [
+                {
+                  "label": "[يُستكمل: The Challenge]",
+                  "text": "[يُستكمل: The front desk spends hours on WhatsApp questions, bookings and reminders.]"
+                },
+                {
+                  "label": "[يُستكمل: What We Build]",
+                  "text": "[يُستكمل: A WhatsApp and voice agent for bookings and reminders, plus on-brand content every month.]"
+                },
+                {
+                  "label": "[يُستكمل: The Result]",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Curious what this looks like for you?]",
+            "label": "[يُستكمل: View Case Studies]",
+            "href": "/case-studies"
+          }
+        },
+        {
+          "type": "insightCards",
+          "bg": "linear-gradient(180deg,rgba(245,249,253,1.0) 0%,rgba(238,245,252,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "رؤى",
+          "title": "[يُستكمل: Practical AI Insights]",
+          "items": [
+            {
+              "img": "insight-use-cases",
+              "tag": "حالات استخدام",
+              "title": "5 طرق عملية لاستخدام الذكاء الاصطناعي في عملك اليوم",
+              "link": "[يُستكمل: Read Article]"
+            },
+            {
+              "img": "insight-strategy",
+              "tag": "استراتيجية",
+              "title": "من الفكرة إلى الأثر: بناء خارطة طريق للذكاء الاصطناعي",
+              "link": "[يُستكمل: Read Article]"
+            },
+            {
+              "img": "insight-content",
+              "tag": "محتوى",
+              "title": "كيف يغيّر الذكاء الاصطناعي صناعة المحتوى للأعمال",
+              "link": "[يُستكمل: Read Article]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want more practical AI ideas?]",
+            "label": "[يُستكمل: Read Our Insights]",
+            "href": "/insights"
+          }
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "06",
+          "eyebrow": "[يُستكمل: FAQ]",
+          "title": "[يُستكمل: Questions, Answered]",
+          "intro": "[يُستكمل: Anything else on your mind? Talk to us and we will answer in plain language.]",
+          "action": "[يُستكمل: Ask Us A Question]",
+          "items": [
+            {
+              "q": "[يُستكمل: Who is AI4U for?]",
+              "a": "[يُستكمل: Small, medium and large businesses across the UAE that want AI built around how they already work.]"
+            },
+            {
+              "q": "[يُستكمل: Do you work in Arabic and English?]",
+              "a": "[يُستكمل: ]"
+            },
+            {
+              "q": "[يُستكمل: How do you price a project?]",
+              "a": "[يُستكمل: ]"
+            },
+            {
+              "q": "[يُستكمل: Will AI replace my team?]",
+              "a": "[يُستكمل: ]"
+            },
+            {
+              "q": "[يُستكمل: Who owns what you build?]",
+              "a": "[يُستكمل: ]"
+            },
+            {
+              "q": "[يُستكمل: What happens after launch?]",
+              "a": "[يُستكمل: ]"
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "لنتحدث عن عملك.",
+          "body": "[يُستكمل: Tell us what you want to improve. We will listen first, then show you where AI can help, in plain language and with a clear plan.]",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "services": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "خدماتنا",
+          "title": "[يُستكمل: Five Services. One Partner.]",
+          "sub": "[يُستكمل: Built for small, medium and large businesses. Every solution is tailored to how you work and connected to the tools you already use.]"
+        },
+        {
+          "type": "serviceRows",
+          "items": [
+            {
+              "slug": "ai-agents",
+              "img": "svc-agents",
+              "icon": "Agents",
+              "index": "01",
+              "eyebrow": "[يُستكمل: Service]",
+              "title": "AI Agents",
+              "value": "[يُستكمل: An AI agent that runs complete workflows from start to finish, inside the systems you already have, and only brings you what truly needs your decision.]",
+              "button": "[يُستكمل: Explore AI Agents]"
+            },
+            {
+              "slug": "conversational-ai",
+              "img": "svc-conversational",
+              "icon": "Arrow Right",
+              "index": "02",
+              "eyebrow": "[يُستكمل: Service]",
+              "title": "Conversational AI",
+              "value": "[يُستكمل: Agents that answer, serve and close with your customers by voice and chat, in Arabic and English, 24/7.]",
+              "button": "[يُستكمل: Explore Conversational AI]"
+            },
+            {
+              "slug": "ai-video-content",
+              "img": "svc-video",
+              "icon": "Video",
+              "index": "03",
+              "eyebrow": "[يُستكمل: Service]",
+              "title": "AI Video & Content",
+              "value": "[يُستكمل: Videos, ads and social content produced with AI to a high standard, tailored to your brand, your audience and every platform it runs on.]",
+              "button": "[يُستكمل: Explore AI Video & Content]"
+            },
+            {
+              "slug": "ai-systems-automation",
+              "img": "svc-systems",
+              "icon": "Arrow Right",
+              "index": "04",
+              "eyebrow": "[يُستكمل: Service]",
+              "title": "AI Systems & Automation",
+              "value": "[يُستكمل: A system that brings every part of your business into one place, so information flows on its own and you can see where everything stands.]",
+              "button": "[يُستكمل: Explore AI Systems & Automation]"
+            },
+            {
+              "slug": "ai-strategy-consulting",
+              "img": "svc-strategy",
+              "icon": "Strategy",
+              "index": "05",
+              "eyebrow": "[يُستكمل: Service]",
+              "title": "AI Strategy & Consulting",
+              "value": "[يُستكمل: We learn your business in depth and give you an organised map of what to do, in what order and why.]",
+              "button": "[يُستكمل: Explore AI Strategy & Consulting]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Not sure which service fits your business?]",
+            "label": "لنتحدث",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "لنتحدث عن عملك.",
+          "body": "[يُستكمل: Tell us what you want to improve. We will listen first, then show you where AI can help, in plain language and with a clear plan.]",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "ai-agents": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "image",
+          "eyebrow": "[يُستكمل: Services  ·  AI Agents]",
+          "title": "وكلاء ينجزون مهام كاملة نيابة عنك.",
+          "sub": "[يُستكمل: Custom AI agents that run real work from start to finish, on every platform your business uses. We learn how you operate first, then build exactly what you need.]",
+          "buttons": [
+            "لنتحدث",
+            "راسلنا عبر واتساب"
+          ],
+          "note": "[يُستكمل: Clear timeline and price before we start. You own what we build.]",
+          "img": "svc-agents",
+          "status": "[يُستكمل: Agent Online]",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "problem",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "المشكلة",
+          "title": "[يُستكمل: Hours Lost To Work That Doesn’t Move You Forward]",
+          "text": "تضيع أنت وأفضل أعضاء فريقك ساعات يومياً في عمل متكرر: مستندات، وتقارير، ومتابعات، وتحديث للأنظمة، وتذكيرات. إنه عمل مهم، لكنه لا يدفع الشركة إلى الأمام، بل يستهلك الوقت الذي كان يجب أن يذهب إلى العملاء والمبيعات والنمو.",
+          "build": {
+            "label": "ما الذي نبنيه بالضبط",
+            "title": "[يُستكمل: An AI Team Member For Every Kind Of Work]",
+            "text": "[يُستكمل: An AI agent takes a complete workflow off your hands, from the first step to the last. It works inside the systems you already use, follows the rules you set, logs every action and brings you only what truly needs your decision. We build one agent or a full team of agents, for any department, any field and any size of business.]",
+            "items": [
+              "[يُستكمل: Reads, summarises, fills in and files emails, documents, contracts and forms]",
+              "[يُستكمل: Follows up with clients, suppliers and staff, including reminders]",
+              "[يُستكمل: Researches, gathers data, analyses it and prepares reports]",
+              "[يُستكمل: Enters and updates data across your business systems]",
+              "[يُستكمل: Manages tasks, schedules and workflows]",
+              "[يُستكمل: Works 24/7, and a person always approves the important decisions]"
+            ]
+          }
+        },
+        {
+          "type": "features",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "[يُستكمل: Agent Types]",
+          "title": "[يُستكمل: The Agents We Build]",
+          "intro": "[يُستكمل: If a task follows a process, we can build an agent for it. These are the types our clients ask for most.]",
+          "items": [
+            {
+              "icon": "Trending Up",
+              "n": "01",
+              "title": "[يُستكمل: Sales Agent]",
+              "desc": "[يُستكمل: Follows up every lead, prepares proposals and keeps your pipeline moving while your team closes.]"
+            },
+            {
+              "icon": "Headset",
+              "n": "02",
+              "title": "[يُستكمل: Customer Support Agent]",
+              "desc": "[يُستكمل: Resolves requests, tracks orders and updates customers, and escalates to your team when it matters.]"
+            },
+            {
+              "icon": "User Check",
+              "n": "03",
+              "title": "[يُستكمل: Lead Qualification Agent]",
+              "desc": "[يُستكمل: Engages every new enquiry, asks the right questions and passes only qualified leads to your sales team.]"
+            },
+            {
+              "icon": "Calendar Days",
+              "n": "04",
+              "title": "[يُستكمل: Booking And Scheduling Agent]",
+              "desc": "[يُستكمل: Arranges meetings, appointments and reminders around your calendar and your rules.]"
+            },
+            {
+              "icon": "Workflow",
+              "n": "05",
+              "title": "[يُستكمل: Operations And Back-Office Agent]",
+              "desc": "[يُستكمل: Handles data entry, updates, approvals and the daily admin that keeps the business running.]"
+            },
+            {
+              "icon": "File Text",
+              "n": "06",
+              "title": "[يُستكمل: Documents And Contracts Agent]",
+              "desc": "[يُستكمل: Reads, summarises, fills in and files emails, contracts and forms, and flags what needs a person.]"
+            },
+            {
+              "icon": "Chart Column",
+              "n": "07",
+              "title": "[يُستكمل: Research And Reporting Agent]",
+              "desc": "[يُستكمل: Gathers information, analyses it and prepares clear reports and summaries on a schedule you set.]"
+            },
+            {
+              "icon": "Brain Circuit",
+              "n": "08",
+              "title": "[يُستكمل: Internal Knowledge Agent]",
+              "desc": "[يُستكمل: Answers your team’s questions from your own documents, policies and procedures.]"
+            },
+            {
+              "icon": "Phone",
+              "n": "09",
+              "title": "[يُستكمل: Voice Agent]",
+              "desc": "[يُستكمل: Answers and makes phone calls in natural speech, in Arabic and English, and hands over to your team when needed.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Need something that is not on this list? Tell us the task. We will design the agent around it.]",
+            "label": "لنتحدث",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "platforms",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "[يُستكمل: Platforms]",
+          "title": "[يُستكمل: On Every Platform Your Business Runs On]",
+          "intro": "[يُستكمل: We set the agent up where your team and your customers already are, and connect it to the tools you already use. No need to change how you work.]",
+          "items": [
+            {
+              "icon": "Social Whatsapp",
+              "title": "[يُستكمل: WhatsApp]",
+              "desc": "[يُستكمل: Customer and team conversations]"
+            },
+            {
+              "icon": "Globe",
+              "title": "[يُستكمل: Website]",
+              "desc": "[يُستكمل: Chat and forms on your site]"
+            },
+            {
+              "icon": "Social Instagram",
+              "title": "[يُستكمل: Instagram And Messenger]",
+              "desc": "[يُستكمل: Direct messages and comments]"
+            },
+            {
+              "icon": "Phone",
+              "title": "الهاتف",
+              "desc": "[يُستكمل: Inbound and outbound calls]"
+            },
+            {
+              "icon": "Users",
+              "title": "[يُستكمل: CRM]",
+              "desc": "[يُستكمل: Leads, deals and customer records]"
+            },
+            {
+              "icon": "Message Circle",
+              "title": "[يُستكمل: Slack And Microsoft Teams]",
+              "desc": "[يُستكمل: Inside your team’s channels]"
+            },
+            {
+              "icon": "Mail",
+              "title": "[يُستكمل: Email And Calendar]",
+              "desc": "[يُستكمل: Inboxes, invites and follow-ups]"
+            },
+            {
+              "icon": "Database",
+              "title": "[يُستكمل: Internal Tools]",
+              "desc": "[يُستكمل: Spreadsheets, databases and your own systems]"
+            }
+          ],
+          "note": "[يُستكمل: Using something else? If it has an interface or an API, we can connect to it.]"
+        },
+        {
+          "type": "sizes",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "[يُستكمل: Built For Your Size]",
+          "title": "[يُستكمل: From A Small Team To A Large Enterprise]",
+          "intro": "[يُستكمل: The same standard of work, scaled to the way you operate.]",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: Small Businesses]",
+              "desc": "[يُستكمل: One agent that takes over the task that costs you the most time. Simple to run, no technical team needed, and it grows when you do.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Growing Companies]",
+              "desc": "[يُستكمل: Several agents across sales, support and operations, connected to your CRM and to each other, with approval steps where you want them.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Large Organisations]",
+              "desc": "[يُستكمل: Teams of agents across departments, built into complex systems, with clear permissions, full activity logs and a staged rollout.]"
+            }
+          ]
+        },
+        {
+          "type": "statement",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "[يُستكمل: How We Start]",
+          "title": "[يُستكمل: We Study Your Business Before We Build Anything.]",
+          "body": "[يُستكمل: Every business works differently, so we never start with a template. We learn how your teams operate, where time goes and what your customers expect. Then we design the agent around that, and nothing more than you need.]"
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "06",
+          "eyebrow": "كيف نعمل",
+          "title": "[يُستكمل: From First Call To A Working Agent]",
+          "intro": "[يُستكمل: Five clear steps. You decide what the agent does on its own, and you can see every action it takes.]",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "اكتشف",
+              "desc": "تخبرنا كيف تعمل شركتك وأين يذهب وقتك. نستمع ونسأل حتى نفهم العمل كما تفهمه أنت."
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "صمّم",
+              "desc": "[يُستكمل: Together we define exactly what the agent does, which systems and platforms it works in, and when it hands over to you.]"
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "ابنِ",
+              "desc": "نبني الوكيل ونختبره على حالات حقيقية من عملك، قبل أن يتعامل مع أي عميل."
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "[يُستكمل: Launch]",
+              "desc": "[يُستكمل: The agent goes live with your approval, and you can see every action it takes.]"
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "[يُستكمل: Optimise]",
+              "desc": "[يُستكمل: We monitor, fix and improve it over time, and train your team to work with it.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to understand how we work?]",
+            "label": "[يُستكمل: Discover Our Process]",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "useCases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "[يُستكمل: Where It Fits]",
+          "title": "[يُستكمل: Sound Familiar?]",
+          "intro": "[يُستكمل: Real situations from businesses like yours, and what the agent we build for you does about each one.]",
+          "items": [
+            {
+              "index": "01",
+              "field": "وكالات التسويق",
+              "quote": "[يُستكمل: “At the end of every month my team and I spend two days preparing client reports instead of working on campaigns.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "يُعدّ الوكيل الذي نبنيه لك تقريراً منظماً لكل عميل من جميع البيانات ويرسله إليك للموافقة. ما عليك سوى المراجعة والضغط على إرسال."
+            },
+            {
+              "index": "02",
+              "field": "التوظيف واستقطاب المواهب",
+              "quote": "[يُستكمل: “I posted a job and hundreds of CVs came in. By the time I reached the best candidate, they had already been hired elsewhere.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "يراجع الوكيل الذي نبنيه لك كل سيرة ذاتية لحظة وصولها، ويحدد لك المرشحين المناسبين، ويقترح عليهم موعداً للمقابلة."
+            },
+            {
+              "index": "03",
+              "field": "مكاتب المحاسبة",
+              "quote": "[يُستكمل: “Half of my assistant’s time goes on calling clients to send receipts and documents.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "يرسل الوكيل الذي نبنيه لك الطلبات، ويتحقق مما وصل وما ينقص، ويذكّر كل عميل حتى يكتمل ملفه."
+            },
+            {
+              "index": "04",
+              "field": "التأمين",
+              "quote": "[يُستكمل: “A long-standing client moved to another company, and only then did I find out his policy had expired and nobody had called him.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "يرصد الوكيل الذي نبنيه لك التجديدات القريبة ويتواصل مع العميل مسبقاً، لتتحدث معه قبل أن يتحدث معه المنافس."
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "08",
+          "eyebrow": "[يُستكمل: Your Rules]",
+          "title": "القرار بيدك",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: You Set The Rules]",
+              "desc": "[يُستكمل: You decide what the agent may do on its own and what needs your approval.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Every Action Logged]",
+              "desc": "[يُستكمل: You can see what the agent did, when and why.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: A Person Decides]",
+              "desc": "[يُستكمل: Important decisions always go to a person on your team.]"
+            },
+            {
+              "n": "04",
+              "title": "[يُستكمل: You Own It]",
+              "desc": "[يُستكمل: The agents, the content and the data are yours.]"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "09",
+          "eyebrow": "[يُستكمل: FAQ]",
+          "title": "[يُستكمل: Questions, Answered]",
+          "intro": "[يُستكمل: Anything else on your mind? Talk to us and we will answer in plain language.]",
+          "action": "[يُستكمل: Ask Us A Question]",
+          "items": [
+            {
+              "q": "بماذا يختلف الوكيل عن البرامج العادية؟",
+              "a": "البرنامج ينفّذ ما تضغط عليه. أما الوكيل الذي نبنيه لك فينجز مهمة كاملة بنفسه من بدايتها إلى نهايتها، ولا يحيل إليك إلا ما يحتاج إلى قرارك."
+            },
+            {
+              "q": "هل يمكنه العمل مع الأنظمة المتوفرة لدي؟",
+              "a": "[يُستكمل: In most cases, yes. In the first call we check which systems and platforms you use and how to connect to them. We build around your setup, not the other way around.]"
+            },
+            {
+              "q": "ماذا لو أخطأ؟",
+              "a": "[يُستكمل: You decide in advance what it may do on its own and what needs your approval, and you can see every action it takes. We test it on real cases before it goes live and keep improving it afterwards.]"
+            },
+            {
+              "q": "هل سيحتاج فريقي إلى تعلّم شيء جديد؟",
+              "a": "[يُستكمل: Almost nothing. The agent works inside the tools your team already knows, and we train your team on anything new.]"
+            },
+            {
+              "q": "[يُستكمل: What is the difference between an AI agent and a conversational agent?]",
+              "a": "[يُستكمل: An AI agent completes tasks and workflows in your business, such as documents, data, follow-ups and reports. A conversational agent talks with your customers by voice or chat. Many clients use both, and we can build them to work together.]"
+            },
+            {
+              "q": "[يُستكمل: Is it suitable for a small business, or only for large companies?]",
+              "a": "[يُستكمل: Both. We start from what your business needs and build to its size. A small business may begin with one agent. A large organisation may run a team of them.]"
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "10",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "ما المهمة التي تودّ التوقف عن القيام بها بنفسك؟",
+          "body": "[يُستكمل: Tell us what takes up most of your time. We will learn how you work and show you how the agent we build for you can do it instead.]",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "conversational-ai": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "image",
+          "eyebrow": "[يُستكمل: Services  ·  Conversational AI]",
+          "title": "[يُستكمل: Answers, Serves And Closes With Your Customers.]",
+          "sub": "[يُستكمل: Conversational agents that handle full conversations by voice and chat, in any language and on any channel. We learn how your customers talk and how your business sells, then build the agent around both.]",
+          "buttons": [
+            "لنتحدث",
+            "راسلنا عبر واتساب"
+          ],
+          "note": "[يُستكمل: Clear timeline and price before we start. You own what we build.]",
+          "img": "svc-conversational",
+          "status": "[يُستكمل: Replying Now]",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "problem",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "المشكلة",
+          "title": "[يُستكمل: Every Unanswered Message Is A Customer Lost]",
+          "text": "[يُستكمل: Customers reach out all day, on WhatsApp, by phone and on your website, and you can’t always reply right away. A customer who waits goes to a competitor, and one who gets a partial answer doesn’t come back.]",
+          "build": {
+            "label": "ما الذي نبنيه بالضبط",
+            "title": "[يُستكمل: A Conversation Partner That Represents Your Brand]",
+            "text": "[يُستكمل: A conversational agent manages communication with your customers from the first message to the close. It replies instantly, understands what each customer needs, gives service, books meetings and takes orders, in the voice and style of your brand. When a conversation needs a person, it hands over smoothly with the full context.]",
+            "items": [
+              "[يُستكمل: Voice and chat, on the phone, WhatsApp, websites and social media]",
+              "[يُستكمل: Arabic, English and other languages, 24/7]",
+              "[يُستكمل: Answers questions, presents products and services, qualifies and sorts leads]",
+              "[يُستكمل: Books meetings, takes orders, follows up and helps win customers back]",
+              "[يُستكمل: Resolves issues, tracks orders and handles requests]",
+              "[يُستكمل: Logs every conversation and connects to your CRM]"
+            ]
+          }
+        },
+        {
+          "type": "features",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "[يُستكمل: Agent Types]",
+          "title": "[يُستكمل: The Conversations We Handle]",
+          "intro": "[يُستكمل: Every business talks to its customers differently. We build the agent for the conversations that matter in yours.]",
+          "items": [
+            {
+              "icon": "Trending Up",
+              "n": "01",
+              "title": "[يُستكمل: Sales Agent]",
+              "desc": "[يُستكمل: Presents your products and services, answers objections and moves each customer toward a decision.]"
+            },
+            {
+              "icon": "Headset",
+              "n": "02",
+              "title": "[يُستكمل: Customer Service Agent]",
+              "desc": "[يُستكمل: Answers questions, resolves issues and handles requests at any hour, in your tone.]"
+            },
+            {
+              "icon": "User Check",
+              "n": "03",
+              "title": "[يُستكمل: Lead Qualification Agent]",
+              "desc": "[يُستكمل: Speaks to every new enquiry, learns what they need and passes on the ones worth your time.]"
+            },
+            {
+              "icon": "Calendar Days",
+              "n": "04",
+              "title": "[يُستكمل: Booking And Appointment Agent]",
+              "desc": "[يُستكمل: Fills your calendar with meetings, viewings, test drives and appointments, and sends the reminders.]"
+            },
+            {
+              "icon": "Truck",
+              "n": "05",
+              "title": "[يُستكمل: Order And Delivery Agent]",
+              "desc": "[يُستكمل: Takes orders, tracks them and keeps customers updated without a call to your team.]"
+            },
+            {
+              "icon": "Repeat",
+              "n": "06",
+              "title": "[يُستكمل: Follow-Up And Win-Back Agent]",
+              "desc": "[يُستكمل: Reaches out to customers who went quiet and brings them back with a personal message.]"
+            },
+            {
+              "icon": "Phone",
+              "n": "07",
+              "title": "[يُستكمل: Voice Agent]",
+              "desc": "[يُستكمل: Answers and makes phone calls in natural speech, and routes complex calls to your team.]"
+            },
+            {
+              "icon": "Bell Ring",
+              "n": "08",
+              "title": "[يُستكمل: Reception And Concierge Agent]",
+              "desc": "[يُستكمل: Greets every visitor, guest or caller, answers the common questions and directs them to the right person.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Have a different conversation in mind? Tell us what your customers ask and we will build around it.]",
+            "label": "لنتحدث",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "platforms",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "[يُستكمل: Channels]",
+          "title": "[يُستكمل: On Every Channel Your Customers Use]",
+          "intro": "[يُستكمل: One agent can serve several channels at once, with the same knowledge and the same tone everywhere.]",
+          "items": [
+            {
+              "icon": "Phone",
+              "title": "الهاتف",
+              "desc": "[يُستكمل: Inbound and outbound voice calls]"
+            },
+            {
+              "icon": "Social Whatsapp",
+              "title": "[يُستكمل: WhatsApp]",
+              "desc": "[يُستكمل: Chat, voice notes and follow-ups]"
+            },
+            {
+              "icon": "Globe",
+              "title": "[يُستكمل: Website]",
+              "desc": "[يُستكمل: Live chat on your site]"
+            },
+            {
+              "icon": "Social Instagram",
+              "title": "[يُستكمل: Instagram And Messenger]",
+              "desc": "[يُستكمل: Direct messages and comments]"
+            },
+            {
+              "icon": "Mail",
+              "title": "البريد الإلكتروني",
+              "desc": "[يُستكمل: Replies and follow-ups]"
+            },
+            {
+              "icon": "Message Square Text",
+              "title": "[يُستكمل: SMS]",
+              "desc": "[يُستكمل: Reminders and confirmations]"
+            },
+            {
+              "icon": "Calendar Days",
+              "title": "[يُستكمل: CRM And Calendar]",
+              "desc": "[يُستكمل: Every conversation saved, every booking placed]"
+            },
+            {
+              "icon": "Database",
+              "title": "[يُستكمل: Your Own Systems]",
+              "desc": "[يُستكمل: Orders, stock, tickets and customer records]"
+            }
+          ],
+          "lang": {
+            "title": "[يُستكمل: In Your Customers’ Language]",
+            "text": "[يُستكمل: Arabic and English as standard, and other languages when your customers need them. The agent matches your brand’s voice, wording and style in each one.]"
+          }
+        },
+        {
+          "type": "sizes",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "[يُستكمل: Built For Your Size]",
+          "title": "[يُستكمل: One Customer Line Or Thousands]",
+          "intro": "[يُستكمل: From a single WhatsApp number to a multi-channel customer operation.]",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: Small Businesses]",
+              "desc": "[يُستكمل: One agent on the channel your customers already use. It answers, books and follows up while you focus on the work.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Growing Companies]",
+              "desc": "[يُستكمل: Agents across sales and support, connected to your CRM and calendar, with clear rules for when a person steps in.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Large Organisations]",
+              "desc": "[يُستكمل: Multi-channel, multi-language agents across teams and brands, with full conversation records and controlled hand-over.]"
+            }
+          ]
+        },
+        {
+          "type": "statement",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "[يُستكمل: How We Start]",
+          "title": "[يُستكمل: We Learn How Your Customers Talk Before We Write A Single Reply.]",
+          "body": "[يُستكمل: What do they ask? What makes them decide? Where do they hesitate? We study your business, your customers and your way of speaking, then build the agent to sound like your best team member, on a good day.]"
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "06",
+          "eyebrow": "كيف نعمل",
+          "title": "[يُستكمل: From Your Customers To A Live Agent]",
+          "intro": "[يُستكمل: We learn how your customers talk, you set the tone and the rules, and you approve before anything goes live.]",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "اكتشف",
+              "desc": "نتعلم ما يسأل عنه عملاؤك، وكيف يتحدثون، وما الذي يدفعهم إلى اتخاذ القرار."
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "صمّم",
+              "desc": "تقرر أنت كيف يتحدث الوكيل، وما يُسمح له بقوله، ومتى يحوّل المحادثة إليك."
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "ابنِ",
+              "desc": "[يُستكمل: We connect it to your channels, your calendar and your CRM, and run test conversations for you to approve.]"
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "[يُستكمل: Launch]",
+              "desc": "[يُستكمل: The agent goes live. Every conversation is saved, and you see which leads were booked and what was said.]"
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "[يُستكمل: Optimise]",
+              "desc": "[يُستكمل: We review real conversations with you and keep improving answers, tone and hand-over.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to understand how we work?]",
+            "label": "[يُستكمل: Discover Our Process]",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "useCases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "[يُستكمل: Where It Fits]",
+          "title": "[يُستكمل: Sound Familiar?]",
+          "intro": "[يُستكمل: Real situations from businesses like yours, and what the agent we build for you does about each one.]",
+          "items": [
+            {
+              "index": "01",
+              "field": "العقارات",
+              "quote": "[يُستكمل: “During the day I’m in meetings and property viewings, and I can’t keep up with every lead. I missed one, and by the time I got back to him he was already working with another broker.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: The agent we build for you answers every lead the moment it comes in, asks what they are looking for and their budget, and books a meeting in your calendar.]"
+            },
+            {
+              "index": "02",
+              "field": "مراكز التجميل",
+              "quote": "[يُستكمل: “When I’m in the middle of a treatment, I can’t answer WhatsApp. By the time I’m free, the client has already booked somewhere else.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: The agent we build for you replies straight away, explains the treatment, answers her questions and books the appointment.]"
+            },
+            {
+              "index": "03",
+              "field": "الفنادق",
+              "quote": "[يُستكمل: “At check-in time the front desk is packed, and the phone and WhatsApp don’t stop: parking, breakfast hours, room changes.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "يجيب الوكيل الذي نبنيه لك عن كل هذه الأسئلة، ويتفرغ فريق الاستقبال للضيوف الواقفين أمامه."
+            },
+            {
+              "index": "04",
+              "field": "وكالات السيارات",
+              "quote": "[يُستكمل: “On Fridays dozens of leads come in from the campaign, and by the time the sales team reaches them all, half no longer answer.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "يتحدث الوكيل الذي نبنيه لك مع كل عميل محتمل فوراً، ويفهم السيارة التي يريدها، ويحجز له تجربة قيادة."
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "08",
+          "eyebrow": "[يُستكمل: Your Rules]",
+          "title": "[يُستكمل: A Person Is Always One Step Away]",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: Smooth Hand-Over]",
+              "desc": "[يُستكمل: When a customer needs a person, the conversation moves to your team with the full history.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Your Tone, Your Rules]",
+              "desc": "[يُستكمل: You decide what the agent may say, promise and offer.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Full Records]",
+              "desc": "[يُستكمل: Every conversation is logged and connected to your CRM.]"
+            },
+            {
+              "n": "04",
+              "title": "[يُستكمل: You Own It]",
+              "desc": "[يُستكمل: The agent, the conversations and the customer data are yours.]"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "09",
+          "eyebrow": "[يُستكمل: FAQ]",
+          "title": "[يُستكمل: Questions, Answered]",
+          "intro": "[يُستكمل: Anything else on your mind? Talk to us and we will answer in plain language.]",
+          "action": "[يُستكمل: Ask Us A Question]",
+          "items": [
+            {
+              "q": "هل سيشعر العملاء أنهم يتحدثون مع روبوت؟",
+              "a": "يتحدث الوكيل بالنبرة التي تحددها، ويجيب بأسلوب طبيعي وواضح. وإذا أردت أن يعرّف بنفسه كمساعد رقمي، فسيفعل ذلك."
+            },
+            {
+              "q": "بأي لغات يتحدث؟",
+              "a": "[يُستكمل: Arabic and English as standard, and other languages when your customers need them. It follows your brand’s wording in each.]"
+            },
+            {
+              "q": "ماذا يحدث عندما لا يعرف الإجابة؟",
+              "a": "[يُستكمل: It tells the customer honestly and passes the conversation to your team with everything said so far. You set when and to whom.]"
+            },
+            {
+              "q": "أين يعمل؟",
+              "a": "[يُستكمل: On the phone, WhatsApp, your website, Instagram, Messenger and email, and it connects to your CRM and calendar. We set it up on the channels your customers actually use.]"
+            },
+            {
+              "q": "[يُستكمل: Can it make phone calls, or only answer them?]",
+              "a": "[يُستكمل: Both. A voice agent can answer incoming calls and make outgoing ones, such as reminders and follow-ups, in the way you define.]"
+            },
+            {
+              "q": "[يُستكمل: Does it work for a small business, or only large ones?]",
+              "a": "[يُستكمل: Both. A small business may start with one channel. A large organisation may run several languages and channels at once. We build to your size.]"
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "10",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "[يُستكمل: How Many Customers Went Elsewhere Because You Couldn’t Reply In Time?]",
+          "body": "[يُستكمل: The agent we build for you replies to every customer on time, serves them and closes with them, even when you’re busy.]",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "ai-video-content": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "image",
+          "eyebrow": "[يُستكمل: Services  ·  AI Video & Content]",
+          "title": "فيديو ومحتوى احترافي، دون تكاليف الإنتاج.",
+          "sub": "[يُستكمل: Videos, ads and social content built around your brand DNA, for every platform and every audience. We learn your brand first, then produce content that sounds and looks like you.]",
+          "buttons": [
+            "لنتحدث",
+            "راسلنا عبر واتساب"
+          ],
+          "note": "[يُستكمل: Clear timeline and price before we start. You own what we build.]",
+          "img": "svc-video",
+          "status": "[يُستكمل: Rendering]",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "problem",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "المشكلة",
+          "title": "[يُستكمل: Content That Never Goes Out]",
+          "text": "[يُستكمل: You know that without quality content on social media and in ads, your business isn’t seen. But a traditional production needs photographers, a studio, shoot days and editing, and it takes time. In the end the content either never goes out, or too little of it does.]",
+          "build": {
+            "label": "ما الذي نبنيه بالضبط",
+            "title": "[يُستكمل: Content Built Around Your Brand, End To End]",
+            "text": "[يُستكمل: We take content from idea to finished files: concept, script, production, editing, voiceover and captions. Everything starts from your brand DNA: your voice, your message, your offers and your goals. We work from the material you already have or from scratch, at small or large scale, with consistent quality, and you approve every stage.]",
+            "items": [
+              "[يُستكمل: Videos, Reels and ads for every platform]",
+              "[يُستكمل: Scripts, carousels, posts, visuals and product images]",
+              "[يُستكمل: Video editing, voiceover and captions]",
+              "[يُستكمل: Content adapted to each platform and audience]",
+              "[يُستكمل: Small or large production, with the same quality]",
+              "[يُستكمل: Your approval at every stage]"
+            ]
+          }
+        },
+        {
+          "type": "features",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "[يُستكمل: What We Create]",
+          "title": "[يُستكمل: Everything Your Brand Needs To Be Seen]",
+          "intro": "[يُستكمل: One team, every format, one consistent look and voice.]",
+          "items": [
+            {
+              "icon": "Package",
+              "n": "01",
+              "title": "[يُستكمل: Product Videos]",
+              "desc": "[يُستكمل: Short, polished videos that show your products at their best and are ready to run as ads.]"
+            },
+            {
+              "icon": "Megaphone",
+              "n": "02",
+              "title": "[يُستكمل: Ads And Campaigns]",
+              "desc": "[يُستكمل: Concepts, scripts and creatives for paid campaigns, with variations to suit each audience.]"
+            },
+            {
+              "icon": "Smartphone",
+              "n": "03",
+              "title": "[يُستكمل: Reels And Short-Form]",
+              "desc": "[يُستكمل: Vertical videos made for Instagram, TikTok and YouTube Shorts.]"
+            },
+            {
+              "icon": "Monitor Play",
+              "n": "04",
+              "title": "[يُستكمل: Brand And Explainer Videos]",
+              "desc": "[يُستكمل: Clear stories about who you are and what you do, for your website, sales and presentations.]"
+            },
+            {
+              "icon": "User Round",
+              "n": "05",
+              "title": "[يُستكمل: Presenter And Avatar Videos]",
+              "desc": "[يُستكمل: A presenter that speaks in your voice, so lessons, updates and announcements need no reshoot.]"
+            },
+            {
+              "icon": "Audio Lines",
+              "n": "06",
+              "title": "[يُستكمل: Voiceover, Dubbing And Captions]",
+              "desc": "[يُستكمل: Natural voiceover and accurate captions, with versions in Arabic, English and other languages.]"
+            },
+            {
+              "icon": "Layout Grid",
+              "n": "07",
+              "title": "[يُستكمل: Social Content Systems]",
+              "desc": "[يُستكمل: A steady flow of posts, carousels and stories planned around your goals and your calendar.]"
+            },
+            {
+              "icon": "Image",
+              "n": "08",
+              "title": "[يُستكمل: Images And Visuals]",
+              "desc": "[يُستكمل: Product images, campaign visuals and branded graphics with a consistent look.]"
+            },
+            {
+              "icon": "Pen Line",
+              "n": "09",
+              "title": "[يُستكمل: Scripts And Copy]",
+              "desc": "[يُستكمل: Scripts, captions and messages written in your brand voice.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Not sure which format you need? We will recommend it after we learn about your business.]",
+            "label": "لنتحدث",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "platforms",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "[يُستكمل: Platforms]",
+          "title": "[يُستكمل: Made For Every Platform You Publish On]",
+          "intro": "[يُستكمل: Each platform has its own format, pace and audience. We prepare every piece for where it will run, so it looks native and not repurposed.]",
+          "items": [
+            {
+              "icon": "Social Instagram",
+              "title": "[يُستكمل: Instagram]",
+              "desc": "[يُستكمل: Reels, carousels, stories and posts]"
+            },
+            {
+              "icon": "Social Tiktok",
+              "title": "[يُستكمل: TikTok]",
+              "desc": "[يُستكمل: Short vertical video]"
+            },
+            {
+              "icon": "Youtube",
+              "title": "[يُستكمل: YouTube]",
+              "desc": "[يُستكمل: Long-form and Shorts]"
+            },
+            {
+              "icon": "Social Linkedin",
+              "title": "[يُستكمل: LinkedIn]",
+              "desc": "[يُستكمل: Professional and brand content]"
+            },
+            {
+              "icon": "Social Facebook",
+              "title": "[يُستكمل: Facebook And Meta Ads]",
+              "desc": "[يُستكمل: Campaign creatives]"
+            },
+            {
+              "icon": "Target",
+              "title": "[يُستكمل: Google Ads]",
+              "desc": "[يُستكمل: Video and display assets]"
+            },
+            {
+              "icon": "Globe",
+              "title": "[يُستكمل: Your Website]",
+              "desc": "[يُستكمل: Hero, product and explainer videos]"
+            },
+            {
+              "icon": "Social Whatsapp",
+              "title": "[يُستكمل: WhatsApp And Email]",
+              "desc": "[يُستكمل: Customer-ready content for direct channels]"
+            }
+          ],
+          "note": "[يُستكمل: Every piece is delivered in the sizes and formats you need.]"
+        },
+        {
+          "type": "sizes",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "[يُستكمل: Built For Your Size]",
+          "title": "[يُستكمل: One Brand Or Many]",
+          "intro": "[يُستكمل: The same craft, from a first video to a full content operation.]",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: Small Businesses]",
+              "desc": "[يُستكمل: Professional content without a studio or a team. Start with a few pieces, and grow at your own pace.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Growing Companies]",
+              "desc": "[يُستكمل: A regular content system across your channels, planned around your offers, launches and seasons.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Large Organisations]",
+              "desc": "[يُستكمل: Production at scale across brands, products and markets, with one consistent standard and a clear approval flow.]"
+            }
+          ]
+        },
+        {
+          "type": "statement",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "[يُستكمل: How We Start]",
+          "title": "[يُستكمل: Your Brand Comes Before The Content.]",
+          "body": "[يُستكمل: Before we produce anything, we study your brand: your voice, your message, your offers, your audience and your goals. Every video and visual is built from that, so it looks and sounds like you and not like a template.]"
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "06",
+          "eyebrow": "كيف نعمل",
+          "title": "[يُستكمل: From Brief To Ready Files]",
+          "intro": "[يُستكمل: You approve the idea and the script before production starts, and we revise until it is exactly what you wanted.]",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "اكتشف",
+              "desc": "[يُستكمل: You tell us what you want to achieve, who it is for and where it will run. We study your brand DNA.]"
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "صمّم",
+              "desc": "[يُستكمل: We present the concept and the script for your approval before production starts.]"
+            },
+            {
+              "icon": "Sparkles",
+              "n": "03",
+              "title": "[يُستكمل: Produce]",
+              "desc": "[يُستكمل: We create the videos and content, from your material or from scratch.]"
+            },
+            {
+              "icon": "Badge Check",
+              "n": "04",
+              "title": "[يُستكمل: Review]",
+              "desc": "تشاهد وتبدي ملاحظاتك، ونعدّل حتى يصبح العمل كما أردته تماماً."
+            },
+            {
+              "icon": "Rocket",
+              "n": "05",
+              "title": "[يُستكمل: Deliver]",
+              "desc": "[يُستكمل: You receive ready files in every format you need, and we plan what comes next.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to understand how we work?]",
+            "label": "[يُستكمل: Discover Our Process]",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "useCases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "[يُستكمل: Where It Fits]",
+          "title": "[يُستكمل: Sound Familiar?]",
+          "intro": "[يُستكمل: Real situations from businesses like yours, and what we create for each one.]",
+          "items": [
+            {
+              "index": "01",
+              "field": "الأزياء عبر الإنترنت",
+              "quote": "[يُستكمل: “My ads use ordinary photos, and I can see they aren’t driving sales. Shooting video for every product is too expensive.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: We create short product videos you can run as ads right away.]"
+            },
+            {
+              "index": "02",
+              "field": "المطاعم",
+              "quote": "[يُستكمل: “I know I should be posting on Instagram, but I don’t have the time or anyone to do it.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: We prepare regular social content for you from the photos and videos you already have.]"
+            },
+            {
+              "index": "03",
+              "field": "الدورات والتدريب",
+              "quote": "[يُستكمل: “I filmed a course, and now every small update means going back to filming.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "حدّث أي درس دون إعادة التصوير، مع شخصية رقمية تتحدث بصوتك."
+            },
+            {
+              "index": "04",
+              "field": "الفعاليات",
+              "quote": "[يُستكمل: “The client asks for a recap video of the event, and my editor only delivers it two weeks later.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "احصل على فيديو ملخص جاهز بسرعة، دون انتظار المونتير."
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "08",
+          "eyebrow": "[يُستكمل: Our Standard]",
+          "title": "[يُستكمل: Consistent Quality, Always Your Call]",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: Brand-True]",
+              "desc": "[يُستكمل: Everything follows your brand DNA: voice, message, offers and goals.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Approval At Every Stage]",
+              "desc": "[يُستكمل: Concept, script and final cut all need your approval.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Consistent At Any Scale]",
+              "desc": "[يُستكمل: One piece or a hundred, held to the same standard.]"
+            },
+            {
+              "n": "04",
+              "title": "[يُستكمل: You Own It]",
+              "desc": "[يُستكمل: The content we create for you is yours.]"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "09",
+          "eyebrow": "[يُستكمل: FAQ]",
+          "title": "[يُستكمل: Questions, Answered]",
+          "intro": "[يُستكمل: Anything else on your mind? Talk to us and we will answer in plain language.]",
+          "action": "[يُستكمل: Ask Us A Question]",
+          "items": [
+            {
+              "q": "هل أحتاج إلى تصوير أي شيء؟",
+              "a": "[يُستكمل: Not always. We can work with the photos, videos and material you already have, or create from scratch.]"
+            },
+            {
+              "q": "هل يمكنني طلب تعديلات؟",
+              "a": "[يُستكمل: Yes. You approve the concept and the script before production, and we revise the result until it is what you wanted.]"
+            },
+            {
+              "q": "لمن يعود المحتوى؟",
+              "a": "[يُستكمل: You do. Everything we create for you belongs to you.]"
+            },
+            {
+              "q": "هل يناسب جميع المنصات؟",
+              "a": "[يُستكمل: Yes. We prepare each piece in the format, length and ratio each platform needs.]"
+            },
+            {
+              "q": "[يُستكمل: Can the content be in Arabic as well as English?]",
+              "a": "[يُستكمل: Yes. Scripts, voiceover and captions can be made in Arabic, English and other languages, in your brand’s voice.]"
+            },
+            {
+              "q": "[يُستكمل: Can you produce at a large scale?]",
+              "a": "[يُستكمل: Yes. We can produce a single piece or a continuous flow across many products, brands and channels, with consistent quality and your approval at each stage.]"
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "10",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "[يُستكمل: You Need Content, But Production Takes Too Long?]",
+          "body": "[يُستكمل: No photographers, no studio and no shoot days. Tell us about your brand and your audience, and we will create content that makes customers stop and look.]",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "ai-systems-automation": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "image",
+          "eyebrow": "[يُستكمل: Services  ·  AI Systems & Automation]",
+          "title": "عمل معقّد يصبح بسيطاً ويُدار ذاتياً.",
+          "sub": "[يُستكمل: Custom systems and automation for businesses of every size, from a simple solution to the largest and most complex. We learn how your business really works, then build the system around it.]",
+          "buttons": [
+            "لنتحدث",
+            "راسلنا عبر واتساب"
+          ],
+          "note": "[يُستكمل: Clear timeline and price before we start. You own what we build.]",
+          "img": "svc-systems",
+          "status": "[يُستكمل: All Systems Synced]",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "problem",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "المشكلة",
+          "title": "[يُستكمل: Tools That Don’t Talk To Each Other]",
+          "text": "تعمل شركتك على أدوات كثيرة لا تتواصل فيما بينها. المعلومات متفرقة، والطلبات تضيع، وكل شيء يحتاج إلى نسخ يدوي، ولا تملك صورة واضحة لما يحدث. وكلما نمت الشركة، ازداد التعقيد معها.",
+          "build": {
+            "label": "ما الذي نبنيه بالضبط",
+            "title": "[يُستكمل: Every Kind Of System, Built Around Your Business]",
+            "text": "[يُستكمل: We build the systems your business runs on and automate the work between them. Information flows on its own, repetitive tasks run without manual effort, and you can see at any moment where everything stands. We connect what you already have, replace what no longer works, and embed AI where it adds real value. Whatever the size of the business or the complexity of the process, we build it to fit.]",
+            "items": [
+              "[يُستكمل: CRM, customer management and sales management]",
+              "[يُستكمل: Connection of all your systems, tools and platforms]",
+              "[يُستكمل: Process automation across departments]",
+              "[يُستكمل: Real-time dashboards, reports and analytics]",
+              "[يُستكمل: Operations, inventory, procurement and logistics systems]",
+              "[يُستكمل: AI embedded inside the systems you already use]"
+            ]
+          }
+        },
+        {
+          "type": "features",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "[يُستكمل: What We Build]",
+          "title": "[يُستكمل: The Systems Behind A Business That Runs Smoothly]",
+          "intro": "[يُستكمل: These are the systems clients ask us for most. If your business needs something else, we design it.]",
+          "items": [
+            {
+              "icon": "Users",
+              "n": "01",
+              "title": "[يُستكمل: CRM And Sales Systems]",
+              "desc": "[يُستكمل: One view of every lead, deal and customer, with follow-ups that happen on time.]"
+            },
+            {
+              "icon": "Contact",
+              "n": "02",
+              "title": "[يُستكمل: Customer Management]",
+              "desc": "[يُستكمل: Customer records, history and communication organised in one place and kept up to date.]"
+            },
+            {
+              "icon": "Plug Zap",
+              "n": "03",
+              "title": "[يُستكمل: System Integrations]",
+              "desc": "[يُستكمل: Your tools connected, so information moves between them without manual copying.]"
+            },
+            {
+              "icon": "Workflow",
+              "n": "04",
+              "title": "[يُستكمل: Workflow And Process Automation]",
+              "desc": "[يُستكمل: Repetitive steps, approvals and hand-offs run automatically across departments.]"
+            },
+            {
+              "icon": "Chart Column",
+              "n": "05",
+              "title": "[يُستكمل: Dashboards And Reporting]",
+              "desc": "[يُستكمل: Live numbers and clear reports, so you see where the business stands at any moment.]"
+            },
+            {
+              "icon": "List Checks",
+              "n": "06",
+              "title": "[يُستكمل: Operations Systems]",
+              "desc": "[يُستكمل: Planning, task and project tracking that give every team the same picture.]"
+            },
+            {
+              "icon": "Boxes",
+              "n": "07",
+              "title": "[يُستكمل: Inventory And Procurement]",
+              "desc": "[يُستكمل: Stock, suppliers and purchasing connected, with alerts before problems appear.]"
+            },
+            {
+              "icon": "Truck",
+              "n": "08",
+              "title": "[يُستكمل: Logistics And Delivery]",
+              "desc": "[يُستكمل: Orders, shipments and routes tracked from request to delivery.]"
+            },
+            {
+              "icon": "Cpu",
+              "n": "09",
+              "title": "[يُستكمل: AI Inside Your Systems]",
+              "desc": "[يُستكمل: Intelligence added to the tools you already use: classification, summaries, predictions and assistants.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Something more specific or more complex? That is where we do our best work.]",
+            "label": "لنتحدث",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "platforms",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "[يُستكمل: Integrations]",
+          "title": "[يُستكمل: Connected To What You Already Use]",
+          "intro": "[يُستكمل: Most businesses do not need to start over. We connect your existing tools into one working whole, and replace a piece only when it truly helps.]",
+          "items": [
+            {
+              "icon": "Users",
+              "title": "[يُستكمل: CRM And Sales Tools]",
+              "desc": "[يُستكمل: Leads, deals and pipelines]"
+            },
+            {
+              "icon": "Banknote",
+              "title": "[يُستكمل: Accounting And ERP]",
+              "desc": "[يُستكمل: Invoices, payments and finance]"
+            },
+            {
+              "icon": "Shopping Cart",
+              "title": "[يُستكمل: E-Commerce And Marketplaces]",
+              "desc": "[يُستكمل: Orders, products and stock]"
+            },
+            {
+              "icon": "Mail",
+              "title": "[يُستكمل: Email And Calendar]",
+              "desc": "[يُستكمل: Inboxes, invites and reminders]"
+            },
+            {
+              "icon": "Social Whatsapp",
+              "title": "[يُستكمل: WhatsApp And Messaging]",
+              "desc": "[يُستكمل: Customer and team channels]"
+            },
+            {
+              "icon": "Database",
+              "title": "[يُستكمل: Spreadsheets And Databases]",
+              "desc": "[يُستكمل: The data you already keep]"
+            },
+            {
+              "icon": "Globe",
+              "title": "[يُستكمل: Forms, Websites And Apps]",
+              "desc": "[يُستكمل: Where new information comes in]"
+            },
+            {
+              "icon": "Server",
+              "title": "[يُستكمل: Custom And Legacy Systems]",
+              "desc": "[يُستكمل: Through APIs, imports or purpose-built links]"
+            }
+          ],
+          "note": "[يُستكمل: If it holds your data or does part of your work, we can connect it.]"
+        },
+        {
+          "type": "sizes",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "[يُستكمل: Built For Your Size]",
+          "title": "[يُستكمل: From A Small Company To A Large Enterprise]",
+          "intro": "[يُستكمل: The same discipline, scaled to your operation.]",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: Small Businesses]",
+              "desc": "[يُستكمل: Simple systems that replace spreadsheets and manual chasing. Easy for your team to use from day one.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Growing Companies]",
+              "desc": "[يُستكمل: Connected systems and automation across sales, operations and finance, built so they keep working as you add people, products and branches.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Large Organisations]",
+              "desc": "[يُستكمل: Complex, multi-department systems with defined roles, permissions and reporting, delivered in stages and built to scale.]"
+            }
+          ]
+        },
+        {
+          "type": "statement",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "[يُستكمل: How We Start]",
+          "title": "[يُستكمل: We Map How Your Business Really Works Before We Build.]",
+          "body": "[يُستكمل: We sit with you and your team and follow the work as it actually happens, including everything done by hand. Only then do we design the system, so it fits your processes and not the other way around.]"
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "06",
+          "eyebrow": "كيف نعمل",
+          "title": "[يُستكمل: From Manual Work To A System That Runs]",
+          "intro": "نبني جزءاً بعد جزء، فترى النتائج أثناء العمل لا في النهاية فقط.",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "اكتشف",
+              "desc": "نجلس معك ومع فريقك ونرى كيف يسير العمل فعلياً اليوم، بما في ذلك ما يُنجز يدوياً."
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "صمّم",
+              "desc": "[يُستكمل: We present a clear plan: what we will build, what it replaces and what it will change for you.]"
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "ابنِ",
+              "desc": "[يُستكمل: We build in stages and connect your tools, so you see progress as it happens.]"
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "[يُستكمل: Launch]",
+              "desc": "ندرّب فريقك حتى يعمل الجميع على النظام بثقة."
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "[يُستكمل: Optimise]",
+              "desc": "[يُستكمل: We stay available for fixes and improvements, and the system grows with your business.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to understand how we work?]",
+            "label": "[يُستكمل: Discover Our Process]",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "useCases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "[يُستكمل: Where It Fits]",
+          "title": "[يُستكمل: Sound Familiar?]",
+          "intro": "[يُستكمل: Real situations from businesses like yours, and what the system we build for you does about each one.]",
+          "items": [
+            {
+              "index": "01",
+              "field": "المقاولات",
+              "quote": "[يُستكمل: “I run several projects at once, and I don’t really know where I stand on costs until the project ends.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: We build you a single screen that shows, for each project, how much you’ve spent, how much you’ve received and what is left.]"
+            },
+            {
+              "index": "02",
+              "field": "تجارة الجملة",
+              "quote": "[يُستكمل: “Customers order on WhatsApp, by phone and by email, and every now and then an order is forgotten and an angry customer calls.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: We build you a system that collects every order in one place, so none are forgotten.]"
+            },
+            {
+              "index": "03",
+              "field": "مكاتب المحاماة",
+              "quote": "[يُستكمل: “All the case deadlines are scattered across calendars and emails, and I’m constantly checking I haven’t missed something.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: We build you a system that brings every deadline together and reminds you in advance.]"
+            },
+            {
+              "index": "04",
+              "field": "النوادي الرياضية",
+              "quote": "[يُستكمل: “A member stops coming, nobody notices, and two months later they cancel.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "يرصد النظام الذي نبنيه لك من لم يحضر منذ فترة، ويرسل إليه رسالة شخصية تعيده."
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "08",
+          "eyebrow": "[يُستكمل: Our Standard]",
+          "title": "[يُستكمل: Built To Last, And Yours To Keep]",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: You Own It]",
+              "desc": "[يُستكمل: The systems we build and the data in them belong to you.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Grows With You]",
+              "desc": "[يُستكمل: Built so new users, products, branches and processes can be added.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Your Team Is Trained]",
+              "desc": "[يُستكمل: We train your people until they use the system confidently.]"
+            },
+            {
+              "n": "04",
+              "title": "[يُستكمل: A Person Approves]",
+              "desc": "[يُستكمل: You decide which steps run automatically and which need approval.]"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "09",
+          "eyebrow": "[يُستكمل: FAQ]",
+          "title": "[يُستكمل: Questions, Answered]",
+          "intro": "[يُستكمل: Anything else on your mind? Talk to us and we will answer in plain language.]",
+          "action": "[يُستكمل: Ask Us A Question]",
+          "items": [
+            {
+              "q": "هل أحتاج إلى استبدال أنظمتي؟",
+              "a": "[يُستكمل: Not necessarily. In most cases we connect and organise what you already have, and suggest a replacement only where it clearly helps.]"
+            },
+            {
+              "q": "ماذا لو نمت الشركة؟",
+              "a": "[يُستكمل: The system is built to grow with you. New users, products, branches and processes can be added without starting over.]"
+            },
+            {
+              "q": "لمن يعود النظام في النهاية؟",
+              "a": "[يُستكمل: You do. What we build for you belongs to you.]"
+            },
+            {
+              "q": "وماذا عن بيانات الشركة؟",
+              "a": "[يُستكمل: Your data stays yours. You decide who can see and do what, and we explain how it is handled in plain language.]"
+            },
+            {
+              "q": "[يُستكمل: Do you only work with large companies?]",
+              "a": "[يُستكمل: No. We build for small businesses, growing companies and large enterprises. The scope changes with the size, the standard of work does not.]"
+            },
+            {
+              "q": "[يُستكمل: Can you build something very specific to my industry?]",
+              "a": "[يُستكمل: Yes. We start by learning how your industry and your business work, and then design the system to fit. If something is not the right idea, we will tell you.]"
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "10",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "[يُستكمل: How Many Hours A Week Go On Work That Keeps Repeating Itself?]",
+          "body": "[يُستكمل: We turn the most complex processes in your business into a simple system that runs on its own, so your team is free for what really matters.]",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "ai-strategy-consulting": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "image",
+          "eyebrow": "[يُستكمل: Services  ·  AI Strategy & Consulting]",
+          "title": "اعرف بدقة ما الذي يناسب شركتك فعله بالذكاء الاصطناعي.",
+          "sub": "[يُستكمل: We learn your business in depth, from a small company to a large organisation, and give you a clear plan: what to do, in what order and why. Then we stay with you as far as you want to go.]",
+          "buttons": [
+            "لنتحدث",
+            "راسلنا عبر واتساب"
+          ],
+          "note": "[يُستكمل: Clear timeline and price before we start. You own what we build.]",
+          "img": "svc-strategy",
+          "status": "[يُستكمل: Plan Ready]",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "problem",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "المشكلة",
+          "title": "[يُستكمل: Everyone Talks About AI. Where Do You Start?]",
+          "text": "الجميع يتحدث عن الذكاء الاصطناعي، وتشعر أن عليك الدخول في هذا المجال. لكن ليس واضحاً من أين تبدأ، وما الذي سيفيد شركتك فعلاً، وما الذي سيهدر المال فقط. ومن دون توجّه واضح، يسهل شراء أدوات لا يستخدمها أحد.",
+          "build": {
+            "label": "ما الذي نبنيه بالضبط",
+            "title": "[يُستكمل: A Clear Plan, Built Around Your Whole Business]",
+            "text": "[يُستكمل: We start with a complete understanding of your business and connect it to practical solutions and a clear way forward. We identify where AI will create the most value for you and where it isn’t worth the investment, and we give you an organised plan in order of priority. The plan is yours, and it fits the full complexity of your organisation.]",
+            "items": [
+              "[يُستكمل: Full business mapping, from a small business to an enterprise]",
+              "[يُستكمل: Where AI can deliver the most value, and where it cannot]",
+              "[يُستكمل: Clear guidance on what to do and how to do it]",
+              "[يُستكمل: A prioritised action plan]",
+              "[يُستكمل: The right tools and technologies for your case]",
+              "[يُستكمل: Implementation support, team training and ongoing measurement]"
+            ]
+          }
+        },
+        {
+          "type": "features",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "ما الذي نقدّمه",
+          "title": "[يُستكمل: Guidance At Every Stage Of Your AI Journey]",
+          "intro": "[يُستكمل: Use one part or all of it. Every engagement starts from your business, not from a package.]",
+          "items": [
+            {
+              "icon": "Map",
+              "n": "01",
+              "title": "[يُستكمل: Business Mapping]",
+              "desc": "[يُستكمل: We study how your organisation works today: teams, processes, tools and goals.]"
+            },
+            {
+              "icon": "Search",
+              "n": "02",
+              "title": "[يُستكمل: Opportunity Assessment]",
+              "desc": "[يُستكمل: We find where AI will save the most time and money, and where it is not worth it.]"
+            },
+            {
+              "icon": "List Checks",
+              "n": "03",
+              "title": "[يُستكمل: Prioritised Action Plan]",
+              "desc": "[يُستكمل: A clear roadmap in order of impact, with what to do first and why.]"
+            },
+            {
+              "icon": "Cpu",
+              "n": "04",
+              "title": "[يُستكمل: Tool And Technology Selection]",
+              "desc": "[يُستكمل: An honest recommendation of the right tools for your needs, size and budget.]"
+            },
+            {
+              "icon": "Shield Check",
+              "n": "05",
+              "title": "[يُستكمل: Safe And Responsible Use]",
+              "desc": "[يُستكمل: Clear rules for data, approvals and human oversight, so you can start without risk.]"
+            },
+            {
+              "icon": "Handshake",
+              "n": "06",
+              "title": "[يُستكمل: Implementation Support]",
+              "desc": "[يُستكمل: We guide your team through delivery, or build it for you if you wish.]"
+            },
+            {
+              "icon": "Graduation Cap",
+              "n": "07",
+              "title": "تدريب الفريق",
+              "desc": "[يُستكمل: Practical training in plain language, so your people use AI with confidence.]"
+            },
+            {
+              "icon": "Trending Up",
+              "n": "08",
+              "title": "[يُستكمل: Measurement And Improvement]",
+              "desc": "[يُستكمل: We define what success looks like, track it and keep refining.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: The plan is yours. You decide whether to carry it out with us, on your own or with someone else.]",
+            "label": "لنتحدث",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "platforms",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "[يُستكمل: Scope]",
+          "title": "[يُستكمل: Every Part Of The Business Is On The Table]",
+          "intro": "[يُستكمل: AI can help in more places than most owners expect, and in fewer than the tools’ sellers suggest. We look at the whole picture, and tell you plainly where it matters.]",
+          "items": [
+            {
+              "icon": "Megaphone",
+              "title": "[يُستكمل: Sales And Marketing]",
+              "desc": "[يُستكمل: Leads, content, follow-up and campaigns]"
+            },
+            {
+              "icon": "Headset",
+              "title": "[يُستكمل: Customer Service]",
+              "desc": "[يُستكمل: Enquiries, support and retention]"
+            },
+            {
+              "icon": "Workflow",
+              "title": "[يُستكمل: Operations]",
+              "desc": "[يُستكمل: Processes, scheduling and delivery]"
+            },
+            {
+              "icon": "Banknote",
+              "title": "[يُستكمل: Finance And Admin]",
+              "desc": "[يُستكمل: Documents, reporting and back-office work]"
+            },
+            {
+              "icon": "Users",
+              "title": "[يُستكمل: HR And Recruitment]",
+              "desc": "[يُستكمل: Hiring, onboarding and internal requests]"
+            },
+            {
+              "icon": "Chart Column",
+              "title": "[يُستكمل: Data And Reporting]",
+              "desc": "[يُستكمل: What you track and how you decide]"
+            },
+            {
+              "icon": "Cpu",
+              "title": "[يُستكمل: Technology And Tools]",
+              "desc": "[يُستكمل: What you use, what overlaps, what is missing]"
+            },
+            {
+              "icon": "User Round",
+              "title": "[يُستكمل: People And Skills]",
+              "desc": "[يُستكمل: Readiness, training and adoption]"
+            }
+          ]
+        },
+        {
+          "type": "sizes",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "[يُستكمل: Built For Your Size]",
+          "title": "[يُستكمل: The Right Plan For Your Size]",
+          "intro": "[يُستكمل: Recommendations are shaped by the scale, budget and complexity of your business.]",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: Small Businesses]",
+              "desc": "[يُستكمل: A short, practical plan that shows the few things most worth doing first, without wasted spend.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Growing Companies]",
+              "desc": "[يُستكمل: A structured roadmap across teams, so AI grows with the business in the right order.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Large Organisations]",
+              "desc": "[يُستكمل: A full assessment across departments and systems, with a phased plan that respects your complexity.]"
+            }
+          ]
+        },
+        {
+          "type": "statement",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "[يُستكمل: How We Start]",
+          "title": "[يُستكمل: A Good Plan Starts With Good Questions.]",
+          "body": "[يُستكمل: We spend the time to understand your business, your processes, your people and your goals before we recommend anything. That is why our advice is specific to you, and why we can say honestly when something is not worth doing.]"
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "06",
+          "eyebrow": "كيف نعمل",
+          "title": "[يُستكمل: From Questions To A Clear Plan]",
+          "intro": "[يُستكمل: Five steps that end with an organised plan in order of priority. The plan is yours.]",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "اكتشف",
+              "desc": "ندرس عملك وإجراءاتك وأهدافك."
+            },
+            {
+              "icon": "Search",
+              "n": "02",
+              "title": "[يُستكمل: Assess]",
+              "desc": "نحدد أين سيوفر لك الذكاء الاصطناعي أكبر قدر من الوقت والمال، وأين لا يستحق الاستثمار."
+            },
+            {
+              "icon": "Layers",
+              "n": "03",
+              "title": "[يُستكمل: Plan]",
+              "desc": "تحصل على خطة منظمة حسب الأولويات، توضح ما يجب البدء به ولماذا."
+            },
+            {
+              "icon": "Handshake",
+              "n": "04",
+              "title": "الدعم",
+              "desc": "[يُستكمل: If you wish, we guide you through implementation, train your team, or build it for you.]"
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "[يُستكمل: Measure]",
+              "desc": "[يُستكمل: We track the results against the goals we set together, and keep improving.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to understand how we work?]",
+            "label": "[يُستكمل: Discover Our Process]",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "useCases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "07",
+          "eyebrow": "[يُستكمل: Where It Fits]",
+          "title": "[يُستكمل: Sound Familiar?]",
+          "intro": "[يُستكمل: Real situations from businesses like yours, and how a clear plan helps each one.]",
+          "items": [
+            {
+              "index": "01",
+              "field": "التجزئة",
+              "quote": "[يُستكمل: “I hear everyone is bringing in AI, but I don’t know where to start and I don’t want to burn money on tools.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: We go through your business with you and show you the three things most worth doing first.]"
+            },
+            {
+              "index": "02",
+              "field": "الخدمات المالية",
+              "quote": "[يُستكمل: “I want to use AI, but I’m worried about what will happen to my clients’ data.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: We build you a plan that shows what can be done safely and how to start without risk.]"
+            },
+            {
+              "index": "03",
+              "field": "التصنيع",
+              "quote": "[يُستكمل: “I feel the work on the factory floor isn’t efficient, but I can’t point to where.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: We map the processes with you and show you where the time and money go.]"
+            },
+            {
+              "index": "04",
+              "field": "وكالات السفر",
+              "quote": "[يُستكمل: “My team spends hours preparing quotes, and most customers never book.”]",
+              "label": "[يُستكمل: What We Build For You]",
+              "answer": "[يُستكمل: We show you how to shorten quote preparation, so your team can work on more customers.]"
+            }
+          ]
+        },
+        {
+          "type": "control",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "08",
+          "eyebrow": "[يُستكمل: What You Get]",
+          "title": "[يُستكمل: Clarity You Can Act On]",
+          "items": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: A Clear Picture]",
+              "desc": "[يُستكمل: Where your business stands and where AI fits in it.]"
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: A Prioritised Plan]",
+              "desc": "[يُستكمل: What to do first, what comes next and why.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Honest Advice]",
+              "desc": "[يُستكمل: What is worth doing, and what is not.]"
+            },
+            {
+              "n": "04",
+              "title": "[يُستكمل: It Is Yours]",
+              "desc": "[يُستكمل: The plan belongs to you, whoever carries it out.]"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "bg": "linear-gradient(180deg,rgba(238,245,252,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "09",
+          "eyebrow": "[يُستكمل: FAQ]",
+          "title": "[يُستكمل: Questions, Answered]",
+          "intro": "[يُستكمل: Anything else on your mind? Talk to us and we will answer in plain language.]",
+          "action": "[يُستكمل: Ask Us A Question]",
+          "items": [
+            {
+              "q": "هل عليّ أن أبني معكم بعد الاستشارة؟",
+              "a": "لا. الخطة ملكك، وأنت من يقرر تنفيذها معنا، أو بنفسك، أو مع جهة أخرى."
+            },
+            {
+              "q": "هل أحتاج إلى معرفة تقنية للعمل معكم؟",
+              "a": "[يُستكمل: No. We explain everything in plain language, and we guide you through each decision.]"
+            },
+            {
+              "q": "ماذا أحصل عليه في النهاية؟",
+              "a": "خطة منظمة توضح ما يستحق التنفيذ، وبأي ترتيب، ولماذا."
+            },
+            {
+              "q": "هل يناسب ذلك الشركات الصغيرة؟",
+              "a": "نعم. نبني التوصيات وفق حجم شركتك وميزانيتها."
+            },
+            {
+              "q": "[يُستكمل: Do you work with large organisations as well?]",
+              "a": "[يُستكمل: Yes. We map the business in full, across departments and systems, and build a phased plan that fits its complexity.]"
+            },
+            {
+              "q": "[يُستكمل: Can you help us carry out the plan?]",
+              "a": "[يُستكمل: Yes, if you wish. We can guide your team through implementation, train them, and build the solutions ourselves, from agents and automation to content.]"
+            }
+          ],
+          "actionHref": "/contact"
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "10",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "لست متأكداً من أين تبدأ؟ هذا هو المكان المناسب تماماً.",
+          "body": "محادثة واحدة معنا، وستعرف ما الأجدى لشركتك فعله بالذكاء الاصطناعي.",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "about": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "hub",
+          "eyebrow": "[يُستكمل: About AI4U]",
+          "title": "سنوات من الخبرة. مئات الحلول. في كل مجال.",
+          "sub": "[يُستكمل: AI4U has been developing artificial intelligence solutions for businesses for several years: intelligent agents, operations and automation systems, and content and video, for businesses of every sector and size.]",
+          "buttons": [
+            "لنتحدث",
+            "راسلنا عبر واتساب"
+          ],
+          "note": "[يُستكمل: Clear timeline and price before we start. You own what we build.]",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "trust"
+        },
+        {
+          "type": "story",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "[يُستكمل: Our Story]",
+          "title": "[يُستكمل: AI Only Succeeds When It Is Built Around Your Business]",
+          "lead": "[يُستكمل: In years of designing and building intelligent agents, automation systems, content and video, we have learned one thing: AI only succeeds when it is built around the way a business really works.]",
+          "text": "[يُستكمل: That is why every solution we deliver starts with a deep understanding of the business, is built with care, and is embedded until it becomes a natural part of everyday work.]",
+          "motto": {
+            "label": "[يُستكمل: Our Core Message]",
+            "text": "[يُستكمل: AI Should Work Around Your Business. Not The Other Way Around.]"
+          }
+        },
+        {
+          "type": "serviceCards",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "ما الذي نقدّمه",
+          "title": "[يُستكمل: Five Services. One Partner.]",
+          "intro": "[يُستكمل: Every solution is built around the way your business really works, and embedded until it becomes a natural part of everyday work.]",
+          "items": [
+            {
+              "slug": "ai-agents",
+              "img": "svc-agents",
+              "icon": "Agents",
+              "n": "01",
+              "title": "AI Agents",
+              "desc": "[يُستكمل: Agents that handle emails, documents, follow-ups and reports, end to end.]",
+              "link": "[يُستكمل: Explore Service]"
+            },
+            {
+              "slug": "conversational-ai",
+              "img": "svc-conversational",
+              "icon": "Conversational",
+              "n": "02",
+              "title": "Conversational AI Agents",
+              "desc": "[يُستكمل: Sales and service by voice and chat, in Arabic and English, 24/7.]",
+              "link": "[يُستكمل: Explore Service]"
+            },
+            {
+              "slug": "ai-video-content",
+              "img": "svc-video",
+              "icon": "Video",
+              "n": "03",
+              "title": "AI Video & Content",
+              "desc": "[يُستكمل: Videos, Reels, ads and posts built on your brand DNA.]",
+              "link": "[يُستكمل: Explore Service]"
+            },
+            {
+              "slug": "ai-systems-automation",
+              "img": "svc-systems",
+              "icon": "Systems",
+              "n": "04",
+              "title": "AI Systems & Automation",
+              "desc": "[يُستكمل: Custom systems that connect your tools and automate your processes.]",
+              "link": "[يُستكمل: Explore Service]"
+            },
+            {
+              "slug": "ai-strategy-consulting",
+              "img": "svc-strategy",
+              "icon": "Strategy",
+              "n": "05",
+              "title": "AI Strategy & Consulting",
+              "desc": "[يُستكمل: A clear map of where AI adds value, and a plan to get there.]",
+              "link": "[يُستكمل: Explore Service]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to explore what we build?]",
+            "label": "[يُستكمل: Explore All Services]",
+            "href": "/services"
+          }
+        },
+        {
+          "type": "why",
+          "bg": "linear-gradient(180deg,rgba(244,249,254,1.0) 0%,rgba(238,245,252,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "[يُستكمل: Why AI4U]",
+          "title": "لماذا تختارنا الشركات",
+          "intro": "[يُستكمل: We know the challenges of businesses first-hand, and we can tell the difference between a solution that looks good in a presentation and one that holds up in real work.]",
+          "items": [
+            {
+              "n": "01",
+              "title": "خبرة مثبتة على أرض الواقع",
+              "desc": "[يُستكمل: We have worked with businesses across many different fields, and we know their challenges first-hand.]"
+            },
+            {
+              "n": "02",
+              "title": "الفهم قبل البناء",
+              "desc": "[يُستكمل: We learn your processes, your customers and your team before we propose a solution.]"
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Built Precisely For You]",
+              "desc": "[يُستكمل: No ready-made templates. Every agent, system and piece of content is designed around your business.]"
+            },
+            {
+              "n": "04",
+              "title": "تحكّم وشفافية كاملان",
+              "desc": "[يُستكمل: You decide what the system does on its own and what comes to you, and you can always see why.]"
+            },
+            {
+              "n": "05",
+              "title": "الملكية لك",
+              "desc": "[يُستكمل: The system, the content and the data belong to you. Your business and customer data always stays yours.]"
+            },
+            {
+              "n": "06",
+              "title": "شراكة طويلة الأمد",
+              "desc": "[يُستكمل: We keep monitoring, measuring and improving, so the solution grows with your business.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to see how we work?]",
+            "label": "[يُستكمل: See How We Work]",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "04",
+          "eyebrow": "كيف نعمل",
+          "title": "[يُستكمل: From First Conversation To Lasting Value]",
+          "intro": "[يُستكمل: A clear, collaborative process. You approve every step, and you always know what comes next.]",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Search",
+              "n": "01",
+              "title": "اكتشف",
+              "desc": "[يُستكمل: We learn your business, your goals and how your team works today.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A clear map of your needs and priorities.]"
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "صمّم",
+              "desc": "[يُستكمل: We shape the right solution and agree on scope, timeline and price.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A written plan with a clear timeline and price.]"
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "ابنِ",
+              "desc": "[يُستكمل: We build and test the solution around your workflows and tools.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A working solution, tested with your team.]"
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "نطبّق",
+              "desc": "[يُستكمل: We go live smoothly and train your team to use it with confidence.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A live solution and a trained team.]"
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "حسّن",
+              "desc": "[يُستكمل: We support you, measure what matters and keep improving.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: Ongoing support and regular improvements.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to understand how we work?]",
+            "label": "[يُستكمل: Discover Our Process]",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "05",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "دعنا نتعرّف على شركتك.",
+          "body": "أخبرنا بما تبحث عنه، وسنريك كيف تتحول خبرتنا إلى حل يعمل من أجلك.",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "how-we-work": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "كيف نعمل",
+          "title": "لنبني لك الحل الصحيح، علينا أن نفهم عملك كما تفهمه أنت.",
+          "sub": "قبل أن نبني أي شيء، نتعرّف على طريقة عمل شركتك فعلياً: من هم عملاؤك، وأين يذهب الوقت، وما الذي يعيقك. وبعد ذلك فقط نقرر ما الذي سنبنيه.",
+          "buttons": [
+            "لنتحدث",
+            "راسلنا عبر واتساب"
+          ],
+          "note": "[يُستكمل: Clear timeline and price before we start. You own what we build.]",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "01",
+          "eyebrow": "[يُستكمل: In Practice]",
+          "title": "كيف يبدو ذلك عملياً",
+          "intro": "[يُستكمل: Six clear steps. You see and approve every stage, and you always know what comes next.]",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Message Circle",
+              "n": "01",
+              "title": "نستمع",
+              "desc": "محادثة تخبرنا فيها عن شركتك، ونسأل حتى نفهمها كما تفهمها أنت."
+            },
+            {
+              "icon": "Search",
+              "n": "02",
+              "title": "نرسم الخريطة",
+              "desc": "نرى كيف يسير العمل اليوم، بما في ذلك كل ما يُنجز يدوياً."
+            },
+            {
+              "icon": "Layers",
+              "n": "03",
+              "title": "نقترح",
+              "desc": "تحصل على مقترح واضح لما سنبنيه، ولماذا، وما الذي سيغيّره في عملك اليومي."
+            },
+            {
+              "icon": "Box",
+              "n": "04",
+              "title": "نبني معك",
+              "desc": "نبني على مراحل، وترى كل مرحلة وتعتمدها."
+            },
+            {
+              "icon": "Graduation Cap",
+              "n": "05",
+              "title": "نطبّق",
+              "desc": "ندرّبك أنت وفريقك على العمل بما بنيناه."
+            },
+            {
+              "icon": "Life Buoy",
+              "n": "06",
+              "title": "نبقى إلى جانبك",
+              "desc": "نواصل المتابعة والتصحيح والتحسين."
+            }
+          ]
+        },
+        {
+          "type": "why",
+          "bg": "linear-gradient(180deg,rgba(244,249,254,1.0) 0%,rgba(238,245,252,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "[يُستكمل: Our Principles]",
+          "title": "ما يهمنا",
+          "intro": "[يُستكمل: Four principles guide every project, from the first conversation to long after delivery.]",
+          "items": [
+            {
+              "n": "01",
+              "title": "الشفافية",
+              "desc": "تعرف دائماً ما الذي نبنيه، وأين وصلنا، وما الذي يفعله النظام."
+            },
+            {
+              "n": "02",
+              "title": "القرار بيدك",
+              "desc": "تحدد ما يفعله الوكيل أو النظام بنفسه وما يُحال إليك."
+            },
+            {
+              "n": "03",
+              "title": "كل شيء ملكك",
+              "desc": "النظام والمحتوى والبيانات ملك لك."
+            },
+            {
+              "n": "04",
+              "title": "لغة بسيطة",
+              "desc": "دون مصطلحات تقنية. نشرح كل شيء بوضوح."
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to know who we are?]",
+            "label": "[يُستكمل: About AI4U]",
+            "href": "/about"
+          }
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "هل تريد أن ترى كيف سيبدو ذلك في شركتك؟",
+          "body": "أخبرنا عن شركتك، وسنريك من أين يكون البدء الأنسب.",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "case-studies": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "دراسات الحالة",
+          "title": "[يُستكمل: What AI Looks Like Inside A Real Business.]",
+          "sub": "[يُستكمل: Scenarios that show what we build and how it works day to day. Names and results are added only after a real project, with the client’s permission.]",
+          "buttons": [
+            "لنتحدث",
+            "راسلنا عبر واتساب"
+          ],
+          "note": "[يُستكمل: Clear timeline and price before we start. You own what we build.]",
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        },
+        {
+          "type": "cases",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(245,249,253,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "[يُستكمل: Scenarios]",
+          "title": "[يُستكمل: Built For Businesses Like Yours]",
+          "intro": "[يُستكمل: Every scenario follows the same path: the challenge, what we build, and the result, which we publish only with permission.]",
+          "items": [
+            {
+              "industry": "العقارات",
+              "img": "[CASE IMAGE]",
+              "icon": "Building 2",
+              "title": "[يُستكمل: Faster Replies To Property Leads]",
+              "blocks": [
+                {
+                  "label": "[يُستكمل: The Challenge]",
+                  "text": "[يُستكمل: Leads arrive from portals, WhatsApp and calls at all hours, and many wait too long for a reply.]"
+                },
+                {
+                  "label": "[يُستكمل: What We Build]",
+                  "text": "[يُستكمل: A conversational AI agent in Arabic and English that answers, qualifies and books viewings, connected to the CRM.]"
+                },
+                {
+                  "label": "[يُستكمل: The Result]",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "[يُستكمل: Logistics]",
+              "img": "[CASE IMAGE]",
+              "icon": "Truck",
+              "title": "[يُستكمل: Connected Operations, Less Manual Work]",
+              "blocks": [
+                {
+                  "label": "[يُستكمل: The Challenge]",
+                  "text": "[يُستكمل: Orders, shipment updates and reports are handled by hand across separate systems.]"
+                },
+                {
+                  "label": "[يُستكمل: What We Build]",
+                  "text": "[يُستكمل: Connected systems and AI agents that update data, track orders and send real-time reports.]"
+                },
+                {
+                  "label": "[يُستكمل: The Result]",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "[يُستكمل: Aesthetics Clinic]",
+              "img": "[CASE IMAGE]",
+              "icon": "Sparkles",
+              "title": "[يُستكمل: Smoother Bookings And Steady Content]",
+              "blocks": [
+                {
+                  "label": "[يُستكمل: The Challenge]",
+                  "text": "[يُستكمل: The front desk spends hours on WhatsApp questions, bookings and reminders.]"
+                },
+                {
+                  "label": "[يُستكمل: What We Build]",
+                  "text": "[يُستكمل: A WhatsApp and voice agent for bookings and reminders, plus on-brand content every month.]"
+                },
+                {
+                  "label": "[يُستكمل: The Result]",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "[يُستكمل: Customer Service]",
+              "img": "[CASE IMAGE]",
+              "icon": "Message Circle",
+              "title": "[يُستكمل: A Smarter Customer Service Experience]",
+              "blocks": [
+                {
+                  "label": "[يُستكمل: The Challenge]",
+                  "text": "[يُستكمل: Customers wait for answers outside working hours, and simple questions keep the team away from the complex ones.]"
+                },
+                {
+                  "label": "[يُستكمل: What We Build]",
+                  "text": "[يُستكمل: A conversational AI agent that answers common questions instantly in Arabic and English, and hands complex cases to the team with the full conversation.]"
+                },
+                {
+                  "label": "[يُستكمل: The Result]",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "[يُستكمل: Operations]",
+              "img": "[CASE IMAGE]",
+              "icon": "Layers",
+              "title": "[يُستكمل: Streamlining Operations With Automation]",
+              "blocks": [
+                {
+                  "label": "[يُستكمل: The Challenge]",
+                  "text": "[يُستكمل: Information lives in separate tools, and the team copies data by hand from one system to another.]"
+                },
+                {
+                  "label": "[يُستكمل: What We Build]",
+                  "text": "[يُستكمل: A connected system that moves information between tools on its own and shows the status of every task in one place.]"
+                },
+                {
+                  "label": "[يُستكمل: The Result]",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            },
+            {
+              "industry": "[يُستكمل: Marketing]",
+              "img": "[CASE IMAGE]",
+              "icon": "Sparkles",
+              "title": "[يُستكمل: AI Powered Content For A Campaign]",
+              "blocks": [
+                {
+                  "label": "[يُستكمل: The Challenge]",
+                  "text": "[يُستكمل: A campaign needs a steady flow of videos and posts, and a traditional production takes too long to keep up.]"
+                },
+                {
+                  "label": "[يُستكمل: What We Build]",
+                  "text": "[يُستكمل: AI video and social content built on the brand, delivered in every format and size the campaign needs.]"
+                },
+                {
+                  "label": "[يُستكمل: The Result]",
+                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                }
+              ]
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Have a similar challenge in your business?]",
+            "label": "لنتحدث",
+            "href": "/contact"
+          }
+        },
+        {
+          "type": "steps",
+          "bg": "rgba(2,12,27,1.0)",
+          "index": "02",
+          "eyebrow": "كيف نعمل",
+          "title": "[يُستكمل: From First Conversation To Lasting Value]",
+          "intro": "[يُستكمل: A clear, collaborative process. You approve every step, and you always know what comes next.]",
+          "dark": true,
+          "items": [
+            {
+              "icon": "Search",
+              "n": "01",
+              "title": "اكتشف",
+              "desc": "[يُستكمل: We learn your business, your goals and how your team works today.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A clear map of your needs and priorities.]"
+            },
+            {
+              "icon": "Layers",
+              "n": "02",
+              "title": "صمّم",
+              "desc": "[يُستكمل: We shape the right solution and agree on scope, timeline and price.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A written plan with a clear timeline and price.]"
+            },
+            {
+              "icon": "Box",
+              "n": "03",
+              "title": "ابنِ",
+              "desc": "[يُستكمل: We build and test the solution around your workflows and tools.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A working solution, tested with your team.]"
+            },
+            {
+              "icon": "Rocket",
+              "n": "04",
+              "title": "نطبّق",
+              "desc": "[يُستكمل: We go live smoothly and train your team to use it with confidence.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: A live solution and a trained team.]"
+            },
+            {
+              "icon": "Refresh Cw",
+              "n": "05",
+              "title": "حسّن",
+              "desc": "[يُستكمل: We support you, measure what matters and keep improving.]",
+              "getLabel": "[يُستكمل: You Get]",
+              "get": "[يُستكمل: Ongoing support and regular improvements.]"
+            }
+          ],
+          "cta": {
+            "q": "[يُستكمل: Want to understand how we work?]",
+            "label": "[يُستكمل: Discover Our Process]",
+            "href": "/how-we-work"
+          }
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "[يُستكمل: Let’s Build Your Story Next.]",
+          "body": "[يُستكمل: Tell us what you want to improve, and we’ll show you what it could look like in your business.]",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "insights": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "رؤى",
+          "title": "[يُستكمل: Practical AI Ideas For Your Business.]",
+          "sub": "[يُستكمل: Short, clear articles on where AI helps, how to start and what to avoid. No jargon, just ideas you can use.]"
+        },
+        {
+          "type": "insightsList",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "[يُستكمل: All Articles]",
+          "filters": [
+            "[يُستكمل: All]",
+            "حالات استخدام",
+            "استراتيجية",
+            "محتوى"
+          ],
+          "items": [
+            {
+              "img": "insight-use-cases",
+              "tag": "حالات استخدام",
+              "time": "[يُستكمل: 6 min read]",
+              "title": "5 طرق عملية لاستخدام الذكاء الاصطناعي في عملك اليوم",
+              "excerpt": "[يُستكمل: Small, practical first steps that sit close to the work your team already does every day.]",
+              "link": "[يُستكمل: Read Article]"
+            },
+            {
+              "img": "insight-strategy",
+              "tag": "استراتيجية",
+              "time": "[يُستكمل: 8 min read]",
+              "title": "من الفكرة إلى الأثر: بناء خارطة طريق للذكاء الاصطناعي",
+              "excerpt": "[يُستكمل: How to decide what to build first, what to leave for later and what isn’t worth the investment.]",
+              "link": "[يُستكمل: Read Article]"
+            },
+            {
+              "img": "insight-content",
+              "tag": "محتوى",
+              "time": "[يُستكمل: 5 min read]",
+              "title": "كيف يغيّر الذكاء الاصطناعي صناعة المحتوى للأعمال",
+              "excerpt": "[يُستكمل: Video, ads and social content without a production day, built on your brand and your material.]",
+              "link": "[يُستكمل: Read Article]"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "لنتحدث عن عملك.",
+          "body": "[يُستكمل: Tell us what you want to improve. We will listen first, then show you where AI can help, in plain language and with a clear plan.]",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "article": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "[يُستكمل: Insights  ·  Use Cases]",
+          "title": "5 طرق عملية لاستخدام الذكاء الاصطناعي في عملك اليوم",
+          "sub": "[يُستكمل: AI does not have to start with a big project. The most useful first steps are small, practical and close to the work your team already does.]",
+          "meta": "[يُستكمل: 6 min read  ·  [PUBLISH DATE]  ·  By the AI4U team]"
+        },
+        {
+          "type": "article",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "toc": {
+            "index": "01",
+            "label": "[يُستكمل: In This Article]",
+            "items": [
+              "[يُستكمل: Reply To Every Customer On Time]",
+              "[يُستكمل: Take Repetitive Admin Off Your Team]",
+              "[يُستكمل: Create Content Without A Production Day]",
+              "[يُستكمل: Connect The Tools You Already Use]",
+              "[يُستكمل: Start With A Clear Plan]"
+            ]
+          },
+          "motto": {
+            "label": "[يُستكمل: Next Step]",
+            "text": "[يُستكمل: Want to see which of these fits your business first?]",
+            "button": "لنتحدث"
+          },
+          "blocks": [
+            {
+              "k": "intro",
+              "text": "[يُستكمل: The businesses that get the most from AI rarely start with the most ambitious idea. They start where time is lost every day, where customers wait, or where work is done by hand again and again. Here are five places to begin.]"
+            },
+            {
+              "k": "point",
+              "n": "01",
+              "title": "[يُستكمل: Reply To Every Customer On Time]",
+              "text": "[يُستكمل: A conversational agent answers WhatsApp and website messages the moment they arrive, in Arabic and English. It books meetings, answers common questions and hands complex conversations to your team with the full context.]"
+            },
+            {
+              "k": "point",
+              "n": "02",
+              "title": "[يُستكمل: Take Repetitive Admin Off Your Team]",
+              "text": "[يُستكمل: Reports, reminders, follow-ups and document requests follow clear rules. An AI agent can run them from start to finish inside the systems you already use, and bring you only what needs a decision.]"
+            },
+            {
+              "k": "point",
+              "n": "03",
+              "title": "[يُستكمل: Create Content Without A Production Day]",
+              "text": "[يُستكمل: AI video and content let you publish product videos, ads and social posts from the material you already have, tailored to your brand, your audience and every platform.]"
+            },
+            {
+              "k": "quote",
+              "text": "[يُستكمل: AI should work around your business. Not the other way around.]"
+            },
+            {
+              "k": "point",
+              "n": "04",
+              "title": "[يُستكمل: Connect The Tools You Already Use]",
+              "text": "[يُستكمل: When orders, leads and tasks live in separate tools, things fall through the cracks. A connected system brings them into one place and keeps everyone working from the same picture.]"
+            },
+            {
+              "k": "point",
+              "n": "05",
+              "title": "[يُستكمل: Start With A Clear Plan]",
+              "text": "[يُستكمل: Before buying tools, map where AI will create real value in your business and where it isn’t worth it. A focused assessment saves time, money and frustration.]"
+            },
+            {
+              "k": "rule"
+            },
+            {
+              "k": "closing",
+              "text": "[يُستكمل: The right place to start is different for every business. If you are not sure where yours is, one conversation is usually enough to find it.]"
+            }
+          ],
+          "img": "insight-use-cases"
+        },
+        {
+          "type": "related",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "[يُستكمل: Keep Reading]",
+          "title": "[يُستكمل: Related Insights]",
+          "items": [
+            {
+              "img": "insight-strategy",
+              "tag": "استراتيجية",
+              "title": "من الفكرة إلى الأثر: بناء خارطة طريق للذكاء الاصطناعي",
+              "link": "[يُستكمل: Read Article]"
+            },
+            {
+              "img": "insight-content",
+              "tag": "محتوى",
+              "title": "كيف يغيّر الذكاء الاصطناعي صناعة المحتوى للأعمال",
+              "link": "[يُستكمل: Read Article]"
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "لنتحدث عن عملك.",
+          "body": "[يُستكمل: Tell us what you want to improve. We will listen first, then show you where AI can help, in plain language and with a clear plan.]",
+          "buttons": [
+            "لنتحدث",
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "/contact",
+            "wa"
+          ]
+        }
+      ],
+      "contact": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "contact",
+          "eyebrow": "[يُستكمل: Contact]",
+          "title": "كل حل جيد يبدأ بمحادثة واحدة.",
+          "sub": "[يُستكمل: Tell us about your business, your challenges and what you would like to improve. We’ll get back to you for a focused call and show you which solutions can create the most value.]",
+          "buttons": [
+            "أرسل وسنعود إليك"
+          ],
+          "direct": [
+            {
+              "icon": "Social Whatsapp",
+              "label": "[يُستكمل: WhatsApp]",
+              "value": "+971 50 825 5251"
+            },
+            {
+              "icon": "Mail",
+              "label": "البريد الإلكتروني",
+              "value": "[EMAIL]"
+            },
+            {
+              "icon": "Map Pin",
+              "label": "[يُستكمل: Location]",
+              "value": "[يُستكمل: United Arab Emirates]"
+            }
+          ],
+          "formNote": "[يُستكمل: No commitment and no pressure. Your details are used only to get back to you.]",
+          "form": {
+            "title": "[يُستكمل: Tell Us About Your Business]",
+            "note": "[يُستكمل: All fields are required unless marked optional.]",
+            "labels": [
+              "الاسم الكامل",
+              "اسم الشركة",
+              "الهاتف",
+              "البريد الإلكتروني",
+              "ما الذي يهمك؟",
+              "AI Agents",
+              "Conversational AI",
+              "AI Video & Content",
+              "AI Systems & Automation",
+              "AI Strategy & Consulting",
+              "لست متأكداً بعد",
+              "[يُستكمل: Message (Optional)]"
+            ],
+            "placeholders": [
+              "[يُستكمل: Your full name]",
+              "[يُستكمل: Your business]",
+              "50 123 4567",
+              "[يُستكمل: name@company.com]",
+              "[يُستكمل: Briefly tell us what you need]"
+            ],
+            "send": "أرسل وسنعود إليك"
+          },
+          "hrefs": [
+            "/contact"
+          ]
+        },
+        {
+          "type": "afterSend",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "index": "01",
+          "eyebrow": "[يُستكمل: What Happens Next]",
+          "title": "ماذا يحدث بعد الإرسال",
+          "intro": "[يُستكمل: A short, focused process. You get a clear recommendation, whatever you decide.]",
+          "items": [
+            {
+              "n": "01",
+              "title": "نراجع طلبك",
+              "desc": "نتعرّف على شركتك قبل المكالمة، لتكون مركّزة منذ اللحظة الأولى."
+            },
+            {
+              "n": "02",
+              "title": "مكالمة تعارف",
+              "desc": "نفهم احتياجاتك وإجراءاتك وأهدافك."
+            },
+            {
+              "n": "03",
+              "title": "توجّه واضح",
+              "desc": "تحصل منا على توصية مهنية بالخطوة الأنسب لشركتك."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
+          "index": "02",
+          "eyebrow": "[يُستكمل: Next Step]",
+          "title": "تفضّل التحدث الآن؟",
+          "body": "[يُستكمل: Message us on WhatsApp and we’ll pick it up from there.]",
+          "buttons": [
+            "تواصل عبر واتساب"
+          ],
+          "hrefs": [
+            "wa"
+          ]
+        }
+      ],
+      "privacy": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "[يُستكمل: Legal]",
+          "title": "سياسة الخصوصية",
+          "sub": "[يُستكمل: How AI4U collects, uses and protects the information you share with us.]",
+          "note": "[يُستكمل: Effective date: [EFFECTIVE DATE]]",
+          "noteIcon": "[يُستكمل: calendar]"
+        },
+        {
+          "type": "legal",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "tocLabel": "[يُستكمل: On This Page]",
+          "intro": [
+            {
+              "k": "lead",
+              "text": "[يُستكمل: AI4U (\"AI4U\", \"we\", \"us\", or \"our\") is an AI agency operating in the United Arab Emirates. This Privacy Policy explains how we collect, use, store, and share personal data when you visit ai4u.ae (the \"Website\"), submit the Website contact form, or message us on WhatsApp at +971 50 825 5251.]"
+            },
+            {
+              "k": "p",
+              "text": "[يُستكمل: This Policy is intended to align with Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data (the \"PDPL\") and other applicable UAE laws.]"
+            },
+            {
+              "k": "p",
+              "text": "[يُستكمل: The data controller is STRATEX DIGITAL FZE LLC, trade license no. 2629813812888, registered at Ajman Free Zone, Ajman, United Arab Emirates.]"
+            },
+            {
+              "k": "p",
+              "text": "[يُستكمل: For privacy questions, email [EMAIL] or write to the address above. You may also contact us on WhatsApp at +971 50 825 5251.]"
+            }
+          ],
+          "sections": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: The Data We Collect]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: We collect only what we need to respond to you and to operate the Website.]"
+                },
+                {
+                  "k": "h",
+                  "text": "[يُستكمل: Information You Give Us]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "[يُستكمل: Contact form: your name, business name, phone number, email address, the service you are interested in, and your message.]",
+                    "[يُستكمل: WhatsApp: your WhatsApp number, your name as shown on WhatsApp, and the content of your messages to us.]",
+                    "[يُستكمل: Email or other direct contact: the details and message you choose to send.]"
+                  ]
+                },
+                {
+                  "k": "h",
+                  "text": "[يُستكمل: Information Collected Automatically]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "[يُستكمل: Technical and usage data, such as IP address, browser type, device type, pages visited, referring site, and approximate location derived from your IP address.]",
+                    "[يُستكمل: Cookie and similar technology data, as described in section 5.]"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: We do not ask you to send special categories of personal data (such as health, biometric, or religious data) through the Website. Please do not include such information in a form or message.]"
+                }
+              ]
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: How We Use Your Data]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: We use personal data to:]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "[يُستكمل: Respond to inquiries and discuss our services with you.]",
+                    "[يُستكمل: Understand which service you are interested in and prepare a relevant reply.]",
+                    "[يُستكمل: Operate, secure, and improve the Website.]",
+                    "[يُستكمل: Measure how the Website is used, including through analytics tools.]",
+                    "[يُستكمل: Comply with legal and regulatory obligations in the UAE.]",
+                    "[يُستكمل: Keep records of our communications with you.]"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: We do not sell your personal data. We do not use it for automated decision-making that produces legal or similarly significant effects about you.]"
+                }
+              ]
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Legal Bases]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: Under the PDPL, we process personal data on one or more of these bases:]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "[يُستكمل: Your consent, for example when you submit the contact form, message us on WhatsApp, or accept optional cookies.]",
+                    "[يُستكمل: Steps taken at your request before entering into a contract, when you ask us about our services.]",
+                    "[يُستكمل: Our legitimate interests in operating a professional website, responding to business inquiries, and keeping the Website secure, provided these interests do not override your rights.]",
+                    "[يُستكمل: Compliance with a legal obligation that applies to us.]"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: You may withdraw consent at any time by contacting us at [EMAIL]. Withdrawal does not affect processing that already took place.]"
+                }
+              ]
+            },
+            {
+              "n": "04",
+              "title": "[يُستكمل: Who We Share Data With]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: We share personal data only with parties who help us operate the Website and communicate with you, and only as needed for that purpose:]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "[يُستكمل: Meta Platforms, for WhatsApp Business messaging when you contact us at +971 50 825 5251. Meta processes that communication under its own terms and privacy policy.]",
+                    "[يُستكمل: Website hosting and infrastructure providers that store and serve the Website.]",
+                    "[يُستكمل: Analytics providers that help us understand Website usage.]",
+                    "[يُستكمل: AI and cloud service providers that may support internal operations, for example drafting a reply or organizing an inquiry. We do not use your inquiry to train public AI models.]",
+                    "[يُستكمل: Professional advisers (such as lawyers or accountants) and competent authorities, when required by law or to protect our legal rights.]"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: These parties act as processors or independent controllers, as applicable. We require processors to protect your data and to use it only on our instructions.]"
+                }
+              ]
+            },
+            {
+              "n": "05",
+              "title": "[يُستكمل: Cookies]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: The Website may use cookies and similar technologies:]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "[يُستكمل: Essential cookies, which are needed for the Website to function and stay secure.]",
+                    "[يُستكمل: Analytics cookies, to understand how visitors use the Website.]"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: Essential cookies do not require consent. Analytics or other non-essential cookies are used only if you consent, where consent is required. You can control cookies in your browser settings. Blocking some cookies may affect how the Website works.]"
+                }
+              ]
+            },
+            {
+              "n": "06",
+              "title": "[يُستكمل: How Long We Keep Data]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: We keep personal data only for as long as needed for the purposes above:]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "[يُستكمل: Contact form, WhatsApp, and email inquiries: for as long as needed to handle your request, and then for a reasonable period in our business records (typically up to 24 months), unless a longer period is required by law or by a later engagement.]",
+                    "[يُستكمل: If we enter into a service agreement with you, related records are kept for the term of that agreement and for any period required by UAE law after it ends.]",
+                    "[يُستكمل: Analytics and technical logs: for a short period, typically up to 12 months.]"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: When we no longer need the data, we delete it or irreversibly anonymize it.]"
+                }
+              ]
+            },
+            {
+              "n": "07",
+              "title": "[يُستكمل: Security]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: We take appropriate technical and organizational measures to protect personal data against unauthorized access, loss, misuse, or alteration. No method of transmission or storage is completely secure. If a data breach occurs that must be reported under the PDPL, we will notify the UAE Data Office and affected individuals as required.]"
+                }
+              ]
+            },
+            {
+              "n": "08",
+              "title": "[يُستكمل: Transfers Outside The UAE]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: Some of our service providers may process or store data outside the United Arab Emirates. When we transfer personal data outside the UAE, we do so in line with the PDPL. That may include transferring to a jurisdiction that the UAE Data Office considers adequate, using appropriate contractual or other legally recognized safeguards, or relying on another lawful ground permitted under the PDPL, such as your consent where required.]"
+                }
+              ]
+            },
+            {
+              "n": "09",
+              "title": "[يُستكمل: Your Rights]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: Subject to the PDPL and any permitted exceptions, you have the right to:]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "[يُستكمل: Request access to the personal data we hold about you.]",
+                    "[يُستكمل: Request correction of inaccurate or incomplete data.]",
+                    "[يُستكمل: Request erasure of your data in certain cases.]",
+                    "[يُستكمل: Request restriction of, or object to, certain processing.]",
+                    "[يُستكمل: Withdraw consent where processing is based on consent.]",
+                    "[يُستكمل: Request data portability, where applicable.]",
+                    "[يُستكمل: Lodge a complaint with the UAE Data Office.]"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: To exercise these rights, contact us at [EMAIL]. We may need to verify your identity before we respond. We will respond within the time required by law.]"
+                }
+              ]
+            },
+            {
+              "n": "10",
+              "title": "[يُستكمل: Children]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: The Website and our services are directed at businesses and adults. We do not knowingly collect personal data from children under 18. If you believe a child has provided us with personal data, please contact us and we will delete it.]"
+                }
+              ]
+            },
+            {
+              "n": "11",
+              "title": "[يُستكمل: Changes To This Policy]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: We may update this Privacy Policy from time to time. The updated version will be posted on this page with a new effective date. Please review it periodically.]"
+                }
+              ]
+            },
+            {
+              "n": "12",
+              "title": "[يُستكمل: Contact]",
+              "blocks": [
+                {
+                  "k": "box",
+                  "items": [
+                    "[يُستكمل: STRATEX DIGITAL FZE LLC]",
+                    "[يُستكمل: Trade license no.: 2629813812888]",
+                    "[يُستكمل: Registered address: Ajman Free Zone, Ajman, United Arab Emirates]",
+                    "[يُستكمل: Email: [EMAIL]]",
+                    "[يُستكمل: WhatsApp: +971 50 825 5251]",
+                    "[يُستكمل: Website: https://ai4u.ae]"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "type": "hero",
+          "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
+          "kind": "text",
+          "eyebrow": "[يُستكمل: Legal]",
+          "title": "شروط الاستخدام",
+          "sub": "[يُستكمل: The terms that apply when you use the AI4U website and our services.]",
+          "note": "[يُستكمل: Effective date: [EFFECTIVE DATE]]",
+          "noteIcon": "[يُستكمل: calendar]"
+        },
+        {
+          "type": "legal",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(244,249,254,1.0) 100%)",
+          "tocLabel": "[يُستكمل: On This Page]",
+          "intro": [
+            {
+              "k": "lead",
+              "text": "[يُستكمل: These Terms of Use (\"Terms\") govern your access to and use of the website ai4u.ae (the \"Website\"), operated by STRATEX DIGITAL FZE LLC (\"AI4U\", \"we\", \"us\", or \"our\"), trade license no. 2629813812888, registered at Ajman Free Zone, Ajman, United Arab Emirates.]"
+            },
+            {
+              "k": "p",
+              "text": "[يُستكمل: By using the Website, you agree to these Terms. If you do not agree, please do not use the Website.]"
+            }
+          ],
+          "sections": [
+            {
+              "n": "01",
+              "title": "[يُستكمل: About AI4U And This Website]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: AI4U is an AI agency in the United Arab Emirates. We design and build custom AI solutions for businesses, including:]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "AI Agents",
+                    "[يُستكمل: Conversational AI Agents (including WhatsApp and web, in Arabic and English)]",
+                    "[يُستكمل: AI Video and Content]",
+                    "[يُستكمل: AI Systems and Automation]",
+                    "[يُستكمل: AI Strategy and Consulting]"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: The Website is provided for general information and to help you contact us. It does not itself create a client relationship or a commitment to provide services.]"
+                }
+              ]
+            },
+            {
+              "n": "02",
+              "title": "[يُستكمل: Use Of The Website]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: You may use the Website for lawful, professional purposes only. You agree not to:]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "[يُستكمل: Misuse the Website, attempt to disrupt it, or gain unauthorized access to it or to related systems.]",
+                    "[يُستكمل: Submit false, misleading, or unlawful information through the contact form or any other channel.]",
+                    "[يُستكمل: Copy, scrape, or republish Website content except as allowed in these Terms or by law.]",
+                    "[يُستكمل: Use the Website in any way that violates UAE law.]"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: We may suspend or restrict access to the Website at any time, including for maintenance or security.]"
+                }
+              ]
+            },
+            {
+              "n": "03",
+              "title": "[يُستكمل: Inquiries And Contact]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: You may contact us through the Website contact form (name, business name, phone, email, service interest, and message), by WhatsApp at +971 50 825 5251, or at [EMAIL].]"
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: An inquiry, a WhatsApp message, or a request for information does not create a binding engagement. We will review messages and respond when appropriate. We are not obliged to accept every request.]"
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: How we handle personal data is explained in our Privacy Policy.]"
+                }
+              ]
+            },
+            {
+              "n": "04",
+              "title": "[يُستكمل: Services And Separate Agreements]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: Descriptions of services, processes, and examples on the Website are for information only. They are not an offer, a quotation, or a guarantee of a particular result, timeline, or price.]"
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: Any work we do for you is governed only by a separate written proposal or service agreement that both parties sign (the \"Agreement\"). If there is any difference between the Website and an Agreement, the Agreement prevails.]"
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: Until an Agreement is signed, neither party is obliged to proceed with a project.]"
+                }
+              ]
+            },
+            {
+              "n": "05",
+              "title": "[يُستكمل: Intellectual Property]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: All content on the Website, including text, graphics, logos, layout, images, and other materials, is owned by us or our licensors and is protected by applicable intellectual property laws. You may view and use the Website for personal or internal business information. You may not copy, modify, distribute, or create derivative works from Website content without our prior written consent, except where the law allows it.]"
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: The AI4U name and logo are our brand assets. You may not use them without our prior written permission.]"
+                }
+              ]
+            },
+            {
+              "n": "06",
+              "title": "[يُستكمل: Client Work And Ownership Of Deliverables]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: When we work with a client under an Agreement, ownership of deliverables, systems, content, and data is as set out in that Agreement. As a general principle, and subject to the Agreement, clients own the deliverables we build for them and the business data they provide. We retain ownership of our pre-existing tools, methods, templates, know-how, and any materials we do not assign under the Agreement.]"
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: Nothing on the Website transfers any ownership or license beyond the limited right to use the Website as described in these Terms.]"
+                }
+              ]
+            },
+            {
+              "n": "07",
+              "title": "[يُستكمل: AI Output]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: Our work may involve artificial intelligence tools and models, including tools provided by third parties. AI-generated or AI-assisted output can contain errors, be incomplete, or require human review.]"
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: Website content that describes AI capabilities is general in nature. Any AI output we deliver as part of a project is provided under the relevant Agreement, and the client is responsible for reviewing it before use in their business, unless the Agreement says otherwise. We do not warrant that AI output will be accurate, complete, or fit for a particular purpose, except to the extent expressly agreed in writing.]"
+                }
+              ]
+            },
+            {
+              "n": "08",
+              "title": "[يُستكمل: Limitation Of Liability]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: The Website is provided \"as is\" and \"as available.\" We do not warrant that it will be uninterrupted, error-free, or free of harmful components.]"
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: To the fullest extent permitted by UAE law:]"
+                },
+                {
+                  "k": "ul",
+                  "items": [
+                    "[يُستكمل: We are not liable for any indirect, incidental, special, or consequential loss, or for loss of profit, revenue, data, or business opportunity, arising from your use of the Website or reliance on its content.]",
+                    "[يُستكمل: Our total liability arising from your use of the Website is limited to AED 1,000.]"
+                  ]
+                },
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: This section applies to the Website only. Liability for paid services is governed by the relevant Agreement. Nothing in these Terms excludes or limits liability that cannot be excluded or limited under UAE law, including liability for fraud or willful misconduct.]"
+                }
+              ]
+            },
+            {
+              "n": "09",
+              "title": "[يُستكمل: Third-Party Links And Services]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: The Website may link to third-party sites or services, including WhatsApp. Those sites and services are not under our control and have their own terms and privacy policies. We are not responsible for their content, availability, or practices. Your use of WhatsApp is also subject to Meta's terms.]"
+                }
+              ]
+            },
+            {
+              "n": "10",
+              "title": "[يُستكمل: Governing Law And Disputes]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: These Terms are governed by the laws of the United Arab Emirates and the laws of the Emirate of Ajman. The courts of Ajman, United Arab Emirates, have exclusive jurisdiction over disputes arising from these Terms or your use of the Website, without prejudice to any mandatory jurisdiction rules that apply.]"
+                }
+              ]
+            },
+            {
+              "n": "11",
+              "title": "[يُستكمل: Changes]",
+              "blocks": [
+                {
+                  "k": "p",
+                  "text": "[يُستكمل: We may update these Terms from time to time. The updated version will be posted on this page with a new effective date. Continued use of the Website after a change means you accept the updated Terms.]"
+                }
+              ]
+            },
+            {
+              "n": "12",
+              "title": "[يُستكمل: Contact]",
+              "blocks": [
+                {
+                  "k": "box",
+                  "items": [
+                    "[يُستكمل: STRATEX DIGITAL FZE LLC]",
+                    "[يُستكمل: Trade license no.: 2629813812888]",
+                    "[يُستكمل: Registered address: Ajman Free Zone, Ajman, United Arab Emirates]",
+                    "[يُستكمل: Email: [EMAIL]]",
+                    "[يُستكمل: WhatsApp: +971 50 825 5251]",
+                    "[يُستكمل: Website: https://ai4u.ae]"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
