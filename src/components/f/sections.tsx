@@ -124,6 +124,7 @@ function One({ s, ctx }: { s: Section; ctx: Ctx }) {
     case "trust":
       return (
         <section className="f-trust" aria-label={ctx.common.trust.map((t) => t.text).join(", ")}>
+          <div className="f-trust__card">
           <ul className="f-trust__list">
             {ctx.common.trust.map((t, i) => (
               <li key={i} className="f-trust__item">
@@ -134,6 +135,7 @@ function One({ s, ctx }: { s: Section; ctx: Ctx }) {
               </li>
             ))}
           </ul>
+          </div>
         </section>
       );
 

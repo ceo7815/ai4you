@@ -83,3 +83,5 @@ body.f :focus-visible { outline: 2px solid var(--f-sky); outline-offset: 3px; bo
 .f-eyebrow__i { opacity: 0.6; }
 .f-eyebrow__dash { width: 24px; height: 2px; border-radius: 1px; background: var(--f-sky); flex: none; }
 .f-dark .f-eyebrow { color: var(--f-sky); }
+.f-tbc { unicode-bidi: isolate; }
+:is(.f-build, .f-motto, .f-step, .f-langstrip, .f-mega__motto, .f-cta, .f-case__vis, .f-plat .f-chip) :is(.f-tbc, .f-ph) { color: var(--f-amber); }

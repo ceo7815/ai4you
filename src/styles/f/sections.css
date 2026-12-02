@@ -59,13 +59,14 @@
 .f-frame .f-status { position: absolute; top: 24px; inset-inline-start: 24px; }
 @media (min-width: 1024px) { .f-frame { width: 600px; flex: none; padding: 12px; border-radius: 32px; } .f-frame img { border-radius: 22px; } .f-frame .f-status { top: 32px; inset-inline-start: 32px; } }
 
-/* Trust strip */
-.f-trust { border-block: 1px solid var(--f-line); background: rgb(255 255 255 / 0.7); }
-.f-trust__list { list-style: none; margin: 0; padding: 18px var(--f-side); display: flex; gap: 28px; overflow-x: auto; scrollbar-width: none; }
+/* Trust strip: white band with a glass card (Figma "Trust Items") */
+.f-trust { background: #fff; padding: 8px 0 24px; }
+.f-trust__card { width: min(1200px, calc(100% - 2 * var(--f-side))); margin-inline: auto; border-radius: 20px; background: rgb(255 255 255 / 0.7); border: 1px solid var(--f-line-2); box-shadow: 0 14px 40px rgb(13 74 143 / 0.08), var(--f-inset); overflow: hidden; }
+.f-trust__list { list-style: none; margin: 0; padding: 18px 20px; display: flex; gap: 28px; overflow-x: auto; scrollbar-width: none; }
 .f-trust__list::-webkit-scrollbar { display: none; }
-.f-trust__item { display: flex; align-items: center; gap: 10px; white-space: nowrap; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--f-ink); }
-.f-trust__item svg { color: var(--f-deep); flex: none; }
-@media (min-width: 1024px) { .f-trust__list { justify-content: space-between; width: min(1200px, calc(100% - 2 * var(--f-side))); margin-inline: auto; padding: 26px 0; overflow: visible; } }
+.f-trust__item { display: flex; align-items: center; gap: 12px; white-space: nowrap; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--f-ink); }
+@media (min-width: 1024px) { .f-trust__list { justify-content: space-between; flex-wrap: wrap; row-gap: 12px; padding: 20px 32px; overflow: visible; } }
+@media (min-width: 1024px) and (max-width: 1280px) { .f-trust__list { gap: 16px; padding-inline: 20px; } .f-trust__item { white-space: normal; } }
 
 /* Carousels (mobile) and grids */
 .f-row { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--f-side)); padding: 8px var(--f-side) 24px; scroll-padding-inline: var(--f-side); }

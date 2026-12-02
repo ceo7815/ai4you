@@ -57,7 +57,7 @@ a:hover .f-link svg { transform: translateX(3px); }
 .f-sec { position: relative; padding-block: 64px 72px; isolation: isolate; overflow: clip; }
 .f-sec__bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
 .f-sec__bg::before {
-  content: ""; position: absolute; inset: 0; background: url(/f/dots.png) 0 0 / 24px 24px repeat;
+  content: ""; position: absolute; inset: 0; background: url(/f/dots.png) 0 0 / 28px 28px repeat; opacity: 0.55;
   -webkit-mask-image: radial-gradient(farthest-side, transparent 0%, rgb(0 0 0 / 0.45) 60%, #000 100%);
   mask-image: radial-gradient(farthest-side, transparent 0%, rgb(0 0 0 / 0.45) 60%, #000 100%);
 }

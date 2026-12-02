@@ -61,9 +61,9 @@
 .f-legal__h { display: flex; gap: 14px; align-items: baseline; margin: 0; font: 600 22px/28px var(--f-head); color: var(--f-ink); }
 .f-legal__h span { font: 500 13px/20px var(--f-mono); letter-spacing: 0.08em; color: var(--f-sky); }
 .f-legal__sub { margin: 0; font-weight: 600; font-size: 16px; line-height: 26px; color: var(--f-ink); }
-.f-legal ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
-.f-legal li { display: flex; gap: 12px; font-size: 16px; line-height: 26px; color: var(--f-body); }
-.f-legal li::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--f-sky); flex: none; margin: 10px 5px 0; }
+.f-legal__body ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.f-legal__body li { display: flex; gap: 12px; font-size: 16px; line-height: 26px; color: var(--f-body); }
+.f-legal__body li::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--f-sky); flex: none; margin: 10px 5px 0; }
 .f-legal__box { padding: 20px 24px; border-radius: 16px; background: rgb(49 185 255 / 0.06); border: 1px solid rgb(49 185 255 / 0.25); }
 .f-legal .f-toc details summary { list-style: none; }
 .f-legal .f-toc details summary::-webkit-details-marker { display: none; }

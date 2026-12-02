@@ -13,7 +13,7 @@ export function Rich({ text }: { text?: string | null }): ReactNode {
     if (p === "\n") return <br key={i} />;
     if (p.startsWith("<hl>")) return <span key={i} className="f-hl">{p.slice(4, -5)}</span>;
     if (p.startsWith("<a1>")) return <span key={i} className="f-a1">{p.slice(4, -5)}</span>;
-    if (p.startsWith("[يُستكمل")) return <span key={i} className="f-tbc">{p}</span>;
+    if (p.startsWith("[يُستكمل")) return <span key={i} className="f-tbc" dir="rtl">{p}</span>;
     if (/^\[[A-Z]/.test(p)) return <span key={i} className="f-ph">{p}</span>;
     if (p.startsWith("+971")) return <span key={i} dir="ltr" className="f-ltr">{p}</span>;
     return <Fragment key={i}>{p}</Fragment>;

@@ -131,3 +131,4 @@ details[open] .f-faq__tog { background: var(--f-deep); border-color: var(--f-dee
 .f-use .f-label { color: var(--f-muted); }
 @media (min-width: 1024px) { .f-use { padding: 32px; } .f-use__q { font-size: 20px; line-height: 30px; } }
 .f-ctl { display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: 20px; background: #fff; border: 1px solid var(--f-line); }
+.f-cta .f-eyebrow { color: var(--f-sky); }
