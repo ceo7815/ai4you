@@ -3842,13 +3842,17 @@
               "img": "insight-strategy",
               "tag": "Strategy",
               "title": "From Idea To Impact: Building An AI Roadmap",
-              "link": "Read Article"
+              "link": "Read Article",
+              "time": "8 min read",
+              "excerpt": "How to decide what to build first, what to leave for later and what isn’t worth the investment."
             },
             {
               "img": "insight-content",
               "tag": "Content",
               "title": "How AI Is Changing Business Content Creation",
-              "link": "Read Article"
+              "link": "Read Article",
+              "time": "5 min read",
+              "excerpt": "Video, ads and social content without a production day, built on your brand and your material."
             }
           ]
         },
