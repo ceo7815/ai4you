@@ -1205,23 +1205,23 @@
             },
             {
               "q": "Do you work in Arabic and English?",
-              "a": ""
+              "a": "Yes. We build in Arabic and English, and in other languages as needed. The wording and voice follow your brand in each one."
             },
             {
               "q": "How do you price a project?",
-              "a": ""
+              "a": "Every project is priced to the work it needs. You get a clear plan, timeline and price before we start, so you know the scope and the cost up front."
             },
             {
               "q": "Will AI replace my team?",
-              "a": ""
+              "a": "No. We build around the way your team already works, and we train your people to use and manage what we build. Important decisions stay with a person on your side."
             },
             {
               "q": "Who owns what you build?",
-              "a": ""
+              "a": "You do. The systems, content and data we create for you belong to you. You decide who can see them and how they are used."
             },
             {
               "q": "What happens after launch?",
-              "a": ""
+              "a": "We stay close after delivery. We support you and your team, and keep improving the solution as your needs change."
             }
           ],
           "actionHref": "/contact"
