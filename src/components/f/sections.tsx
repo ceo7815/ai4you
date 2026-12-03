@@ -337,7 +337,7 @@ function One({ s, ctx }: { s: Section; ctx: Ctx }) {
                     </span>
                   </summary>
                   <p className="f-faq__a">
-                    <Rich text={it.a || (ctx.locale === "ar" ? "[يُستكمل: ANSWER]" : "[TBC: ANSWER]")} />
+                    <Rich text={it.a || (ctx.locale === "ar" ? "[يُستكمل: الإجابة]" : "[TBC: ANSWER]")} />
                   </p>
                 </details>
               ))}

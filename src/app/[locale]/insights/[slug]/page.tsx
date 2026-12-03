@@ -23,7 +23,7 @@ async function sectionsFor(locale: string, slug: InsightSlug): Promise<Section[]
   const list = (await getPage(locale, "insights")).find((s) => s.type === "insightsList");
   const card = list?.items?.[i] ?? {};
   const [hero = { type: "hero" }, body = { type: "article" }, related = { type: "related" }, cta = { type: "cta" }] = article;
-  const ph = locale === "ar" ? "[يُستكمل: ARTICLE BODY]" : "[TBC: ARTICLE BODY]";
+  const ph = locale === "ar" ? "[يُستكمل: نص المقال]" : "[TBC: ARTICLE BODY]";
   const eyebrowBase = String(hero.eyebrow ?? "").split("·")[0]?.trim() ?? "";
   const metaRest = String(hero.meta ?? "").split("·").slice(1).join("·");
   const others = (list?.items ?? []).filter((_, j) => j !== i).map((c) => ({ img: c.img, tag: c.tag, title: c.title, link: c.link }));

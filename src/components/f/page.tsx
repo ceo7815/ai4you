@@ -10,14 +10,13 @@ import type { Locale } from "@/i18n/routing";
 /** Strings the contact form needs on the client (no NextIntlClientProvider in the layout). */
 async function formStrings(locale: string): Promise<Ctx["form"]> {
   const t = await getTranslations({ locale: locale as Locale, namespace: "form" });
-  const ph = (en: string) => (locale === "ar" ? `[يُستكمل: ${en}]` : `[TBC: ${en}]`);
   return {
     sending: t("sending"),
     errorRequired: t("errorRequired"),
     errorPhone: t("errorPhone"),
     errorServer: t("errorServer"),
-    errorEmail: ph("invalid email error"),
-    success: ph("success message"),
+    errorEmail: t("errorEmail"),
+    success: t("success"),
   };
 }
 

@@ -6,8 +6,8 @@
   },
   "ui": {
     "skipToContent": "Skip to content",
-    "openMenu": "[TBC: Open menu]",
-    "closeMenu": "[TBC: Close menu]",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
     "privacy": "[TBC: Privacy policy]",
     "rights": "AI4U ©",
     "licence": "[TBC: business licence]",
@@ -176,10 +176,12 @@
     "notSure": "Not sure yet",
     "message": "Briefly tell us what you need (optional)",
     "note": "Your details stay with us and are used only to get back to you.",
-    "errorRequired": "[TBC: required field error]",
-    "errorPhone": "[TBC: invalid phone error]",
-    "errorServer": "[TBC: server error]",
-    "sending": "[TBC: sending]"
+    "errorRequired": "Please fill in this field.",
+    "errorPhone": "Please enter a valid phone number.",
+    "errorServer": "Something went wrong and your message was not sent. Please try again, or message us on WhatsApp.",
+    "sending": "Sending",
+    "errorEmail": "Please enter a valid email address.",
+    "success": "Thank you. Your message has been sent, and we will get back to you soon."
   },
   "servicePage": {
     "problem": "The problem",
@@ -668,8 +670,8 @@
     "body": "[TBC: EN version after Thomas's decisions and legal review]"
   },
   "notFound": {
-    "title": "[TBC: 404 heading]",
-    "body": "[TBC: 404 copy]"
+    "title": "Page not found",
+    "body": "The page you are looking for does not exist or has moved. Go back to the home page, or tell us what you need."
   },
   "r": {
     "nav": {
