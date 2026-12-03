@@ -1,14 +1,19 @@
-import { getTranslations } from "next-intl/server";
-import { ButtonLink } from "@/components/ui/button";
+import { getLocale, getTranslations } from "next-intl/server";
+import { Btn } from "@/components/f/ui";
 
 export default async function NotFound() {
+  const locale = await getLocale();
   const t = await getTranslations();
   return (
-    <section className="container-site section-y-lg pt-30 lg:pt-34">
-      <h1 className="type-h2 text-ink">{t("notFound.title")}</h1>
-      <p className="mt-4 text-muted">{t("notFound.body")}</p>
-      <div className="mt-8">
-        <ButtonLink href="/contact">{t("cta.letsTalk")}</ButtonLink>
+    <section className="f-hero f-hero--text">
+      <div className="f-wrap f-hero__in">
+        <div className="f-hero__copy">
+          <h1 className="f-h1">{t("notFound.title")}</h1>
+          <p className="f-lead">{t("notFound.body")}</p>
+          <div className="f-hero__actions">
+            <Btn href={`/${locale}/contact`}>{t("cta.letsTalk")}</Btn>
+          </div>
+        </div>
       </div>
     </section>
   );

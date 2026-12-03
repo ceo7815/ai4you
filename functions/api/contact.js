@@ -18,12 +18,15 @@ export async function onRequestPost(context) {
   const name = String(form.get("name") ?? "").trim();
   const business = String(form.get("business") ?? "").trim();
   const interest = String(form.get("interest") ?? "");
+  const email = String(form.get("email") ?? "").trim();
   const locale = String(form.get("locale") ?? "en");
   const fields = {};
 
   if (!name || name.length > 120) fields.name = "required";
   if (!business || business.length > 160) fields.business = "required";
   if (!services.includes(interest)) fields.interest = "required";
+  if (!email || email.length > 200) fields.email = "required";
+  else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) fields.email = "email";
   if (!/^\+[1-9]\d{6,14}$/.test(phone)) fields.phone = local ? "phone" : "required";
   if (locale !== "en" && locale !== "ar") fields.locale = "required";
 
@@ -35,6 +38,7 @@ export async function onRequestPost(context) {
       name,
       phone,
       business,
+      email,
       interest,
       message: String(form.get("message") ?? "").trim() || undefined,
       locale,

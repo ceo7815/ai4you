@@ -1,5 +1,11 @@
 import "@/styles/globals.css";
-import "@/styles/redesign.css";
+import "@/styles/f/base.css";
+import "@/styles/f/ui.css";
+import "@/styles/f/chrome.css";
+import "@/styles/f/sections.css";
+import "@/styles/f/blocks.css";
+import "@/styles/f/pages.css";
+import "@/styles/f/motion.css";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
@@ -8,15 +14,15 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { localeDirection, routing, type Locale } from "@/i18n/routing";
 import { siteUrl } from "@/lib/site";
-import { Header } from "@/components/r/header";
-import { Footer } from "@/components/r/footer";
-import { RevealObserver } from "@/components/motion/reveal-observer";
-import { DesktopMotion } from "@/components/motion/desktop-motion";
+import { Header } from "@/components/f/header";
+import { Footer, WhatsAppFab } from "@/components/f/footer";
+import { Reveal } from "@/components/f/reveal";
+import { getCommon } from "@/lib/f/content";
 
-/** 3.10: preload only the heading face of the active locale. */
-const headingFont: Record<Locale, string> = {
-  en: "/fonts/geist-latin.woff2",
-  ar: "/fonts/plex-arabic-arabic-600.woff2",
+/** 3.10: preload only the faces the first screen uses for the active locale. */
+const firstFonts: Record<Locale, string[]> = {
+  en: ["/fonts/schibsted-grotesk-latin.woff2", "/fonts/geist-latin.woff2"],
+  ar: ["/fonts/plex-arabic-arabic-600.woff2", "/fonts/plex-arabic-arabic-400.woff2"],
 };
 
 type Props = { children: ReactNode; params: Promise<{ locale: string }> };
@@ -31,13 +37,13 @@ export async function generateMetadata({ params }: Omit<Props, "children">): Pro
   const t = await getTranslations({ locale, namespace: "meta" });
   return {
     metadataBase: new URL(siteUrl),
-    title: { default: `${t("homeTitle")} · ${t("siteName")}`, template: `%s · ${t("siteName")}` },
+    title: { default: `${t("homeTitle")} · AI4U`, template: "%s · AI4U" },
     description: t("homeDescription"),
-    applicationName: t("siteName"),
+    applicationName: "AI4U",
     // Official mark/favicon still [TBC] in the spec; current icon is a temporary A mark.
     icons: { icon: "/icon.svg", apple: "/icon.png" },
     robots: process.env.NEXT_PUBLIC_NOINDEX === "1" ? { index: false, follow: false } : undefined,
-    openGraph: { siteName: t("siteName"), type: "website", images: ["/og.jpg"] },
+    openGraph: { siteName: "AI4U", type: "website", images: ["/og.jpg"] },
   };
 }
 
@@ -53,8 +59,10 @@ export default async function LocaleLayout({ children, params }: Props) {
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
 
-  preload(headingFont[locale], { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
+  for (const href of firstFonts[locale]) preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
   const t = await getTranslations({ locale });
+  const common = await getCommon(locale);
+  const wa = t("whatsapp.prefill");
 
   return (
     <html lang={locale} dir={localeDirection[locale]} suppressHydrationWarning>
@@ -62,21 +70,17 @@ export default async function LocaleLayout({ children, params }: Props) {
         {/* Reveal styles only apply once JS is known to run; content stays visible without it. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>
-      <body>
-        <div data-field className="field" aria-hidden />
-        <a
-          href="#main"
-          className="fixed start-4 top-3 z-[60] -translate-y-20 rounded-full bg-ink px-5 py-3 text-sm font-semibold text-paper transition-transform focus-visible:translate-y-0"
-        >
+      <body className="f">
+        <a href="#main" className="f-skip">
           {t("ui.skipToContent")}
         </a>
-        <Header />
-        <main id="main" tabIndex={-1} className="relative z-10 outline-none">
+        <Header locale={locale} nav={common.nav} menu={common.menu} />
+        <main id="main" tabIndex={-1} style={{ outline: "none" }}>
           {children}
         </main>
-        <Footer />
-        <RevealObserver />
-        <DesktopMotion />
+        <Footer locale={locale} common={common} wa={wa} />
+        <WhatsAppFab wa={wa} label={t("whatsapp.floatLabel")} />
+        <Reveal />
       </body>
     </html>
   );

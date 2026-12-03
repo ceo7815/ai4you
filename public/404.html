@@ -3,21 +3,28 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>[TBC: 404 heading] · AI4YOU</title>
+    <title>Page not found · AI4U</title>
     <style>
       body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #050a14; color: #f4f7fb; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
       main { width: min(40rem, calc(100% - 2.5rem)); }
       a { color: #9fd6ff; }
-      .home { display: inline-flex; margin-top: 1.5rem; min-height: 2.75rem; align-items: center; border-radius: 999px; background: #0a6cff; color: #fff; padding: 0 1.25rem; text-decoration: none; font-weight: 600; }
+      [lang="ar"] { font-family: "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif; letter-spacing: 0; line-height: 1.7; }
+      .home { display: inline-flex; margin-top: 1.5rem; min-height: 2.75rem; align-items: center; border-radius: 999px; background: #0d4a8f; color: #fff; padding: 0 1.25rem; text-decoration: none; font-weight: 600; }
+      .ar { margin-top: 2.5rem; }
     </style>
   </head>
   <body>
     <main>
-      <h1>[TBC: 404 heading]</h1>
-      <p>[TBC: 404 copy]</p>
-      <p dir="rtl" lang="ar">[يُستكمل: 404 heading]</p>
-      <p dir="rtl" lang="ar">[يُستكمل: 404 copy]</p>
-      <a class="home" href="/en">AI4YOU</a>
+      <section>
+        <h1>Page not found</h1>
+        <p>The page you are looking for does not exist or has moved. Go back to the home page, or tell us what you need.</p>
+        <a class="home" href="/en">AI4U</a>
+      </section>
+      <section class="ar" dir="rtl" lang="ar">
+        <h1>الصفحة غير موجودة</h1>
+        <p>الصفحة التي تبحث عنها غير موجودة أو تم نقلها. عُد إلى الصفحة الرئيسية، أو أخبرنا بما تحتاجه.</p>
+        <a class="home" href="/ar">AI4U</a>
+      </section>
     </main>
   </body>
 </html>

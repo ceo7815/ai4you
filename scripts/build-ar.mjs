@@ -29,7 +29,11 @@ function fill(enNode, arNode, path) {
   if (isObj(enNode)) {
     return Object.fromEntries(Object.entries(enNode).map(([k, v]) => [k, fill(v, isObj(arNode) ? arNode[k] : undefined, path ? `${path}.${k}` : k)]));
   }
+  // Booleans and numbers are structure, not copy: they always follow en.json.
+  if (typeof enNode !== "string") return enNode;
   if (typeof arNode === "string" && arNode.length > 0) return arNode;
+  // Empty in English means the source copy itself is missing; the component shows its own placeholder.
+  if (enNode === "") return "";
   missing.push(path);
   const tbc = /^\[TBC: (.*)\]$/.exec(enNode);
   return `[يُستكمل: ${tbc ? tbc[1] : path}]`;
