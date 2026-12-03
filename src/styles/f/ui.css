@@ -57,11 +57,14 @@ a:hover .f-link svg { transform: translateX(3px); }
 .f-sec { position: relative; padding-block: 64px 72px; isolation: isolate; overflow: clip; }
 .f-sec__bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
 .f-sec__bg::before {
-  content: ""; position: absolute; inset: 0; background: url(/f/dots.png) 0 0 / 28px 28px repeat; opacity: 0.55;
-  -webkit-mask-image: radial-gradient(farthest-side, transparent 0%, rgb(0 0 0 / 0.45) 60%, #000 100%);
-  mask-image: radial-gradient(farthest-side, transparent 0%, rgb(0 0 0 / 0.45) 60%, #000 100%);
+  content: ""; position: absolute; inset: 0; background: url(/f/dots.png) 0 0 / 24px 24px repeat; opacity: 0.2;
+  /* Figma Dot Grid: radial alpha mask is opaque in the centre and fades to the edges. */
+  -webkit-mask-image: radial-gradient(ellipse farthest-side at center, #000 0%, rgb(0 0 0 / 0.55) 60%, transparent 100%);
+  mask-image: radial-gradient(ellipse farthest-side at center, #000 0%, rgb(0 0 0 / 0.55) 60%, transparent 100%);
 }
-.f-dark .f-sec__bg::before { background-image: url(/f/dots-dark.png); }
+.f-dark .f-sec__bg::before { background-image: url(/f/dots-dark.png); opacity: 0.12; }
+/* Figma heroes have no Dot Grid. Keep the hero glows, drop only the dots. */
+.f-hero .f-sec__bg::before { content: none; }
 .f-glow { position: absolute; border-radius: 50%; pointer-events: none; }
 .f-glow--sky { background: radial-gradient(closest-side, rgb(49 185 255 / var(--a, 0.12)), rgb(49 185 255 / 0)); }
 .f-glow--deep { background: radial-gradient(closest-side, rgb(13 74 143 / var(--a, 0.07)), rgb(13 74 143 / 0)); }
