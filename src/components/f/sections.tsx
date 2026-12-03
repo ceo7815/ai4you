@@ -387,17 +387,17 @@ function One({ s, ctx }: { s: Section; ctx: Ctx }) {
 
     case "serviceRows":
       return (
-        <Sec bg={s.bg ?? "linear-gradient(180deg,#fff 0%,#f4f9fe 100%)"} pt={64}>
+        <Sec bg={s.bg ?? "linear-gradient(180deg,#fff 0%,#f4f9fe 100%)"} pt={48} className="f-sec--srows">
           <div className="f-stack">
             {items.map((it, i) => (
               <article key={i} className="f-srow" data-r>
                 <a href={`/${ctx.locale}/services/${it.slug}`} className="f-srow__img" tabIndex={-1} aria-hidden>
                   {svcImg(it.img ?? "", "(min-width: 1024px) 520px, 100vw", 520, 340)}
-                </a>
-                <div className="f-srow__copy">
-                  <span className="f-chip" aria-hidden>
+                  <span className="f-chip f-srow__icon" aria-hidden>
                     <Icon name={serviceIcon[it.slug ?? ""] ?? it.icon} size={22} />
                   </span>
+                </a>
+                <div className="f-srow__copy">
                   <Eyebrow index={it.index} label={it.eyebrow} />
                   <h2 className="f-srow__t">{it.title}</h2>
                   <p className="f-lead">

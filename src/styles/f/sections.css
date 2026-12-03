@@ -132,3 +132,6 @@
 .f-step__get p { margin: 0; font-size: 14px; line-height: 22px; color: #fff; }
 .f-trust__badge { width: 32px; height: 32px; border-radius: 999px; display: grid; place-items: center; flex: none; color: var(--f-deep); background: var(--f-grad-badge); border: 1px solid rgb(49 185 255 / 0.2); }
 .f-trust__item:hover .f-trust__badge { box-shadow: 0 0 16px rgb(49 185 255 / 0.55); border-color: rgb(49 185 255 / 0.55); }
+
+.f-hero--compact { padding: 106px 0 24px; }
+@media (min-width: 1024px) { .f-hero--compact { padding: 148px 0 40px; } }

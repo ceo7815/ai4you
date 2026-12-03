@@ -58,6 +58,11 @@
 .f-legal__intro { display: flex; flex-direction: column; gap: 16px; }
 .f-legal__sec { display: flex; flex-direction: column; gap: 16px; padding-bottom: 40px; border-bottom: 1px solid var(--f-line); scroll-margin-top: 130px; }
 .f-legal__sec:last-child { border-bottom: 0; padding-bottom: 0; }
+@media (max-width: 1023px) {
+  .f-legal { gap: 24px; }
+  .f-legal__body { gap: 20px; }
+  .f-legal__sec { padding-bottom: 24px; }
+}
 .f-legal__h { display: flex; gap: 14px; align-items: baseline; margin: 0; font: 600 22px/28px var(--f-head); color: var(--f-ink); }
 .f-legal__h span { font: 500 13px/20px var(--f-mono); letter-spacing: 0.08em; color: var(--f-sky); }
 .f-legal__sub { margin: 0; font-weight: 600; font-size: 16px; line-height: 26px; color: var(--f-ink); }

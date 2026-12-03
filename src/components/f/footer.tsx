@@ -87,12 +87,10 @@ export function Footer({ locale, common, wa }: { locale: string; common: Common;
           <div className="f-foot__legal">
             <a href={L("/privacy")}>{f.privacy}</a>
             <a href={L("/terms")}>{f.terms}</a>
-          </div>
-          <p className="f-foot__lang" style={{ margin: 0 }}>
-            <a href={`/${other}`} hrefLang={other}>
+            <a className="f-foot__lang" href={`/${other}`} hrefLang={other}>
               {f.lang}
             </a>
-          </p>
+          </div>
         </div>
       </div>
     </footer>

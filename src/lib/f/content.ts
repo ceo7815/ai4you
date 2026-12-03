@@ -14,6 +14,7 @@ export type Section = {
   type: string;
   bg?: string | null;
   kind?: string;
+  compact?: boolean;
   index?: string;
   eyebrow?: string;
   title?: string;

@@ -64,14 +64,16 @@ details[open] .f-faq__tog { background: var(--f-deep); border-color: var(--f-dee
 }
 
 /* Our Services rows */
-.f-srow { display: flex; flex-direction: column; gap: 24px; padding: 20px; border-radius: 28px; background: rgb(255 255 255 / 0.65); border: 1px solid var(--f-glass-edge); box-shadow: var(--f-shadow-card), var(--f-inset); }
-.f-srow__img { position: relative; border-radius: 20px; overflow: hidden; aspect-ratio: 520 / 340; }
+.f-srow { display: flex; flex-direction: column; gap: 20px; padding: 14px 14px 16px; border-radius: 28px; background: rgb(255 255 255 / 0.65); border: 1px solid var(--f-glass-edge); box-shadow: var(--f-shadow-card), var(--f-inset); }
+.f-srow__img { position: relative; border-radius: 20px; overflow: hidden; aspect-ratio: 320 / 191; }
+.f-srow__icon { position: absolute; top: 18px; inset-inline-start: 18px; z-index: 1; width: 44px; height: 44px; border-radius: 14px; background: rgb(2 12 27 / 0.55); border-color: rgb(255 255 255 / 0.28); color: var(--f-sky); }
 .f-srow__img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s var(--f-ease); }
 .f-srow:hover .f-srow__img img { transform: scale(1.03); }
-.f-srow__copy { display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
+.f-srow__copy { display: flex; flex-direction: column; gap: 18px; align-items: flex-start; padding: 12px 6px; }
 .f-srow__t { font-family: var(--f-head); font-weight: 700; font-size: 28px; line-height: 34px; margin: 0; letter-spacing: -0.01em; }
 @media (min-width: 1024px) {
-  .f-srow { flex-direction: row; align-items: center; gap: 64px; padding: 24px; }
+  .f-srow { flex-direction: row; align-items: center; gap: 64px; padding: 16px; }
+  .f-srow__img { aspect-ratio: 520 / 340; }
   .f-srow:nth-child(even) { flex-direction: row-reverse; }
   .f-srow__img { width: 520px; flex: none; }
   .f-srow__copy { padding-inline: 16px; gap: 22px; }
@@ -132,3 +134,6 @@ details[open] .f-faq__tog { background: var(--f-deep); border-color: var(--f-dee
 @media (min-width: 1024px) { .f-use { padding: 32px; } .f-use__q { font-size: 20px; line-height: 30px; } }
 .f-ctl { display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: 20px; background: #fff; border: 1px solid var(--f-line); }
 .f-cta .f-eyebrow { color: var(--f-sky); }
+
+.f-sec--srows { padding-top: 28px; }
+@media (min-width: 1024px) { .f-sec--srows { padding-top: 48px; } }

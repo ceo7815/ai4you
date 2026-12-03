@@ -92,7 +92,7 @@ export function Hero({ s, ctx }: { s: Section; ctx: Ctx }) {
   );
 
   return (
-    <section className={`f-hero f-hero--${kind}`} style={{ background: s.bg ?? undefined }}>
+    <section className={`f-hero f-hero--${kind}${s.compact ? " f-hero--compact" : ""}`} style={{ background: s.bg ?? undefined }}>
       <div className="f-sec__bg" aria-hidden>
         <span className="f-glow f-glow--sky" style={{ width: 900, height: 900, insetInlineEnd: -300, top: -300 }} />
         <span className="f-glow f-glow--deep" style={{ width: 700, height: 700, insetInlineStart: -300, top: 200 }} />

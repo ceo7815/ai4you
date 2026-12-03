@@ -94,8 +94,8 @@
 .f-foot__legal { display: flex; gap: 28px; flex-wrap: wrap; }
 .f-foot__legal a { color: var(--f-ink); }
 .f-foot__legal a:hover { color: var(--f-deep); }
-.f-foot__lang a { color: var(--f-muted); }
-.f-foot__lang a:hover { color: var(--f-deep); }
+.f-foot__lang { color: var(--f-muted); }
+.f-foot__lang:hover { color: var(--f-deep); }
 @media (min-width: 1024px) {
   .f-foot { padding: 80px 0 40px; }
   .f-foot__top { display: grid; grid-template-columns: 340px repeat(3, 200px); justify-content: space-between; gap: 0; }

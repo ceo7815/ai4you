@@ -54,13 +54,13 @@ export function Corners({ dark, inset }: { dark?: boolean; inset?: boolean }) {
 }
 
 /** Section shell: background fill, dot grid with radial fade, glows and the top divider with ticks. */
-export function Sec({ bg, dark, children, id, pt, pb, glow = true, divider = true, label }: { bg?: string | null; dark?: boolean; children: ReactNode; id?: string; pt?: number; pb?: number; glow?: boolean; divider?: boolean; label?: string }) {
+export function Sec({ bg, dark, children, id, pt, pb, glow = true, divider = true, label, className }: { bg?: string | null; dark?: boolean; children: ReactNode; id?: string; pt?: number; pb?: number; glow?: boolean; divider?: boolean; label?: string; className?: string }) {
   const style: CSSProperties & Record<string, string> = {};
   if (bg) style.background = bg;
   if (pt !== undefined) style["--pt"] = `${pt}px`;
   if (pb !== undefined) style["--pb"] = `${pb}px`;
   return (
-    <section id={id} className={`f-sec${dark ? " f-dark" : ""}`} style={style} aria-label={label}>
+    <section id={id} className={`f-sec${dark ? " f-dark" : ""}${className ? ` ${className}` : ""}`} style={style} aria-label={label}>
       <div className="f-sec__bg" aria-hidden>
         {glow ? (
           <>

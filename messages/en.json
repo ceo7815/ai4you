@@ -1248,6 +1248,7 @@
           "type": "hero",
           "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
           "kind": "text",
+          "compact": true,
           "eyebrow": "Our Services",
           "title": "Five Services. One Partner.",
           "sub": "Built for small, medium and large businesses. Every solution is tailored to how you work and connected to the tools you already use."
