@@ -6,8 +6,8 @@ import { serviceSlugs } from "@/lib/services";
 import { whatsappHref } from "@/lib/whatsapp";
 
 const company = ["/about", "/how-we-work", "/case-studies", "/insights", "/contact"];
-/* Figma shows these five social icons without URLs; they stay non-links until real profiles are supplied. */
-const socials = ["Social Instagram", "Social Facebook", "Social Linkedin", "Social Tiktok", "Youtube"];
+/* Figma shows these four social icons without URLs; they stay non-links until real profiles are supplied. */
+const socials = ["Social Instagram", "Social Facebook", "Social Linkedin", "Social Tiktok"];
 
 export function Footer({ locale, common, wa }: { locale: string; common: Common; wa: string }) {
   const f = common.footer;
