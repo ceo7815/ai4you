@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Casa Nativa logo</title><desc id="desc">Original sample logo for a fictional home &amp; lifestyle company.</desc>
+<rect width="1200" height="420" rx="34" fill="#FAF9F6"/>
+<g transform="translate(52 146)"><path d="M25 100V64a39 39 0 0 1 78 0v36" fill="none" stroke="#E3B35C" stroke-width="9" stroke-linecap="round"/><path d="M43 100V67a21 21 0 0 1 42 0v33" fill="none" stroke="#E3B35C" stroke-width="5"/></g>
+<text x="190" y="238" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-2" fill="#27513F">Casa Nativa</text>
+<rect x="194" y="270" width="76" height="7" rx="3.5" fill="#E3B35C"/>
+</svg>

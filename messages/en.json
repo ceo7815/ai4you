@@ -3547,259 +3547,471 @@
           "bg": "linear-gradient(180deg,rgba(234,244,253,1.0) 0%,rgba(246,250,254,1.0) 60%,rgba(255,255,255,1.0) 100%)",
           "kind": "text",
           "eyebrow": "Case Studies",
-          "title": "What AI Looks Like Inside A Real Business.",
-          "sub": "Real scenarios that show what we build and how it works day to day, with the outcome each solution is designed to deliver.",
+          "title": "Real Business Challenges. Intelligent AI Solutions.",
+          "sub": "Discover how AI-powered systems can transform businesses across industries, from logistics and fashion to technology, retail and international trade.",
           "buttons": [
-            "Let's Talk",
-            "Message Us On WhatsApp"
+            "Explore Business Scenarios",
+            "Let's Talk"
           ],
-          "note": "Clear timeline and price before we start. You own what we build.",
+          "note": "Illustrative scenarios with sample brands, not client projects.",
           "hrefs": [
-            "/contact",
-            "wa"
+            "/case-studies#brands",
+            "/contact"
           ]
         },
         {
-          "type": "cases",
+          "type": "brands",
+          "id": "brands",
           "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(245,249,253,1.0) 100%)",
           "index": "01",
-          "eyebrow": "Scenarios",
-          "title": "Built For Businesses Like Yours",
-          "intro": "Real scenarios we build for: the challenge, what we build, and the outcome each solution is designed to deliver.",
-          "items": [
+          "eyebrow": "Brand Showcase",
+          "title": "20 Brands. Countless Ways AI Can Transform Business.",
+          "title2": "20 Brands. 4 Regions. Multiple Industries.",
+          "intro": "Explore how intelligent automation, AI agents and connected systems can transform businesses across industries, markets and borders.",
+          "disclaimer": "Illustrative scenarios with fictional sample brands. These are not AI4U clients, completed projects or testimonials.",
+          "regions": [
             {
-              "industry": "Real Estate",
-              "img": "case-real-estate",
-              "icon": "Building 2",
-              "title": "Faster Replies To Property Leads",
-              "blocks": [
-                {
-                  "label": "The Challenge",
-                  "text": "Leads arrive from portals, WhatsApp and calls at all hours, and many wait too long for a reply."
-                },
-                {
-                  "label": "What We Build",
-                  "text": "A conversational AI agent in Arabic and English that answers, qualifies and books viewings, connected to the CRM."
-                },
-                {
-                  "label": "Expected Outcome",
-                  "text": "Every lead gets an answer within minutes, day or night, and qualified viewings land straight in the agent’s calendar."
-                }
-              ]
+              "k": "all",
+              "label": "All Brands"
             },
             {
-              "industry": "Logistics",
-              "img": "case-logistics",
-              "icon": "Truck",
-              "title": "Connected Operations, Less Manual Work",
-              "blocks": [
-                {
-                  "label": "The Challenge",
-                  "text": "Orders, shipment updates and reports are handled by hand across separate systems."
-                },
-                {
-                  "label": "What We Build",
-                  "text": "Connected systems and AI agents that update data, track orders and send real-time reports."
-                },
-                {
-                  "label": "Expected Outcome",
-                  "text": "Orders and shipment status update themselves across systems, and the team gets clear reports without chasing data by hand."
-                }
-              ]
+              "k": "eu",
+              "label": "Europe"
             },
             {
-              "industry": "Aesthetics Clinic",
-              "img": "case-clinic",
-              "icon": "Sparkles",
-              "title": "Smoother Bookings And Steady Content",
-              "blocks": [
-                {
-                  "label": "The Challenge",
-                  "text": "The front desk spends hours on WhatsApp questions, bookings and reminders."
-                },
-                {
-                  "label": "What We Build",
-                  "text": "A WhatsApp and voice agent for bookings and reminders, plus on-brand content every month."
-                },
-                {
-                  "label": "Expected Outcome",
-                  "text": "The front desk is freed from repetitive WhatsApp questions, bookings and reminders run on their own, and content goes out on schedule."
-                }
-              ]
+              "k": "us",
+              "label": "United States"
             },
             {
-              "industry": "Customer Service",
-              "img": "case-support",
-              "icon": "Message Circle",
-              "title": "A Smarter Customer Service Experience",
-              "blocks": [
-                {
-                  "label": "The Challenge",
-                  "text": "Customers wait for answers outside working hours, and simple questions keep the team away from the complex ones."
-                },
-                {
-                  "label": "What We Build",
-                  "text": "A conversational AI agent that answers common questions instantly in Arabic and English, and hands complex cases to the team with the full conversation."
-                },
-                {
-                  "label": "Expected Outcome",
-                  "text": "Customers get instant answers at any hour, and the team spends its time on the cases that really need a person."
-                }
-              ]
+              "k": "ca",
+              "label": "Canada"
             },
             {
-              "industry": "Operations",
-              "img": "case-operations",
-              "icon": "Layers",
-              "title": "Streamlining Operations With Automation",
-              "blocks": [
-                {
-                  "label": "The Challenge",
-                  "text": "Information lives in separate tools, and the team copies data by hand from one system to another."
-                },
-                {
-                  "label": "What We Build",
-                  "text": "A connected system that moves information between tools on its own and shows the status of every task in one place."
-                },
-                {
-                  "label": "Expected Outcome",
-                  "text": "Data moves between tools without copy-paste, and managers see the status of every task in one place."
-                }
-              ]
-            },
-            {
-              "industry": "Marketing",
-              "img": "case-marketing",
-              "icon": "Sparkles",
-              "title": "AI Powered Content For A Campaign",
-              "blocks": [
-                {
-                  "label": "The Challenge",
-                  "text": "A campaign needs a steady flow of videos and posts, and a traditional production takes too long to keep up."
-                },
-                {
-                  "label": "What We Build",
-                  "text": "AI video and social content built on the brand, delivered in every format and size the campaign needs."
-                },
-                {
-                  "label": "Expected Outcome",
-                  "text": "The campaign gets a steady flow of on-brand videos and posts in every format, without waiting on long production cycles."
-                }
-              ]
-            },
-            {
-              "industry": "Restaurant",
-              "img": "case-restaurant",
-              "icon": "Message Circle",
-              "title": "WhatsApp Orders And Reservations On Autopilot",
-              "blocks": [
-                {
-                  "label": "The Challenge",
-                  "text": "Orders and table bookings arrive on WhatsApp and calls during the busiest hours, and many go unanswered."
-                },
-                {
-                  "label": "What We Build",
-                  "text": "A WhatsApp agent in Arabic and English that takes orders, books tables and sends confirmations, connected to the restaurant’s systems."
-                },
-                {
-                  "label": "Expected Outcome",
-                  "text": "Every order and booking request gets an instant reply, even at peak times, and the staff can focus on the guests in front of them."
-                }
-              ]
-            },
-            {
-              "industry": "Dental Clinic",
-              "img": "case-dental",
-              "icon": "Calendar Days",
-              "title": "Appointment Booking And Reminders That Run Themselves",
-              "blocks": [
-                {
-                  "label": "The Challenge",
-                  "text": "Patients call to book, reschedule and ask simple questions, and missed appointments leave gaps in the day."
-                },
-                {
-                  "label": "What We Build",
-                  "text": "A booking and reminder agent on WhatsApp and voice that schedules visits, sends reminders and handles rescheduling, synced with the clinic calendar."
-                },
-                {
-                  "label": "Expected Outcome",
-                  "text": "Patients book in a few messages at any hour, reminders go out on time, and the reception team handles fewer routine calls."
-                }
-              ]
+              "k": "br",
+              "label": "Brazil"
             }
           ],
-          "cta": {
-            "q": "Have a similar challenge in your business?",
-            "label": "Let’s Talk",
-            "href": "/contact"
+          "industries": [
+            {
+              "k": "all",
+              "label": "All Industries"
+            },
+            {
+              "k": "tech",
+              "label": "Technology"
+            },
+            {
+              "k": "fashion",
+              "label": "Fashion"
+            },
+            {
+              "k": "trade",
+              "label": "Import & Export"
+            },
+            {
+              "k": "logistics",
+              "label": "Logistics"
+            },
+            {
+              "k": "food",
+              "label": "Food & Beverage"
+            },
+            {
+              "k": "cosmetics",
+              "label": "Cosmetics"
+            },
+            {
+              "k": "retail",
+              "label": "Retail & E-commerce"
+            },
+            {
+              "k": "design",
+              "label": "Design & Manufacturing"
+            }
+          ],
+          "regionLabel": "Region",
+          "industryLabel": "Industry",
+          "empty": "No sample brands match this combination yet.",
+          "reset": "Show all brands",
+          "count": "{n} of 20 brands",
+          "view": "View scenario",
+          "close": "Close",
+          "labels": {
+            "overview": "Business Overview",
+            "challenge": "The Challenge",
+            "solution": "What AI4U Builds",
+            "impact": "Expected Outcome",
+            "industry": "Industry",
+            "region": "Region"
+          },
+          "items": [
+            {
+              "slug": "nordvale-trade",
+              "name": "Nordvale Trade",
+              "region": "eu",
+              "regionLabel": "Europe",
+              "ind": "trade",
+              "industry": "Import & Export",
+              "overview": "An international trading business managing suppliers, purchase orders, shipments and customer communications.",
+              "challenge": "Managing multiple suppliers, shipping updates and documentation creates repetitive administrative work.",
+              "solution": "An AI operations agent that monitors shipment updates, organizes documents, automates supplier communication and connects business systems.",
+              "impact": "Better operational visibility, faster communication and less manual administration."
+            },
+            {
+              "slug": "atelier-miro",
+              "name": "Atelier Miro",
+              "region": "eu",
+              "regionLabel": "Europe",
+              "ind": "fashion",
+              "industry": "Fashion",
+              "overview": "An independent fashion brand managing online sales, product collections and customer relationships.",
+              "challenge": "Product inquiries, order updates and social media content require constant attention.",
+              "solution": "AI-powered customer support, automated order communications and AI-generated branded marketing content.",
+              "impact": "A smoother shopping experience and more consistent marketing activity."
+            },
+            {
+              "slug": "byteharbor",
+              "name": "ByteHarbor",
+              "region": "eu",
+              "regionLabel": "Europe",
+              "ind": "tech",
+              "industry": "Technology & Software",
+              "overview": "A growing technology company managing customer inquiries, product information and software support requests.",
+              "challenge": "The support team spends too much time answering repetitive technical questions.",
+              "solution": "An intelligent conversational AI assistant that answers product questions, qualifies support requests and routes complex issues to the right team.",
+              "impact": "Faster customer support and more efficient use of technical resources."
+            },
+            {
+              "slug": "oliva-grain",
+              "name": "Oliva & Grain",
+              "region": "eu",
+              "regionLabel": "Europe",
+              "ind": "food",
+              "industry": "Food & Beverage",
+              "overview": "A producer of olive oils and artisan grains selling to restaurants, delis and online customers across several countries.",
+              "challenge": "Wholesale orders arrive by email, phone and chat in different formats, and each one is re-typed into the order system by hand.",
+              "solution": "An order-intake agent that reads incoming requests in any format, confirms availability, creates the order and sends the customer a clear confirmation.",
+              "impact": "Fewer order errors, faster confirmations and a sales team free to grow key accounts."
+            },
+            {
+              "slug": "luma-botanics",
+              "name": "Luma Botanics",
+              "region": "eu",
+              "regionLabel": "Europe",
+              "ind": "cosmetics",
+              "industry": "Cosmetics",
+              "overview": "A natural skincare brand with a loyal online community and a growing range of plant-based products.",
+              "challenge": "Customers ask detailed questions about ingredients, skin types and routines, and the answers depend on who is on shift.",
+              "solution": "A product advisor trained on the full ingredient library that recommends routines, answers in the brand's voice and flags sensitive questions for a specialist.",
+              "impact": "Consistent, trustworthy product guidance and more confident buying decisions."
+            },
+            {
+              "slug": "route-rail",
+              "name": "Route & Rail",
+              "region": "eu",
+              "regionLabel": "Europe",
+              "ind": "logistics",
+              "industry": "Logistics",
+              "overview": "A freight forwarding company coordinating road and rail transport for manufacturers across Europe.",
+              "challenge": "Dispatchers spend hours chasing carriers for status updates and answering 'where is my shipment?' calls.",
+              "solution": "A tracking agent that collects carrier updates automatically, predicts delays and sends proactive status messages to customers.",
+              "impact": "Fewer status calls, earlier warning on delays and dispatchers focused on planning."
+            },
+            {
+              "slug": "formhaus-studio",
+              "name": "Formhaus Studio",
+              "region": "eu",
+              "regionLabel": "Europe",
+              "ind": "design",
+              "industry": "Furniture & Design",
+              "overview": "A design studio producing made-to-order furniture for homes, offices and hospitality projects.",
+              "challenge": "Every custom request needs quotes, material options and visual references, which slows down the sales cycle.",
+              "solution": "An AI quoting assistant that turns client briefs into structured specifications, draft quotes and AI-generated concept visuals for review.",
+              "impact": "Faster, clearer proposals and a more impressive first impression for every client."
+            },
+            {
+              "slug": "solis-mobility",
+              "name": "Solis Mobility",
+              "region": "eu",
+              "regionLabel": "Europe",
+              "ind": "tech",
+              "industry": "Mobility Technology",
+              "overview": "A mobility technology company operating shared e-bikes and scooters in several European cities.",
+              "challenge": "Riders report issues through many channels, and maintenance teams receive incomplete information.",
+              "solution": "A multilingual rider assistant that collects issue details and photos, creates maintenance tickets automatically and keeps riders informed.",
+              "impact": "Quicker repairs, better rider experience and cleaner data for fleet decisions."
+            },
+            {
+              "slug": "cedarline-supply",
+              "name": "Cedarline Supply",
+              "region": "us",
+              "regionLabel": "United States",
+              "ind": "logistics",
+              "industry": "Wholesale & Distribution",
+              "overview": "A wholesale distributor supplying building materials and tools to contractors and retailers.",
+              "challenge": "Price lists, stock levels and customer accounts live in separate systems, so sales reps struggle to answer quickly.",
+              "solution": "A sales assistant connected to inventory and pricing that answers rep and customer questions instantly and drafts quotes from a single request.",
+              "impact": "Quicker quotes, fewer missed sales and one reliable view of stock and pricing."
+            },
+            {
+              "slug": "thread-theory",
+              "name": "Thread Theory",
+              "region": "us",
+              "regionLabel": "United States",
+              "ind": "fashion",
+              "industry": "Fashion & Apparel",
+              "overview": "A direct-to-consumer apparel label launching new drops every season.",
+              "challenge": "Each launch needs product descriptions, campaign visuals and social videos in a very short window.",
+              "solution": "An AI content pipeline that produces on-brand product copy, lookbook visuals and short-form videos from each new collection.",
+              "impact": "Launches that ship on time with a full, consistent set of marketing assets."
+            },
+            {
+              "slug": "pixel-foundry",
+              "name": "Pixel Foundry",
+              "region": "us",
+              "regionLabel": "United States",
+              "ind": "tech",
+              "industry": "Software & Technology",
+              "overview": "A software development company building custom web and mobile products for clients.",
+              "challenge": "Project updates, time reports and client questions are scattered across email, chat and project tools.",
+              "solution": "An internal AI agent that summarizes project status, drafts weekly client updates and answers team questions from the project knowledge base.",
+              "impact": "Clearer client communication and more time spent on actual development."
+            },
+            {
+              "slug": "goodkind-pantry",
+              "name": "Goodkind Pantry",
+              "region": "us",
+              "regionLabel": "United States",
+              "ind": "food",
+              "industry": "Food & Beverage",
+              "overview": "A healthy-snacks brand selling through its own online store and regional grocery chains.",
+              "challenge": "Subscription changes, delivery questions and retailer requests overwhelm a small customer care team.",
+              "solution": "A conversational assistant that manages subscription changes, answers delivery questions and routes retailer requests to the right person.",
+              "impact": "Happier subscribers, faster replies and a care team that can focus on growth."
+            },
+            {
+              "slug": "packwell-works",
+              "name": "Packwell Works",
+              "region": "us",
+              "regionLabel": "United States",
+              "ind": "design",
+              "industry": "Packaging",
+              "overview": "A packaging manufacturer producing custom boxes and printed materials for consumer brands.",
+              "challenge": "Quote requests require manual calculations, artwork checks and many back-and-forth emails.",
+              "solution": "An automated quoting system that collects specifications, checks artwork files and prepares quotes for approval by the sales team.",
+              "impact": "Shorter quoting cycles and fewer production mistakes caused by missing details."
+            },
+            {
+              "slug": "morrow-goods",
+              "name": "Morrow Goods",
+              "region": "us",
+              "regionLabel": "United States",
+              "ind": "retail",
+              "industry": "Consumer Products",
+              "overview": "A consumer products company selling home essentials through marketplaces and its own website.",
+              "challenge": "Managing listings, reviews and customer messages across several marketplaces is time-consuming.",
+              "solution": "An AI marketplace agent that keeps listings consistent, summarizes customer reviews into product insights and drafts replies to buyer messages.",
+              "impact": "Stronger listings, faster responses and clearer insight into what customers want."
+            },
+            {
+              "slug": "maple-current",
+              "name": "Maple Current",
+              "region": "ca",
+              "regionLabel": "Canada",
+              "ind": "tech",
+              "industry": "Clean Technology",
+              "overview": "A clean technology company installing solar and battery systems for homes and small businesses.",
+              "challenge": "Every lead needs qualification, site information and follow-up before a consultant can visit.",
+              "solution": "An AI qualification agent that gathers property details, answers common questions about systems and books consultations directly into the calendar.",
+              "impact": "Better-prepared site visits and a smoother path from first inquiry to proposal."
+            },
+            {
+              "slug": "north-thread-co",
+              "name": "North Thread Co.",
+              "region": "ca",
+              "regionLabel": "Canada",
+              "ind": "fashion",
+              "industry": "Fashion & Apparel",
+              "overview": "An outdoor apparel brand known for durable, weather-ready clothing.",
+              "challenge": "Sizing and fit questions lead to hesitation before purchase and avoidable returns.",
+              "solution": "A fit and product assistant that guides customers to the right size and product for their activity and climate, in English and French.",
+              "impact": "More confident purchases and fewer avoidable returns."
+            },
+            {
+              "slug": "juniper-commerce",
+              "name": "Juniper Commerce",
+              "region": "ca",
+              "regionLabel": "Canada",
+              "ind": "retail",
+              "industry": "E-commerce",
+              "overview": "An e-commerce business operating several online stores across different product categories.",
+              "challenge": "Orders, inventory and customer data are spread across platforms, making reporting slow and unreliable.",
+              "solution": "A connected automation layer that syncs orders and inventory between platforms and delivers a daily AI-written performance summary.",
+              "impact": "One clear view of the business and decisions based on up-to-date information."
+            },
+            {
+              "slug": "casa-nativa",
+              "name": "Casa Nativa",
+              "region": "br",
+              "regionLabel": "Brazil",
+              "ind": "retail",
+              "industry": "Home & Lifestyle",
+              "overview": "A home and lifestyle brand offering handcrafted decor made by local artisans.",
+              "challenge": "Telling the story behind each product takes time, and the brand struggles to keep its catalog and social channels fresh.",
+              "solution": "AI-generated product stories, catalog descriptions and social content in Portuguese and English, reviewed by the team before publishing.",
+              "impact": "A richer brand story and a catalog that stays current across every channel."
+            },
+            {
+              "slug": "viva-cargo",
+              "name": "Viva Cargo",
+              "region": "br",
+              "regionLabel": "Brazil",
+              "ind": "trade",
+              "industry": "Import, Export & Logistics",
+              "overview": "An import, export and logistics company handling customs and shipments between Brazil and international markets.",
+              "challenge": "Customs documents and shipment paperwork are checked manually, and small errors cause costly delays.",
+              "solution": "A document AI agent that extracts data from invoices and customs forms, checks it for inconsistencies and prepares filings for human approval.",
+              "impact": "Fewer document errors, smoother customs clearance and more predictable delivery times."
+            },
+            {
+              "slug": "aquarela-labs",
+              "name": "Aquarela Labs",
+              "region": "br",
+              "regionLabel": "Brazil",
+              "ind": "cosmetics",
+              "industry": "Beauty & Wellness",
+              "overview": "A beauty and wellness brand selling skincare and wellness products online and through partner salons.",
+              "challenge": "Salon partners and online customers need different information, training and support.",
+              "solution": "A dual AI assistant: one for customers with product guidance, and one for salon partners with training materials, order support and AI-made tutorial videos.",
+              "impact": "Better-informed partners, more consistent customer guidance and a stronger brand presence."
+            }
+          ]
+        },
+        {
+          "type": "scenarios",
+          "bg": "rgba(2,12,27,1.0)",
+          "dark": true,
+          "index": "02",
+          "eyebrow": "Business Solutions",
+          "title": "Business Scenarios, Brand By Brand.",
+          "intro": "For each sample brand: the challenge, what AI4U builds and the outcome the solution is designed to deliver. Open a card to read the full scenario.",
+          "more": "Read the scenario",
+          "less": "Close",
+          "labels": {
+            "overview": "Business Overview",
+            "challenge": "The Challenge",
+            "solution": "What AI4U Builds",
+            "impact": "Expected Outcome",
+            "industry": "Industry",
+            "region": "Region"
           }
         },
         {
-          "type": "steps",
-          "bg": "rgba(2,12,27,1.0)",
-          "index": "02",
-          "eyebrow": "How We Work",
-          "title": "From First Conversation To Lasting Value",
-          "intro": "A clear, collaborative process. You approve every step, and you always know what comes next.",
-          "dark": true,
+          "type": "industries",
+          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(245,249,253,1.0) 100%)",
+          "index": "03",
+          "eyebrow": "Industries",
+          "title": "Industries We Transform",
+          "intro": "AI creates value wherever teams repeat the same work, answer the same questions or juggle disconnected systems.",
           "items": [
             {
-              "icon": "Search",
               "n": "01",
-              "title": "Discover",
-              "desc": "We learn your business, your goals and how your team works today.",
-              "getLabel": "You Get",
-              "get": "A clear map of your needs and priorities."
+              "title": "International Trade",
+              "desc": "Supplier communication, shipment tracking and document checks handled by AI agents."
             },
             {
-              "icon": "Layers",
               "n": "02",
-              "title": "Design",
-              "desc": "We shape the right solution and agree on scope, timeline and price.",
-              "getLabel": "You Get",
-              "get": "A written plan with a clear timeline and price."
+              "title": "Fashion & Retail",
+              "desc": "Product content, customer support and launch campaigns produced faster and on brand."
             },
             {
-              "icon": "Box",
               "n": "03",
-              "title": "Build",
-              "desc": "We build and test the solution around your workflows and tools.",
-              "getLabel": "You Get",
-              "get": "A working solution, tested with your team."
+              "title": "Technology & SaaS",
+              "desc": "Support assistants, onboarding guides and internal knowledge agents for growing teams."
             },
             {
-              "icon": "Rocket",
               "n": "04",
-              "title": "Implement",
-              "desc": "We go live smoothly and train your team to use it with confidence.",
-              "getLabel": "You Get",
-              "get": "A live solution and a trained team."
+              "title": "Logistics & Supply Chain",
+              "desc": "Proactive status updates, delay alerts and dispatch coordination without the phone chase."
             },
             {
-              "icon": "Refresh Cw",
               "n": "05",
-              "title": "Refine",
-              "desc": "We support you, measure what matters and keep improving.",
-              "getLabel": "You Get",
-              "get": "Ongoing support and regular improvements."
+              "title": "Food & Beverage",
+              "desc": "Order intake, subscription management and retailer requests organized automatically."
+            },
+            {
+              "n": "06",
+              "title": "Cosmetics & Beauty",
+              "desc": "Ingredient-aware product advisors and partner training content."
+            },
+            {
+              "n": "07",
+              "title": "Manufacturing",
+              "desc": "Automated quoting, specification capture and production-ready order details."
+            },
+            {
+              "n": "08",
+              "title": "E-commerce",
+              "desc": "Connected stores, synced inventory and daily AI-written performance summaries."
+            },
+            {
+              "n": "09",
+              "title": "Professional Services",
+              "desc": "Client updates, meeting summaries and knowledge bases that answer team questions."
+            },
+            {
+              "n": "10",
+              "title": "Consumer Products",
+              "desc": "Marketplace listings, review insights and buyer replies kept consistent."
             }
-          ],
-          "cta": {
-            "q": "Want to understand how we work?",
-            "label": "Discover Our Process",
-            "href": "/how-we-work"
-          }
+          ]
+        },
+        {
+          "type": "solutions",
+          "bg": "linear-gradient(180deg,rgba(245,249,253,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "index": "04",
+          "eyebrow": "AI4U Solutions",
+          "title": "Five Services Behind Every Scenario",
+          "intro": "Each scenario above is built from one or more of our five core services, combined around the way the business already works.",
+          "linkLabel": "Explore the service",
+          "items": [
+            {
+              "slug": "ai-agents",
+              "title": "AI Agents",
+              "desc": "Agents that run multi-step work on their own, like the shipment monitoring for Nordvale Trade or the document checks for Viva Cargo."
+            },
+            {
+              "slug": "conversational-ai",
+              "title": "Conversational AI",
+              "desc": "Assistants that answer customers and teams in their language, like the support assistant for ByteHarbor or the fit advisor for North Thread Co."
+            },
+            {
+              "slug": "ai-video-content",
+              "title": "AI Video & Content",
+              "desc": "On-brand copy, visuals and video at launch speed, like the collection content for Thread Theory or the product stories for Casa Nativa."
+            },
+            {
+              "slug": "ai-systems-automation",
+              "title": "AI Systems & Automation",
+              "desc": "Connected tools and data that move on their own, like the store sync for Juniper Commerce or the quoting flow for Packwell Works."
+            },
+            {
+              "slug": "ai-strategy-consulting",
+              "title": "AI Strategy & Consulting",
+              "desc": "A clear map of where AI creates real value first, so every build starts with the right priorities."
+            }
+          ]
         },
         {
           "type": "cta",
           "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(243,248,253,1.0) 100%)",
-          "index": "03",
+          "index": "05",
           "eyebrow": "Next Step",
-          "title": "Let’s Build Your Story Next.",
-          "body": "Tell us what you want to improve, and we’ll show you what it could look like in your business.",
+          "title": "Your Business Could Be Next.",
+          "body": "Tell us about your business challenges. We'll help you identify where AI can create real value and build a solution around your operations.",
           "buttons": [
             "Let's Talk",
-            "Chat On WhatsApp"
+            "Chat on WhatsApp"
           ],
           "hrefs": [
             "/contact",

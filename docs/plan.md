@@ -267,3 +267,9 @@ Next.js App Router (SSG/ISR) · TypeScript strict · Tailwind CSS v4 (logical pr
 - **הובר כפתורים:** `src/styles/f/hover.css`. וואטסאפ ו־Let's Talk (כפתור מלא שמוביל ל־/contact) לירוק וואטסאפ `#25D366` עם טקסט כהה. שאר הכפתורים לכחול על רקע בהיר, ללבן על רקע כהה.
 - **404:** `src/app/[locale]/404/page.tsx` מייצר `/en/404.html` ו־`/ar/404.html`, ו־Cloudflare Pages מגיש את ה־404 הקרוב לנתיב. נתיב בלי שפה (למשל `/xyz`) עדיין מקבל את ה־404 הבסיסי של Next.
 - **מייל:** `ceo@beosystem.com` (אור, 7.12) בפוטר, צור קשר, פרטיות ותנאים, EN ו־AR, עם `mailto:`. נשאר `[TBC: email]` רק במפתח הישן והלא בשימוש `ui.email`.
+
+## 2026-12-07: Case studies, 20 sample brands (branch feat/ai4u-cases-20)
+- Page rebuilt per Or's brief: hero, brand showcase (region + industry filters, dialog), 20 scenario cards, industries, five services, final CTA.
+- The 20 brands are fictional demonstration brands. The page says so in the hero note and above the grid. No numbers, testimonials or client claims.
+- Logos: the original SVG files from Or's zip, mapped by logo_manifest.csv, in public/f/brands/. Six files (nordvale-trade, formhaus-studio, goodkind-pantry, casa-nativa, viva-cargo, aquarela-labs) had a bare "&" in their <desc> text, which made the SVG invalid and blank in browsers; only that character was escaped to &amp;. Artwork unchanged.
+- Arabic for the whole case-studies page (f.pages.case-studies in messages/ar.json) is a new translation: UNVERIFIED, pending Thomas.

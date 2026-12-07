@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Juniper Commerce logo</title><desc id="desc">Original sample logo for a fictional e-commerce company.</desc>
+<rect width="1200" height="420" rx="34" fill="#FAF9F6"/>
+<g transform="translate(52 146)"><path d="M25 92C26 48 55 22 105 25 101 73 75 103 25 92Z" fill="none" stroke="#D3B66A" stroke-width="8" stroke-linejoin="round"/><path d="M31 91 88 39" stroke="#D3B66A" stroke-width="6" stroke-linecap="round"/></g>
+<text x="190" y="238" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-2" fill="#394537">Juniper Commerce</text>
+<rect x="194" y="270" width="76" height="7" rx="3.5" fill="#D3B66A"/>
+</svg>
