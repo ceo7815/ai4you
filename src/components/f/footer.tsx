@@ -5,8 +5,12 @@ import { serviceSlugs } from "@/lib/services";
 import { whatsappHref } from "@/lib/whatsapp";
 
 const company = ["/about", "/how-we-work", "/case-studies", "/insights", "/contact"];
-/* Figma shows these four social icons without URLs; they stay non-links until real profiles are supplied. */
-const socials = ["Social Instagram", "Social Facebook", "Social Linkedin", "Social Tiktok"];
+/* Real AI4U profiles (Or, 7.12.2026). TikTok is omitted until a profile exists. */
+const socials = [
+  { icon: "Social Instagram", label: "Instagram", href: "https://www.instagram.com/ai4u.ae/" },
+  { icon: "Social Facebook", label: "Facebook", href: "https://www.facebook.com/profile.php?id=61595912160756" },
+  { icon: "Social Linkedin", label: "LinkedIn", href: "https://www.linkedin.com/company/ai4you-ae" },
+];
 
 export function Footer({ locale, common, wa }: { locale: string; common: Common; wa: string }) {
   const f = common.footer;
@@ -25,9 +29,9 @@ export function Footer({ locale, common, wa }: { locale: string; common: Common;
             <p className="f-sm">{f.brand}</p>
             <div className="f-socials">
               {socials.map((s) => (
-                <span key={s} className="f-social" aria-hidden>
-                  <Icon name={s} size={18} />
-                </span>
+                <a key={s.icon} className="f-social" href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}>
+                  <Icon name={s.icon} size={18} />
+                </a>
               ))}
             </div>
           </div>
