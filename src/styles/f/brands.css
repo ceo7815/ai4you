@@ -1,4 +1,4 @@
-/* Case studies: 20 sample brands (showcase grid, filters, dialog, scenario cards, industries, solutions). */
+/* Case studies: 20 brand logos (showcase grid, filters, dialog, scenario cards, industries, solutions). */
 .f-bnote { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; margin: 0; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--f-line); background: rgb(255 255 255 / 0.7); font: 500 13px/18px var(--f-text); color: var(--f-muted); }
 .f-bnote svg { flex: none; color: var(--f-sky); }
 .f-brands { display: flex; flex-direction: column; gap: 20px; }
@@ -36,7 +36,7 @@
 .f-brands__empty { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 40px 16px; border: 1px dashed var(--f-line); border-radius: 20px; text-align: center; color: var(--f-muted); }
 .f-brands__empty p { margin: 0; }
 /* Dialog */
-.f-bdlg { width: min(640px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 0; border-radius: 24px; background: #fff; color: var(--f-ink); box-shadow: 0 40px 100px rgb(2 12 27 / 0.35); overscroll-behavior: contain; }
+.f-bdlg { width: min(640px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); height: fit-content; margin: auto; padding: 0; border: 0; border-radius: 24px; background: #fff; color: var(--f-ink); box-shadow: 0 40px 100px rgb(2 12 27 / 0.35); overscroll-behavior: contain; }
 .f-bdlg[open] { animation: f-bdlg 0.3s var(--f-ease); }
 .f-bdlg::backdrop { background: rgb(2 12 27 / 0.55); backdrop-filter: blur(4px); }
 @keyframes f-bdlg { from { opacity: 0; transform: translateY(16px) scale(0.98); } to { opacity: 1; transform: none; } }
@@ -123,10 +123,11 @@
 .f-brand__btn .f-brand__logo img, .f-logos--brands .f-logos__item img { filter: brightness(0) invert(1); opacity: 0.92; }
 .f-brand__btn:hover .f-brand__logo, .f-brand__btn:focus-visible .f-brand__logo { background: #fff; }
 .f-brand__btn:hover .f-brand__logo img, .f-brand__btn:focus-visible .f-brand__logo img { filter: none; opacity: 1; }
-.f-brand__name, .f-brand__meta, .f-brand__more { padding-inline: 10px; }
-.f-brand__name { color: #fff; }
-.f-brand__meta { color: rgb(255 255 255 / 0.6); }
-.f-brand__more { color: var(--f-sky); }
+.f-brand__btn .f-brand__name, .f-brand__btn .f-brand__meta, .f-brand__btn .f-brand__more { padding-inline: 10px; }
+.f-brand__btn .f-brand__name { color: #fff; }
+.f-brand__btn .f-brand__meta { color: rgb(255 255 255 / 0.6); }
+.f-brand__btn .f-brand__more { color: var(--f-sky); }
+.f-bdlg .f-brand__meta { color: var(--f-muted); }
 .f-brand__logo { aspect-ratio: 16 / 8; }
 @media (min-width: 1024px) { .f-brand__btn { padding: 10px 10px 18px; } .f-brand__logo { padding: 20px 22px; } }
 /* dialog: colour logo on a light panel */
