@@ -37,7 +37,12 @@ export function Hero({ s, ctx }: { s: Section; ctx: Ctx }) {
       {kind === "contact" && s.direct ? (
         <div className="f-direct">
           {s.direct.map((d, i) => {
-            const href = d.icon === "Social Whatsapp" ? link(ctx.locale, "wa", ctx.wa) : undefined;
+            const href =
+              d.icon === "Social Whatsapp"
+                ? link(ctx.locale, "wa", ctx.wa)
+                : d.icon === "Mail" && d.value && !String(d.value).startsWith("[")
+                  ? `mailto:${d.value}`
+                  : undefined;
             const inner = (
               <>
                 <span className="f-chip" aria-hidden>
@@ -52,7 +57,12 @@ export function Hero({ s, ctx }: { s: Section; ctx: Ctx }) {
               </>
             );
             return href ? (
-              <a key={i} className="f-dcard" href={href} target="_blank" rel="noopener noreferrer">
+              <a
+                key={i}
+                className="f-dcard"
+                href={href}
+                {...(href.startsWith("mailto:") ? {} : { target: "_blank", rel: "noopener noreferrer" })}
+              >
                 {inner}
               </a>
             ) : (
