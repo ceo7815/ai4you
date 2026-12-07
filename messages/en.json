@@ -881,7 +881,7 @@
         "colContact": "Contact",
         "online": "Online",
         "phone": "+971 50 825 5251",
-        "email": "[EMAIL]",
+        "email": "ceo@beosystem.com",
         "site": "ai4u.ae",
         "location": "United Arab Emirates",
         "copyright": "© 2026 AI4U. All rights reserved.",
@@ -4011,7 +4011,7 @@
             {
               "icon": "Mail",
               "label": "Email",
-              "value": "[EMAIL]"
+              "value": "ceo@beosystem.com"
             },
             {
               "icon": "Map Pin",
@@ -4120,7 +4120,7 @@
             },
             {
               "k": "p",
-              "text": "For privacy questions, email [EMAIL] or write to the address above. You may also contact us on WhatsApp at +971 50 825 5251."
+              "text": "For privacy questions, email ceo@beosystem.com or write to the address above. You may also contact us on WhatsApp at +971 50 825 5251."
             }
           ],
           "sections": [
@@ -4205,7 +4205,7 @@
                 },
                 {
                   "k": "p",
-                  "text": "You may withdraw consent at any time by contacting us at [EMAIL]. Withdrawal does not affect processing that already took place."
+                  "text": "You may withdraw consent at any time by contacting us at ceo@beosystem.com. Withdrawal does not affect processing that already took place."
                 }
               ]
             },
@@ -4318,7 +4318,7 @@
                 },
                 {
                   "k": "p",
-                  "text": "To exercise these rights, contact us at [EMAIL]. We may need to verify your identity before we respond. We will respond within the time required by law."
+                  "text": "To exercise these rights, contact us at ceo@beosystem.com. We may need to verify your identity before we respond. We will respond within the time required by law."
                 }
               ]
             },
@@ -4352,7 +4352,7 @@
                     "STRATEX DIGITAL FZE LLC",
                     "Trade license no.: 2629813812888",
                     "Registered address: Ajman Free Zone, Ajman, United Arab Emirates",
-                    "Email: [EMAIL]",
+                    "Email: ceo@beosystem.com",
                     "WhatsApp: +971 50 825 5251",
                     "Website: <a1>https://ai4u.ae</a1>"
                   ]
@@ -4441,7 +4441,7 @@
               "blocks": [
                 {
                   "k": "p",
-                  "text": "You may contact us through the Website contact form (name, business name, phone, email, service interest, and message), by WhatsApp at +971 50 825 5251, or at [EMAIL]."
+                  "text": "You may contact us through the Website contact form (name, business name, phone, email, service interest, and message), by WhatsApp at +971 50 825 5251, or at ceo@beosystem.com."
                 },
                 {
                   "k": "p",
@@ -4578,7 +4578,7 @@
                     "STRATEX DIGITAL FZE LLC",
                     "Trade license no.: 2629813812888",
                     "Registered address: Ajman Free Zone, Ajman, United Arab Emirates",
-                    "Email: [EMAIL]",
+                    "Email: ceo@beosystem.com",
                     "WhatsApp: +971 50 825 5251",
                     "Website: <a1>https://ai4u.ae</a1>"
                   ]

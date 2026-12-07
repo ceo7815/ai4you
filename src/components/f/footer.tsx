@@ -1,5 +1,4 @@
 import { Icon } from "./icon";
-import { Rich } from "./rich";
 import { Status } from "./ui";
 import type { Common } from "@/lib/f/content";
 import { serviceSlugs } from "@/lib/services";
@@ -66,9 +65,11 @@ export function Footer({ locale, common, wa }: { locale: string; common: Common;
               </li>
               {/* Hidden until a real address replaces the [EMAIL] placeholder. */}
               {f.email && !f.email.startsWith("[") ? (
-                <li className="f-foot__c">
-                  <Icon name="Mail" size={16} />
-                  <Rich text={f.email} />
+                <li>
+                  <a className="f-foot__c" href={`mailto:${f.email}`} dir="ltr">
+                    <Icon name="Mail" size={16} />
+                    {f.email}
+                  </a>
                 </li>
               ) : null}
               <li>
