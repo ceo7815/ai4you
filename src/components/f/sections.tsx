@@ -263,12 +263,13 @@ function One({ s, ctx }: { s: Section; ctx: Ctx }) {
               return (
                 <article key={i} className="f-case" data-r style={ri(i % 3)}>
                   <div className="f-case__vis">
+                    {it.img && !it.img.startsWith("[") ? (
+                      <span className="f-case__img" aria-hidden>
+                        <Img base={it.img} sizes="(min-width: 1024px) 400px, 100vw" w={864} h={648} widths={[480, 864]} />
+                      </span>
+                    ) : null}
                     <div className="f-case__top">
                       <span className="f-case__tag f-label">{it.industry}</span>
-                      <span className="f-case__ph f-label">
-                        <Icon name="Image" size={14} />
-                        {it.img}
-                      </span>
                     </div>
                     <span className="f-case__mark" aria-hidden>
                       <Icon name={it.icon} size={28} />
@@ -305,6 +306,34 @@ function One({ s, ctx }: { s: Section; ctx: Ctx }) {
           <Cta s={s} ctx={ctx} />
         </Sec>
       );
+
+    case "logos": {
+      const logos = (s.items ?? []) as { name?: string; logo?: string }[];
+      const row = (dup: boolean) => (
+        <ul className="f-logos__row" aria-hidden={dup || undefined}>
+          {logos.map((l, i) => (
+            <li key={i} className="f-logos__item">
+              {l.logo ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={l.logo} alt={dup ? "" : l.name ?? ""} width={28} height={28} loading="lazy" decoding="async" />
+              ) : null}
+              <span>{l.name}</span>
+            </li>
+          ))}
+        </ul>
+      );
+      return (
+        <Sec bg={s.bg} pt={72} pb={72}>
+          <Head index={s.index} eyebrow={s.eyebrow} title={s.title} intro={s.intro} center />
+          <div className="f-logos" data-r>
+            <div className="f-logos__track">
+              {row(false)}
+              {row(true)}
+            </div>
+          </div>
+        </Sec>
+      );
+    }
 
     case "faq": {
       const numbered = ctx.page !== "home";

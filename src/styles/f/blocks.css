@@ -137,3 +137,23 @@ details[open] .f-faq__tog { background: var(--f-deep); border-color: var(--f-dee
 
 .f-sec--srows { padding-top: 28px; }
 @media (min-width: 1024px) { .f-sec--srows { padding-top: 48px; } }
+
+/* Case photos (Tomer 7.12): real photo fills the visual, dark overlay keeps tag and mark readable. */
+.f-case__img { position: absolute; inset: 0; overflow: hidden; }
+.f-case__img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.8s var(--f-ease); }
+.f-case__img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(6 26 54 / 0.55) 0%, rgb(6 26 54 / 0.15) 45%, rgb(6 26 54 / 0.6) 100%); }
+.f-case:hover .f-case__img img { transform: scale(1.06); }
+.f-case__vis:has(.f-case__img) .f-case__tag { background: rgb(6 26 54 / 0.45); backdrop-filter: blur(6px); }
+.f-case__vis:has(.f-case__img) .f-case__mark { background: rgb(6 26 54 / 0.45); backdrop-filter: blur(6px); color: #fff; }
+
+/* Logo strip: CSS-only marquee, duplicated row for a seamless loop. */
+.f-logos { position: relative; overflow: hidden; margin-top: 40px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.f-logos__track { display: flex; width: max-content; animation: f-marquee 40s linear infinite; }
+.f-logos:hover .f-logos__track { animation-play-state: paused; }
+.f-logos__row { display: flex; gap: 16px; margin: 0; padding: 0 8px; list-style: none; }
+.f-logos__item { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 999px; background: rgb(255 255 255 / 0.8); border: 1px solid var(--f-glass-edge); box-shadow: 0 10px 28px rgb(13 74 143 / 0.06); white-space: nowrap; font-weight: 600; font-size: 15px; color: var(--f-deep); }
+.f-logos__item img { width: 24px; height: 24px; opacity: 0.85; }
+@keyframes f-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+/* Always moves right-to-left (Tomer’s brief), also on /ar. */
+.f-logos__track { direction: ltr; }
+@media (prefers-reduced-motion: reduce) { .f-logos__track { animation: none; flex-wrap: wrap; width: auto; justify-content: center; } .f-logos__row[aria-hidden] { display: none; } .f-logos__row { flex-wrap: wrap; justify-content: center; } }

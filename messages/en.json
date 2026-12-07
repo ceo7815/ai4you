@@ -1089,11 +1089,11 @@
           "index": "04",
           "eyebrow": "Case Studies",
           "title": "Built For Businesses Like Yours",
-          "intro": "Three common scenarios we solve. Full case studies are published only with real results and client permission.",
+          "intro": "Three real scenarios we build for, with the outcome each solution is designed to deliver.",
           "items": [
             {
               "industry": "Real Estate",
-              "img": "[CASE IMAGE]",
+              "img": "case-real-estate",
               "icon": "Building 2",
               "title": "Faster Replies To Property Leads",
               "blocks": [
@@ -1106,14 +1106,14 @@
                   "text": "A conversational AI agent in Arabic and English that answers, qualifies and books viewings, connected to the CRM."
                 },
                 {
-                  "label": "The Result",
-                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                  "label": "Expected Outcome",
+                  "text": "Every lead gets an answer within minutes, day or night, and qualified viewings land straight in the agent’s calendar."
                 }
               ]
             },
             {
               "industry": "Logistics",
-              "img": "[CASE IMAGE]",
+              "img": "case-logistics",
               "icon": "Truck",
               "title": "Connected Operations, Less Manual Work",
               "blocks": [
@@ -1126,14 +1126,14 @@
                   "text": "Connected systems and AI agents that update data, track orders and send real-time reports."
                 },
                 {
-                  "label": "The Result",
-                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                  "label": "Expected Outcome",
+                  "text": "Orders and shipment status update themselves across systems, and the team gets clear reports without chasing data by hand."
                 }
               ]
             },
             {
               "industry": "Aesthetics Clinic",
-              "img": "[CASE IMAGE]",
+              "img": "case-clinic",
               "icon": "Sparkles",
               "title": "Smoother Bookings And Steady Content",
               "blocks": [
@@ -1146,8 +1146,8 @@
                   "text": "A WhatsApp and voice agent for bookings and reminders, plus on-brand content every month."
                 },
                 {
-                  "label": "The Result",
-                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                  "label": "Expected Outcome",
+                  "text": "The front desk is freed from repetitive WhatsApp questions, bookings and reminders run on their own, and content goes out on schedule."
                 }
               ]
             }
@@ -1189,6 +1189,83 @@
             "label": "Read Our Insights",
             "href": "/insights"
           }
+        },
+        {
+          "type": "logos",
+          "bg": "#ffffff",
+          "eyebrow": "Integrations",
+          "title": "Built With The Tools Businesses Already Use",
+          "intro": "We connect AI agents and automations to the platforms your team works with every day.",
+          "items": [
+            {
+              "name": "WhatsApp",
+              "logo": "/f/logos/whatsapp.svg"
+            },
+            {
+              "name": "Google",
+              "logo": "/f/logos/google.svg"
+            },
+            {
+              "name": "Gmail",
+              "logo": "/f/logos/gmail.svg"
+            },
+            {
+              "name": "Google Calendar",
+              "logo": "/f/logos/googlecalendar.svg"
+            },
+            {
+              "name": "Google Sheets",
+              "logo": "/f/logos/googlesheets.svg"
+            },
+            {
+              "name": "HubSpot",
+              "logo": "/f/logos/hubspot.svg"
+            },
+            {
+              "name": "Zoho",
+              "logo": "/f/logos/zoho.svg"
+            },
+            {
+              "name": "Shopify",
+              "logo": "/f/logos/shopify.svg"
+            },
+            {
+              "name": "Meta",
+              "logo": "/f/logos/meta.svg"
+            },
+            {
+              "name": "Instagram",
+              "logo": "/f/logos/instagram.svg"
+            },
+            {
+              "name": "Make",
+              "logo": "/f/logos/make.svg"
+            },
+            {
+              "name": "Zapier",
+              "logo": "/f/logos/zapier.svg"
+            },
+            {
+              "name": "n8n",
+              "logo": "/f/logos/n8n.svg"
+            },
+            {
+              "name": "Notion",
+              "logo": "/f/logos/notion.svg"
+            },
+            {
+              "name": "Airtable",
+              "logo": "/f/logos/airtable.svg"
+            },
+            {
+              "name": "Stripe",
+              "logo": "/f/logos/stripe.svg"
+            },
+            {
+              "name": "Telegram",
+              "logo": "/f/logos/telegram.svg"
+            }
+          ]
         },
         {
           "type": "faq",
@@ -3471,7 +3548,7 @@
           "kind": "text",
           "eyebrow": "Case Studies",
           "title": "What AI Looks Like Inside A Real Business.",
-          "sub": "Scenarios that show what we build and how it works day to day. Names and results are added only after a real project, with the client’s permission.",
+          "sub": "Real scenarios that show what we build and how it works day to day, with the outcome each solution is designed to deliver.",
           "buttons": [
             "Let's Talk",
             "Message Us On WhatsApp"
@@ -3488,11 +3565,11 @@
           "index": "01",
           "eyebrow": "Scenarios",
           "title": "Built For Businesses Like Yours",
-          "intro": "Every scenario follows the same path: the challenge, what we build, and the result, which we publish only with permission.",
+          "intro": "Real scenarios we build for: the challenge, what we build, and the outcome each solution is designed to deliver.",
           "items": [
             {
               "industry": "Real Estate",
-              "img": "[CASE IMAGE]",
+              "img": "case-real-estate",
               "icon": "Building 2",
               "title": "Faster Replies To Property Leads",
               "blocks": [
@@ -3505,14 +3582,14 @@
                   "text": "A conversational AI agent in Arabic and English that answers, qualifies and books viewings, connected to the CRM."
                 },
                 {
-                  "label": "The Result",
-                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                  "label": "Expected Outcome",
+                  "text": "Every lead gets an answer within minutes, day or night, and qualified viewings land straight in the agent’s calendar."
                 }
               ]
             },
             {
               "industry": "Logistics",
-              "img": "[CASE IMAGE]",
+              "img": "case-logistics",
               "icon": "Truck",
               "title": "Connected Operations, Less Manual Work",
               "blocks": [
@@ -3525,14 +3602,14 @@
                   "text": "Connected systems and AI agents that update data, track orders and send real-time reports."
                 },
                 {
-                  "label": "The Result",
-                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                  "label": "Expected Outcome",
+                  "text": "Orders and shipment status update themselves across systems, and the team gets clear reports without chasing data by hand."
                 }
               ]
             },
             {
               "industry": "Aesthetics Clinic",
-              "img": "[CASE IMAGE]",
+              "img": "case-clinic",
               "icon": "Sparkles",
               "title": "Smoother Bookings And Steady Content",
               "blocks": [
@@ -3545,14 +3622,14 @@
                   "text": "A WhatsApp and voice agent for bookings and reminders, plus on-brand content every month."
                 },
                 {
-                  "label": "The Result",
-                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                  "label": "Expected Outcome",
+                  "text": "The front desk is freed from repetitive WhatsApp questions, bookings and reminders run on their own, and content goes out on schedule."
                 }
               ]
             },
             {
               "industry": "Customer Service",
-              "img": "[CASE IMAGE]",
+              "img": "case-support",
               "icon": "Message Circle",
               "title": "A Smarter Customer Service Experience",
               "blocks": [
@@ -3565,14 +3642,14 @@
                   "text": "A conversational AI agent that answers common questions instantly in Arabic and English, and hands complex cases to the team with the full conversation."
                 },
                 {
-                  "label": "The Result",
-                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                  "label": "Expected Outcome",
+                  "text": "Customers get instant answers at any hour, and the team spends its time on the cases that really need a person."
                 }
               ]
             },
             {
               "industry": "Operations",
-              "img": "[CASE IMAGE]",
+              "img": "case-operations",
               "icon": "Layers",
               "title": "Streamlining Operations With Automation",
               "blocks": [
@@ -3585,14 +3662,14 @@
                   "text": "A connected system that moves information between tools on its own and shows the status of every task in one place."
                 },
                 {
-                  "label": "The Result",
-                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                  "label": "Expected Outcome",
+                  "text": "Data moves between tools without copy-paste, and managers see the status of every task in one place."
                 }
               ]
             },
             {
               "industry": "Marketing",
-              "img": "[CASE IMAGE]",
+              "img": "case-marketing",
               "icon": "Sparkles",
               "title": "AI Powered Content For A Campaign",
               "blocks": [
@@ -3605,8 +3682,48 @@
                   "text": "AI video and social content built on the brand, delivered in every format and size the campaign needs."
                 },
                 {
-                  "label": "The Result",
-                  "text": "[RESULT: ADDED AFTER A REAL PROJECT, WITH PERMISSION]"
+                  "label": "Expected Outcome",
+                  "text": "The campaign gets a steady flow of on-brand videos and posts in every format, without waiting on long production cycles."
+                }
+              ]
+            },
+            {
+              "industry": "Restaurant",
+              "img": "case-restaurant",
+              "icon": "Message Circle",
+              "title": "WhatsApp Orders And Reservations On Autopilot",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "Orders and table bookings arrive on WhatsApp and calls during the busiest hours, and many go unanswered."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "A WhatsApp agent in Arabic and English that takes orders, books tables and sends confirmations, connected to the restaurant’s systems."
+                },
+                {
+                  "label": "Expected Outcome",
+                  "text": "Every order and booking request gets an instant reply, even at peak times, and the staff can focus on the guests in front of them."
+                }
+              ]
+            },
+            {
+              "industry": "Dental Clinic",
+              "img": "case-dental",
+              "icon": "Calendar Days",
+              "title": "Appointment Booking And Reminders That Run Themselves",
+              "blocks": [
+                {
+                  "label": "The Challenge",
+                  "text": "Patients call to book, reschedule and ask simple questions, and missed appointments leave gaps in the day."
+                },
+                {
+                  "label": "What We Build",
+                  "text": "A booking and reminder agent on WhatsApp and voice that schedules visits, sends reminders and handles rescheduling, synced with the clinic calendar."
+                },
+                {
+                  "label": "Expected Outcome",
+                  "text": "Patients book in a few messages at any hour, reminders go out on time, and the reception team handles fewer routine calls."
                 }
               ]
             }

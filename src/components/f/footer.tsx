@@ -64,10 +64,13 @@ export function Footer({ locale, common, wa }: { locale: string; common: Common;
                   <span dir="ltr">{f.phone}</span>
                 </a>
               </li>
-              <li className="f-foot__c">
-                <Icon name="Mail" size={16} />
-                <Rich text={f.email} />
-              </li>
+              {/* Hidden until a real address replaces the [EMAIL] placeholder. */}
+              {f.email && !f.email.startsWith("[") ? (
+                <li className="f-foot__c">
+                  <Icon name="Mail" size={16} />
+                  <Rich text={f.email} />
+                </li>
+              ) : null}
               <li>
                 <a className="f-foot__c" href="https://ai4u.ae" dir="ltr">
                   <Icon name="Globe" size={16} />

@@ -42,6 +42,15 @@ export function Hub({ hub, locale }: { hub: Common["hub"]; locale: string }) {
           <g key={i}>
             <line x1={C[0]} y1={C[1]} x2={x} y2={y} stroke={`url(#f-hl-${i})`} strokeWidth="1.5" />
             <path className="f-hub__pulse" d={`M${C[0]} ${C[1]}L${x} ${y}`} stroke="#31b9ff" strokeWidth="2.5" strokeLinecap="round" fill="none" style={{ ["--d" as string]: i }} />
+            {/* Data flowing: one dot node -> core, one core -> node, staggered per connector. */}
+            <circle className="f-hub__dot" r="4" fill="#31b9ff">
+              <animateMotion dur={`${2.6 + (i % 3) * 0.5}s`} begin={`${i * 0.55}s`} repeatCount="indefinite" path={`M${x} ${y}L${C[0]} ${C[1]}`} />
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur={`${2.6 + (i % 3) * 0.5}s`} begin={`${i * 0.55}s`} repeatCount="indefinite" />
+            </circle>
+            <circle className="f-hub__dot f-hub__dot--out" r="3" fill="#0d4a8f">
+              <animateMotion dur={`${3.4 + (i % 2) * 0.6}s`} begin={`${1.3 + i * 0.7}s`} repeatCount="indefinite" path={`M${C[0]} ${C[1]}L${x} ${y}`} />
+              <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.2;0.85;1" dur={`${3.4 + (i % 2) * 0.6}s`} begin={`${1.3 + i * 0.7}s`} repeatCount="indefinite" />
+            </circle>
           </g>
         ))}
       </svg>

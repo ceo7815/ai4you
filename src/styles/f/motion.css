@@ -17,4 +17,15 @@ html.js [data-r][data-in]:is(.f-scard, .f-case, .f-card, .f-feat, .f-pcard, .f-i
   html.js .f-rail__track { transform: none; }
   .f-hub__pulse { opacity: 0; }
   .f-hub__glow { opacity: 1; }
+  .f-hub__dot { display: none; }
+  .f-node .f-chip::after { display: none; }
 }
+/* Live hub (Tomer 7.12): dots travel the connectors; nodes breathe. */
+.f-hub__dot { opacity: 0; filter: drop-shadow(0 0 4px rgb(49 185 255 / 0.9)); }
+@keyframes f-ping { 0% { transform: scale(1); opacity: 0.55; } 70%, 100% { transform: scale(1.7); opacity: 0; } }
+.f-node .f-chip { position: relative; }
+.f-node .f-chip::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 1.5px solid rgb(49 185 255 / 0.7); animation: f-ping 3.2s ease-out infinite; pointer-events: none; }
+.f-node:nth-of-type(2) .f-chip::after { animation-delay: 0.6s; }
+.f-node:nth-of-type(3) .f-chip::after { animation-delay: 1.2s; }
+.f-node:nth-of-type(4) .f-chip::after { animation-delay: 1.8s; }
+.f-node:nth-of-type(5) .f-chip::after { animation-delay: 2.4s; }
