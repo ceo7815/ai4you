@@ -273,3 +273,6 @@ Next.js App Router (SSG/ISR) · TypeScript strict · Tailwind CSS v4 (logical pr
 - Logos: Or's SVG files in public/f/brands/ with the background rect removed and the viewBox tightened to the artwork (artwork unchanged). Six files also had a bare "&" in <desc>, escaped to &amp;.
 - Home: the tools marquee above the FAQ is replaced by the 20 brand logos (tool logo files kept in public/f/logos, unused).
 - Arabic for the case-studies page and the home marquee heading is a new translation: UNVERIFIED, pending Thomas.
+
+## 2026-12-07: logos v2 (branch feat/ai4u-logos-v2)
+- The 20 brand logos in public/f/brands/ are replaced with 20 newly designed demo logos (hand-written SVG, wordmarks converted to paths, no external fonts, no background rect, tight viewBox). Same slugs, names, regions and industries. Demo only, approved by Or.
