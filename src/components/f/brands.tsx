@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Icon } from "./icon";
 
 export type Brand = {
@@ -18,7 +18,7 @@ export function BrandLogo({ b, eager }: { b: Brand; eager?: boolean }) {
   return (
     <span className="f-brand__logo">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={`/f/brands/${b.slug}.svg`} alt={`${b.name} logo`} width={300} height={105} loading={eager ? "eager" : "lazy"} decoding="async" />
+      <img src={`/f/brands/${b.slug}.svg`} alt={`${b.name} logo`} width={300} height={60} loading={eager ? "eager" : "lazy"} decoding="async" />
     </span>
   );
 }
@@ -67,8 +67,8 @@ export function BrandShowcase({ brands, regions, industries, t }: { brands: Bran
       </div>
       <p className="f-sm f-brands__count" aria-live="polite">{t.count.replace("{n}", String(shown.length))}</p>
       <ul className="f-brands__grid" role="list">
-        {brands.map((b) => (
-          <li key={b.slug} className="f-brand" hidden={!visible.has(b.slug)}>
+        {brands.map((b, idx) => (
+          <li key={b.slug} className="f-brand" hidden={!visible.has(b.slug)} style={{ "--i": idx } as CSSProperties}>
             <button type="button" className="f-brand__btn" onClick={() => setOpen(b)} aria-haspopup="dialog">
               <BrandLogo b={b} />
               <span className="f-brand__name">{b.name}</span>

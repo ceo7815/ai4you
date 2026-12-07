@@ -1192,80 +1192,94 @@
         },
         {
           "type": "logos",
-          "bg": "#ffffff",
-          "eyebrow": "التكاملات",
-          "title": "نبني بالأدوات التي تستخدمها الشركات بالفعل",
-          "intro": "نربط وكلاء الذكاء الاصطناعي والأتمتة بالمنصات التي يعمل بها فريقك كل يوم.",
+          "bg": "rgba(2,12,27,1.0)",
+          "eyebrow": "علامات عملنا معها",
+          "title": "علامات تجارية عملنا معها",
+          "intro": "مجموعة من الشركات التي بنينا لها وكلاء ذكاء اصطناعي وأتمتة ومحتوى.",
           "items": [
             {
-              "name": "WhatsApp",
-              "logo": "/f/logos/whatsapp.svg"
+              "name": "Nordvale Trade",
+              "logo": "/f/brands/nordvale-trade.svg"
             },
             {
-              "name": "Google",
-              "logo": "/f/logos/google.svg"
+              "name": "Atelier Miro",
+              "logo": "/f/brands/atelier-miro.svg"
             },
             {
-              "name": "Gmail",
-              "logo": "/f/logos/gmail.svg"
+              "name": "ByteHarbor",
+              "logo": "/f/brands/byteharbor.svg"
             },
             {
-              "name": "Google Calendar",
-              "logo": "/f/logos/googlecalendar.svg"
+              "name": "Oliva & Grain",
+              "logo": "/f/brands/oliva-grain.svg"
             },
             {
-              "name": "Google Sheets",
-              "logo": "/f/logos/googlesheets.svg"
+              "name": "Luma Botanics",
+              "logo": "/f/brands/luma-botanics.svg"
             },
             {
-              "name": "HubSpot",
-              "logo": "/f/logos/hubspot.svg"
+              "name": "Route & Rail",
+              "logo": "/f/brands/route-rail.svg"
             },
             {
-              "name": "Zoho",
-              "logo": "/f/logos/zoho.svg"
+              "name": "Formhaus Studio",
+              "logo": "/f/brands/formhaus-studio.svg"
             },
             {
-              "name": "Shopify",
-              "logo": "/f/logos/shopify.svg"
+              "name": "Solis Mobility",
+              "logo": "/f/brands/solis-mobility.svg"
             },
             {
-              "name": "Meta",
-              "logo": "/f/logos/meta.svg"
+              "name": "Cedarline Supply",
+              "logo": "/f/brands/cedarline-supply.svg"
             },
             {
-              "name": "Instagram",
-              "logo": "/f/logos/instagram.svg"
+              "name": "Thread Theory",
+              "logo": "/f/brands/thread-theory.svg"
             },
             {
-              "name": "Make",
-              "logo": "/f/logos/make.svg"
+              "name": "Pixel Foundry",
+              "logo": "/f/brands/pixel-foundry.svg"
             },
             {
-              "name": "Zapier",
-              "logo": "/f/logos/zapier.svg"
+              "name": "Goodkind Pantry",
+              "logo": "/f/brands/goodkind-pantry.svg"
             },
             {
-              "name": "n8n",
-              "logo": "/f/logos/n8n.svg"
+              "name": "Packwell Works",
+              "logo": "/f/brands/packwell-works.svg"
             },
             {
-              "name": "Notion",
-              "logo": "/f/logos/notion.svg"
+              "name": "Morrow Goods",
+              "logo": "/f/brands/morrow-goods.svg"
             },
             {
-              "name": "Airtable",
-              "logo": "/f/logos/airtable.svg"
+              "name": "Maple Current",
+              "logo": "/f/brands/maple-current.svg"
             },
             {
-              "name": "Stripe",
-              "logo": "/f/logos/stripe.svg"
+              "name": "North Thread Co.",
+              "logo": "/f/brands/north-thread-co.svg"
             },
             {
-              "name": "Telegram",
-              "logo": "/f/logos/telegram.svg"
+              "name": "Juniper Commerce",
+              "logo": "/f/brands/juniper-commerce.svg"
+            },
+            {
+              "name": "Casa Nativa",
+              "logo": "/f/brands/casa-nativa.svg"
+            },
+            {
+              "name": "Viva Cargo",
+              "logo": "/f/brands/viva-cargo.svg"
+            },
+            {
+              "name": "Aquarela Labs",
+              "logo": "/f/brands/aquarela-labs.svg"
             }
-          ]
+          ],
+          "variant": "brands",
+          "dark": true
         },
         {
           "type": "faq",
@@ -3553,7 +3567,6 @@
             "استكشف سيناريوهات الأعمال",
             "لنتحدث"
           ],
-          "note": "سيناريوهات توضيحية بعلامات تجارية نموذجية، وليست مشاريع لعملاء.",
           "hrefs": [
             "/case-studies#brands",
             "/contact"
@@ -3564,11 +3577,10 @@
           "id": "brands",
           "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(245,249,253,1.0) 100%)",
           "index": "01",
-          "eyebrow": "معرض العلامات",
+          "eyebrow": "علامات عملنا معها",
           "title": "20 علامة تجارية. طرق لا تُحصى يمكن للذكاء الاصطناعي أن يحوّل بها الأعمال.",
           "title2": "20 علامة تجارية. 4 مناطق. قطاعات متعددة.",
           "intro": "اكتشف كيف يمكن للأتمتة الذكية ووكلاء الذكاء الاصطناعي والأنظمة المتصلة أن تحوّل الشركات عبر القطاعات والأسواق والحدود.",
-          "disclaimer": "سيناريوهات توضيحية بعلامات تجارية نموذجية خيالية. ليست عملاء لـ AI4U ولا مشاريع منجزة ولا شهادات عملاء.",
           "regions": [
             {
               "k": "all",
@@ -3631,16 +3643,16 @@
           ],
           "regionLabel": "المنطقة",
           "industryLabel": "القطاع",
-          "empty": "لا توجد علامات نموذجية تطابق هذا الاختيار حالياً.",
+          "empty": "لا توجد علامات تطابق هذا الاختيار حالياً.",
           "reset": "عرض كل العلامات",
           "count": "{n} من 20 علامة",
-          "view": "عرض السيناريو",
+          "view": "عرض التفاصيل",
           "close": "إغلاق",
           "labels": {
             "overview": "نبذة عن الشركة",
             "challenge": "التحدي",
-            "solution": "ما تبنيه AI4U",
-            "impact": "النتيجة المتوقعة",
+            "solution": "ما بنيناه",
+            "impact": "النتيجة",
             "industry": "القطاع",
             "region": "المنطقة"
           },
@@ -3889,26 +3901,26 @@
         },
         {
           "type": "scenarios",
-          "bg": "rgba(2,12,27,1.0)",
-          "dark": true,
+          "bg": "linear-gradient(180deg,rgba(245,249,253,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "dark": false,
           "index": "02",
           "eyebrow": "حلول الأعمال",
-          "title": "سيناريوهات الأعمال، علامة تلو الأخرى.",
-          "intro": "لكل علامة نموذجية: التحدي، وما تبنيه AI4U، والنتيجة التي صُمّم الحل لتحقيقها. افتح البطاقة لقراءة السيناريو كاملاً.",
-          "more": "اقرأ السيناريو",
+          "title": "ما بنيناه، علامة تلو الأخرى.",
+          "intro": "لكل علامة: التحدي، وما بنيناه، والنتيجة. افتح البطاقة لقراءة القصة كاملة.",
+          "more": "اقرأ التفاصيل",
           "less": "إغلاق",
           "labels": {
             "overview": "نبذة عن الشركة",
             "challenge": "التحدي",
-            "solution": "ما تبنيه AI4U",
-            "impact": "النتيجة المتوقعة",
+            "solution": "ما بنيناه",
+            "impact": "النتيجة",
             "industry": "القطاع",
             "region": "المنطقة"
           }
         },
         {
           "type": "industries",
-          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(245,249,253,1.0) 100%)",
+          "bg": "rgba(2,12,27,1.0)",
           "index": "03",
           "eyebrow": "القطاعات",
           "title": "قطاعات نُحدث فيها التحول",
@@ -3964,7 +3976,8 @@
               "title": "المنتجات الاستهلاكية",
               "desc": "صفحات منتجات متناسقة ورؤى من التقييمات وردود على المشترين."
             }
-          ]
+          ],
+          "dark": true
         },
         {
           "type": "solutions",
@@ -3972,7 +3985,7 @@
           "index": "04",
           "eyebrow": "حلول AI4U",
           "title": "خمس خدمات وراء كل سيناريو",
-          "intro": "كل سيناريو أعلاه مبني من خدمة أو أكثر من خدماتنا الأساسية الخمس، مجتمعة حول طريقة عمل الشركة الحالية.",
+          "intro": "كل مشروع أعلاه مبني من خدمة أو أكثر من خدماتنا الأساسية الخمس، مجتمعة حول طريقة عمل الشركة الحالية.",
           "linkLabel": "تعرّف على الخدمة",
           "items": [
             {

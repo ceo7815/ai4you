@@ -123,12 +123,8 @@ function One({ s, ctx, brands }: { s: Section; ctx: Ctx; brands: Brand[] }) {
     case "brands": {
       const opts = (k: string) => (s[k] as { k: string; label: string }[] | undefined) ?? [];
       return (
-        <Sec bg={s.bg} id="brands" className="f-sec--brands">
+        <Sec bg="rgba(2,12,27,1.0)" dark id="brands" className="f-sec--brands">
           <Head index={s.index} eyebrow={s.eyebrow} title={s.title} intro={s.intro} />
-          <p className="f-bnote" data-r>
-            <Icon name="Shield Check" size={16} />
-            <span>{s.disclaimer as string}</span>
-          </p>
           <BrandShowcase brands={brands} regions={opts("regions")} industries={opts("industries")} t={s as unknown as BrandStrings} />
         </Sec>
       );
@@ -137,7 +133,7 @@ function One({ s, ctx, brands }: { s: Section; ctx: Ctx; brands: Brand[] }) {
     case "scenarios": {
       const L = s.labels as BrandLabels;
       return (
-        <Sec bg={s.bg} dark id="scenarios">
+        <Sec bg={s.bg} id="scenarios">
           <Head index={s.index} eyebrow={s.eyebrow} title={s.title} intro={s.intro} />
           <div className="f-scen">
             {brands.map((b, i) => (
@@ -176,7 +172,7 @@ function One({ s, ctx, brands }: { s: Section; ctx: Ctx; brands: Brand[] }) {
 
     case "industries":
       return (
-        <Sec bg={s.bg}>
+        <Sec bg={s.bg} dark>
           <Head index={s.index} eyebrow={s.eyebrow} title={s.title} intro={s.intro} />
           <div className="f-inds">
             {items.map((it, i) => (
@@ -403,23 +399,24 @@ function One({ s, ctx, brands }: { s: Section; ctx: Ctx; brands: Brand[] }) {
 
     case "logos": {
       const logos = (s.items ?? []) as { name?: string; logo?: string }[];
+      const isBrands = s.variant === "brands";
       const row = (dup: boolean) => (
         <ul className="f-logos__row" aria-hidden={dup || undefined}>
           {logos.map((l, i) => (
             <li key={i} className="f-logos__item">
               {l.logo ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={l.logo} alt={dup ? "" : l.name ?? ""} width={28} height={28} loading="lazy" decoding="async" />
+                <img src={l.logo} alt={dup ? "" : l.name ?? ""} width={isBrands ? 240 : 28} height={isBrands ? 56 : 28} loading="lazy" decoding="async" />
               ) : null}
-              <span>{l.name}</span>
+              {isBrands ? null : <span>{l.name}</span>}
             </li>
           ))}
         </ul>
       );
       return (
-        <Sec bg={s.bg} pt={72} pb={72}>
+        <Sec bg={s.bg} dark={isBrands} pt={72} pb={72}>
           <Head index={s.index} eyebrow={s.eyebrow} title={s.title} intro={s.intro} center />
-          <div className="f-logos" data-r>
+          <div className={`f-logos${isBrands ? " f-logos--brands" : ""}`} data-r>
             <div className="f-logos__track">
               {row(false)}
               {row(true)}

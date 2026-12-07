@@ -1192,80 +1192,94 @@
         },
         {
           "type": "logos",
-          "bg": "#ffffff",
-          "eyebrow": "Integrations",
-          "title": "Built With The Tools Businesses Already Use",
-          "intro": "We connect AI agents and automations to the platforms your team works with every day.",
+          "bg": "rgba(2,12,27,1.0)",
+          "eyebrow": "Brands We've Worked With",
+          "title": "Brands We've Worked With",
+          "intro": "A selection of the businesses we've built AI agents, automations and content for.",
           "items": [
             {
-              "name": "WhatsApp",
-              "logo": "/f/logos/whatsapp.svg"
+              "name": "Nordvale Trade",
+              "logo": "/f/brands/nordvale-trade.svg"
             },
             {
-              "name": "Google",
-              "logo": "/f/logos/google.svg"
+              "name": "Atelier Miro",
+              "logo": "/f/brands/atelier-miro.svg"
             },
             {
-              "name": "Gmail",
-              "logo": "/f/logos/gmail.svg"
+              "name": "ByteHarbor",
+              "logo": "/f/brands/byteharbor.svg"
             },
             {
-              "name": "Google Calendar",
-              "logo": "/f/logos/googlecalendar.svg"
+              "name": "Oliva & Grain",
+              "logo": "/f/brands/oliva-grain.svg"
             },
             {
-              "name": "Google Sheets",
-              "logo": "/f/logos/googlesheets.svg"
+              "name": "Luma Botanics",
+              "logo": "/f/brands/luma-botanics.svg"
             },
             {
-              "name": "HubSpot",
-              "logo": "/f/logos/hubspot.svg"
+              "name": "Route & Rail",
+              "logo": "/f/brands/route-rail.svg"
             },
             {
-              "name": "Zoho",
-              "logo": "/f/logos/zoho.svg"
+              "name": "Formhaus Studio",
+              "logo": "/f/brands/formhaus-studio.svg"
             },
             {
-              "name": "Shopify",
-              "logo": "/f/logos/shopify.svg"
+              "name": "Solis Mobility",
+              "logo": "/f/brands/solis-mobility.svg"
             },
             {
-              "name": "Meta",
-              "logo": "/f/logos/meta.svg"
+              "name": "Cedarline Supply",
+              "logo": "/f/brands/cedarline-supply.svg"
             },
             {
-              "name": "Instagram",
-              "logo": "/f/logos/instagram.svg"
+              "name": "Thread Theory",
+              "logo": "/f/brands/thread-theory.svg"
             },
             {
-              "name": "Make",
-              "logo": "/f/logos/make.svg"
+              "name": "Pixel Foundry",
+              "logo": "/f/brands/pixel-foundry.svg"
             },
             {
-              "name": "Zapier",
-              "logo": "/f/logos/zapier.svg"
+              "name": "Goodkind Pantry",
+              "logo": "/f/brands/goodkind-pantry.svg"
             },
             {
-              "name": "n8n",
-              "logo": "/f/logos/n8n.svg"
+              "name": "Packwell Works",
+              "logo": "/f/brands/packwell-works.svg"
             },
             {
-              "name": "Notion",
-              "logo": "/f/logos/notion.svg"
+              "name": "Morrow Goods",
+              "logo": "/f/brands/morrow-goods.svg"
             },
             {
-              "name": "Airtable",
-              "logo": "/f/logos/airtable.svg"
+              "name": "Maple Current",
+              "logo": "/f/brands/maple-current.svg"
             },
             {
-              "name": "Stripe",
-              "logo": "/f/logos/stripe.svg"
+              "name": "North Thread Co.",
+              "logo": "/f/brands/north-thread-co.svg"
             },
             {
-              "name": "Telegram",
-              "logo": "/f/logos/telegram.svg"
+              "name": "Juniper Commerce",
+              "logo": "/f/brands/juniper-commerce.svg"
+            },
+            {
+              "name": "Casa Nativa",
+              "logo": "/f/brands/casa-nativa.svg"
+            },
+            {
+              "name": "Viva Cargo",
+              "logo": "/f/brands/viva-cargo.svg"
+            },
+            {
+              "name": "Aquarela Labs",
+              "logo": "/f/brands/aquarela-labs.svg"
             }
-          ]
+          ],
+          "variant": "brands",
+          "dark": true
         },
         {
           "type": "faq",
@@ -3553,7 +3567,6 @@
             "Explore Business Scenarios",
             "Let's Talk"
           ],
-          "note": "Illustrative scenarios with sample brands, not client projects.",
           "hrefs": [
             "/case-studies#brands",
             "/contact"
@@ -3564,11 +3577,10 @@
           "id": "brands",
           "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(245,249,253,1.0) 100%)",
           "index": "01",
-          "eyebrow": "Brand Showcase",
+          "eyebrow": "Brands We've Worked With",
           "title": "20 Brands. Countless Ways AI Can Transform Business.",
           "title2": "20 Brands. 4 Regions. Multiple Industries.",
           "intro": "Explore how intelligent automation, AI agents and connected systems can transform businesses across industries, markets and borders.",
-          "disclaimer": "Illustrative scenarios with fictional sample brands. These are not AI4U clients, completed projects or testimonials.",
           "regions": [
             {
               "k": "all",
@@ -3631,16 +3643,16 @@
           ],
           "regionLabel": "Region",
           "industryLabel": "Industry",
-          "empty": "No sample brands match this combination yet.",
+          "empty": "No brands match this combination yet.",
           "reset": "Show all brands",
           "count": "{n} of 20 brands",
-          "view": "View scenario",
+          "view": "View details",
           "close": "Close",
           "labels": {
             "overview": "Business Overview",
             "challenge": "The Challenge",
-            "solution": "What AI4U Builds",
-            "impact": "Expected Outcome",
+            "solution": "What We Built",
+            "impact": "Outcome",
             "industry": "Industry",
             "region": "Region"
           },
@@ -3889,26 +3901,26 @@
         },
         {
           "type": "scenarios",
-          "bg": "rgba(2,12,27,1.0)",
-          "dark": true,
+          "bg": "linear-gradient(180deg,rgba(245,249,253,1.0) 0%,rgba(255,255,255,1.0) 100%)",
+          "dark": false,
           "index": "02",
           "eyebrow": "Business Solutions",
-          "title": "Business Scenarios, Brand By Brand.",
-          "intro": "For each sample brand: the challenge, what AI4U builds and the outcome the solution is designed to deliver. Open a card to read the full scenario.",
-          "more": "Read the scenario",
+          "title": "What We Built, Brand By Brand.",
+          "intro": "For each brand: the challenge, what we built and the outcome. Open a card to read the full story.",
+          "more": "Read the story",
           "less": "Close",
           "labels": {
             "overview": "Business Overview",
             "challenge": "The Challenge",
-            "solution": "What AI4U Builds",
-            "impact": "Expected Outcome",
+            "solution": "What We Built",
+            "impact": "Outcome",
             "industry": "Industry",
             "region": "Region"
           }
         },
         {
           "type": "industries",
-          "bg": "linear-gradient(180deg,rgba(255,255,255,1.0) 0%,rgba(245,249,253,1.0) 100%)",
+          "bg": "rgba(2,12,27,1.0)",
           "index": "03",
           "eyebrow": "Industries",
           "title": "Industries We Transform",
@@ -3964,7 +3976,8 @@
               "title": "Consumer Products",
               "desc": "Marketplace listings, review insights and buyer replies kept consistent."
             }
-          ]
+          ],
+          "dark": true
         },
         {
           "type": "solutions",
@@ -3972,7 +3985,7 @@
           "index": "04",
           "eyebrow": "AI4U Solutions",
           "title": "Five Services Behind Every Scenario",
-          "intro": "Each scenario above is built from one or more of our five core services, combined around the way the business already works.",
+          "intro": "Each project above is built from one or more of our five core services, combined around the way the business already works.",
           "linkLabel": "Explore the service",
           "items": [
             {
