@@ -1,0 +1,19 @@
+/* Button hover colours (Tomer, 2.12). Kept in its own file so ui.css stays untouched.
+   Conversation buttons (WhatsApp, and Let's Talk, the solid buttons that link to /contact) turn WhatsApp green.
+   Other buttons turn blue on light backgrounds and white on dark ones. */
+.f-btn { transition: background-color 0.25s var(--f-ease), color 0.25s var(--f-ease), border-color 0.25s var(--f-ease), box-shadow 0.25s var(--f-ease), filter 0.25s var(--f-ease); }
+
+.f-btn--primary:hover, .f-btn--primary:focus-visible { background: #0a3c75; border-color: #0a3c75; color: #fff; }
+.f-btn--glass:hover, .f-btn--glass:focus-visible,
+.f-btn--white:hover, .f-btn--white:focus-visible,
+.f-btn--sky:hover, .f-btn--sky:focus-visible { background: #0d4a8f; border-color: #0d4a8f; color: #fff; filter: none; }
+.f-btn--ghost:hover, .f-btn--ghost:focus-visible,
+.f-dark .f-btn:hover, .f-dark .f-btn:focus-visible { background: #fff; border-color: #fff; color: #0b0c0e; filter: none; }
+
+a.f-btn[href*="wa.me"]:hover, a.f-btn[href*="wa.me"]:focus-visible,
+a.f-btn:not(.f-btn--glass)[href$="/contact"]:hover, a.f-btn:not(.f-btn--glass)[href$="/contact"]:focus-visible,
+.f-dark a.f-btn[href*="wa.me"]:hover, .f-dark a.f-btn:not(.f-btn--glass)[href$="/contact"]:hover,
+.f-fab:hover, .f-fab:focus-visible {
+  background: #25d366; border-color: #1fb358; color: #0b2e1a; filter: none;
+  box-shadow: 0 10px 28px rgb(37 211 102 / 0.35), inset 0 1px 0 rgb(255 255 255 / 0.25);
+}

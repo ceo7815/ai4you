@@ -6,6 +6,7 @@ import "@/styles/f/sections.css";
 import "@/styles/f/blocks.css";
 import "@/styles/f/pages.css";
 import "@/styles/f/motion.css";
+import "@/styles/f/hover.css";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";

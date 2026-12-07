@@ -12,6 +12,9 @@ export default async function NotFound() {
           <p className="f-lead">{t("notFound.body")}</p>
           <div className="f-hero__actions">
             <Btn href={`/${locale}/contact`}>{t("cta.letsTalk")}</Btn>
+            <Btn href={`/${locale}`} kind="glass">
+              {locale === "ar" ? "الصفحة الرئيسية" : "Home Page"}
+            </Btn>
           </div>
         </div>
       </div>
