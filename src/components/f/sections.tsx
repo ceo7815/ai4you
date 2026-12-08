@@ -5,7 +5,6 @@ import { Btn, Corners, Eyebrow, Head, Sec, SectionCta, Status } from "./ui";
 import { Hero, type Ctx } from "./hero";
 import { ScrollDots } from "./scroll-dots";
 import { InsightsFilter } from "./insights-filter";
-import { BrandLogo, BrandShowcase, type Brand, type BrandLabels, type BrandStrings } from "./brands";
 import type { Block, Item, Section } from "@/lib/f/content";
 import { insightHref, link, serviceIcon } from "@/lib/f/links";
 
@@ -113,101 +112,12 @@ function LegalBlock({ b }: { b: Block }) {
 }
 
 export function Sections({ sections, ctx }: { sections: Section[]; ctx: Ctx }) {
-  const brands = (sections.find((x) => x.type === "brands")?.items ?? []) as unknown as Brand[];
-  return sections.map((s, k) => <One key={k} s={s} ctx={ctx} brands={brands} />);
+  return sections.map((s, k) => <One key={k} s={s} ctx={ctx} />);
 }
 
-function One({ s, ctx, brands }: { s: Section; ctx: Ctx; brands: Brand[] }) {
+function One({ s, ctx }: { s: Section; ctx: Ctx }) {
   const items = s.items ?? [];
   switch (s.type) {
-    case "brands": {
-      const opts = (k: string) => (s[k] as { k: string; label: string }[] | undefined) ?? [];
-      return (
-        <Sec bg="rgba(2,12,27,1.0)" dark id="brands" className="f-sec--brands">
-          <Head index={s.index} eyebrow={s.eyebrow} title={s.title} intro={s.intro} />
-          <BrandShowcase brands={brands} regions={opts("regions")} industries={opts("industries")} t={s as unknown as BrandStrings} />
-        </Sec>
-      );
-    }
-
-    case "scenarios": {
-      const L = s.labels as BrandLabels;
-      return (
-        <Sec bg={s.bg} id="scenarios">
-          <Head index={s.index} eyebrow={s.eyebrow} title={s.title} intro={s.intro} />
-          <div className="f-scen">
-            {brands.map((b, i) => (
-              <details key={b.slug} className="f-scen__c" id={`scenario-${b.slug}`}>
-                <summary className="f-scen__s">
-                  <BrandLogo b={b} />
-                  <span className="f-scen__h">
-                    <span className="f-scen__n f-mono">{String(i + 1).padStart(2, "0")}</span>
-                    <span className="f-scen__name">{b.name}</span>
-                    <span className="f-scen__meta">{b.industry} · {b.regionLabel}</span>
-                  </span>
-                  <span className="f-scen__ch">
-                    <span className="f-label">{L.challenge}</span>
-                    <span>{b.challenge}</span>
-                  </span>
-                  <span className="f-scen__tg f-label">
-                    <span className="f-scen__more">{s.more as string}</span>
-                    <span className="f-scen__less">{s.less as string}</span>
-                    <Icon name="Plus" size={16} />
-                  </span>
-                </summary>
-                <div className="f-scen__b">
-                  {(["overview", "solution", "impact"] as const).map((k) => (
-                    <div key={k} className={`f-scen__blk f-scen__blk--${k}`}>
-                      <span className="f-label">{L[k]}</span>
-                      <p>{b[k]}</p>
-                    </div>
-                  ))}
-                </div>
-              </details>
-            ))}
-          </div>
-        </Sec>
-      );
-    }
-
-    case "industries":
-      return (
-        <Sec bg={s.bg} dark>
-          <Head index={s.index} eyebrow={s.eyebrow} title={s.title} intro={s.intro} />
-          <div className="f-inds">
-            {items.map((it, i) => (
-              <div key={i} className="f-ind" data-r style={ri(i % 5)}>
-                <span className="f-ind__n f-mono">{it.n}</span>
-                <h3 className="f-ind__t">{it.title}</h3>
-                <p className="f-sm">{it.desc}</p>
-              </div>
-            ))}
-          </div>
-        </Sec>
-      );
-
-    case "solutions":
-      return (
-        <Sec bg={s.bg}>
-          <Head index={s.index} eyebrow={s.eyebrow} title={s.title} intro={s.intro} />
-          <div className="f-sols">
-            {items.map((it, i) => (
-              <a key={i} href={`/${ctx.locale}/services/${it.slug}`} className="f-sol" data-r style={ri(i)}>
-                <span className="f-sol__i" aria-hidden>
-                  <Icon name={serviceIcon[it.slug ?? ""]} size={24} />
-                </span>
-                <h3 className="f-h3">{it.title}</h3>
-                <p className="f-sm">{it.desc}</p>
-                <span className="f-sol__l f-label">
-                  {s.linkLabel as string}
-                  <Icon name="Arrow Right" size={14} />
-                </span>
-              </a>
-            ))}
-          </div>
-        </Sec>
-      );
-
     case "hero":
       return <Hero s={s} ctx={ctx} />;
 
@@ -399,24 +309,23 @@ function One({ s, ctx, brands }: { s: Section; ctx: Ctx; brands: Brand[] }) {
 
     case "logos": {
       const logos = (s.items ?? []) as { name?: string; logo?: string }[];
-      const isBrands = s.variant === "brands";
       const row = (dup: boolean) => (
         <ul className="f-logos__row" aria-hidden={dup || undefined}>
           {logos.map((l, i) => (
             <li key={i} className="f-logos__item">
               {l.logo ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={l.logo} alt={dup ? "" : l.name ?? ""} width={isBrands ? 240 : 28} height={isBrands ? 56 : 28} loading="lazy" decoding="async" />
+                <img src={l.logo} alt={dup ? "" : l.name ?? ""} width={28} height={28} loading="lazy" decoding="async" />
               ) : null}
-              {isBrands ? null : <span>{l.name}</span>}
+              <span>{l.name}</span>
             </li>
           ))}
         </ul>
       );
       return (
-        <Sec bg={s.bg} dark={isBrands} pt={72} pb={72}>
+        <Sec bg={s.bg} pt={72} pb={72}>
           <Head index={s.index} eyebrow={s.eyebrow} title={s.title} intro={s.intro} center />
-          <div className={`f-logos${isBrands ? " f-logos--brands" : ""}`} data-r>
+          <div className="f-logos" data-r>
             <div className="f-logos__track">
               {row(false)}
               {row(true)}
