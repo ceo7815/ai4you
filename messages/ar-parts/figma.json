@@ -555,7 +555,7 @@
             "راسلنا عبر واتساب"
           ],
           "note": "جدول زمني وسعر واضحان قبل أن نبدأ. وما نبنيه ملكك.",
-          "img": "svc-agents",
+          "img": "svc-agents-hero",
           "status": "الوكيل متصل",
           "hrefs": [
             "/contact",
@@ -918,7 +918,7 @@
             "راسلنا عبر واتساب"
           ],
           "note": "جدول زمني وسعر واضحان قبل أن نبدأ. وما نبنيه ملكك.",
-          "img": "svc-conversational",
+          "img": "svc-conversational-hero",
           "status": "يردّ الآن",
           "hrefs": [
             "/contact",
@@ -1278,7 +1278,7 @@
             "راسلنا عبر واتساب"
           ],
           "note": "جدول زمني وسعر واضحان قبل أن نبدأ. وما نبنيه ملكك.",
-          "img": "svc-video",
+          "img": "svc-video-hero",
           "status": "جارٍ الإنتاج",
           "hrefs": [
             "/contact",
@@ -1641,7 +1641,7 @@
             "راسلنا عبر واتساب"
           ],
           "note": "جدول زمني وسعر واضحان قبل أن نبدأ. وما نبنيه ملكك.",
-          "img": "svc-systems",
+          "img": "svc-systems-hero",
           "status": "كل الأنظمة متزامنة",
           "hrefs": [
             "/contact",
@@ -2004,7 +2004,7 @@
             "راسلنا عبر واتساب"
           ],
           "note": "جدول زمني وسعر واضحان قبل أن نبدأ. وما نبنيه ملكك.",
-          "img": "svc-strategy",
+          "img": "svc-strategy-hero",
           "status": "الخطة جاهزة",
           "hrefs": [
             "/contact",

@@ -1480,7 +1480,7 @@
             "Message Us On WhatsApp"
           ],
           "note": "Clear timeline and price before we start. You own what we build.",
-          "img": "svc-agents",
+          "img": "svc-agents-hero",
           "status": "Agent Online",
           "hrefs": [
             "/contact",
@@ -1843,7 +1843,7 @@
             "Message Us On WhatsApp"
           ],
           "note": "Clear timeline and price before we start. You own what we build.",
-          "img": "svc-conversational",
+          "img": "svc-conversational-hero",
           "status": "Replying Now",
           "hrefs": [
             "/contact",
@@ -2203,7 +2203,7 @@
             "Message Us On WhatsApp"
           ],
           "note": "Clear timeline and price before we start. You own what we build.",
-          "img": "svc-video",
+          "img": "svc-video-hero",
           "status": "Rendering",
           "hrefs": [
             "/contact",
@@ -2566,7 +2566,7 @@
             "Message Us On WhatsApp"
           ],
           "note": "Clear timeline and price before we start. You own what we build.",
-          "img": "svc-systems",
+          "img": "svc-systems-hero",
           "status": "All Systems Synced",
           "hrefs": [
             "/contact",
@@ -2929,7 +2929,7 @@
             "Message Us On WhatsApp"
           ],
           "note": "Clear timeline and price before we start. You own what we build.",
-          "img": "svc-strategy",
+          "img": "svc-strategy-hero",
           "status": "Plan Ready",
           "hrefs": [
             "/contact",
