@@ -6,6 +6,11 @@
   transition: box-shadow 0.25s var(--f-ease), filter 0.25s var(--f-ease);
 }
 .f-btn--primary { background: var(--f-grad-primary); border-color: var(--f-deep); color: #fff; box-shadow: 0 10px 28px rgb(13 74 143 / 0.28), inset 0 1px 0 rgb(255 255 255 / 0.2); }
+.f-btn.f-btn--primary,
+.f-btn--primary:link,
+.f-btn--primary:visited,
+.f-btn--primary:active,
+.f-btn--primary:focus-visible { color: #fff; }
 .f-btn--primary:hover { box-shadow: 0 12px 36px rgb(13 74 143 / 0.42), 0 0 24px rgb(49 185 255 / 0.25), inset 0 1px 0 rgb(255 255 255 / 0.2); }
 .f-btn--glass { background: rgb(255 255 255 / 0.6); border-color: rgb(13 74 143 / 0.2); color: var(--f-ink); box-shadow: var(--f-shadow-pill), var(--f-inset); }
 .f-btn--glass:hover, .f-btn--white:hover, .f-btn--ghost:hover { filter: brightness(1.04); }

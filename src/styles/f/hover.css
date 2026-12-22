@@ -4,6 +4,7 @@
 .f-btn { transition: background-color 0.25s var(--f-ease), color 0.25s var(--f-ease), border-color 0.25s var(--f-ease), box-shadow 0.25s var(--f-ease), filter 0.25s var(--f-ease); }
 
 .f-btn--primary:hover, .f-btn--primary:focus-visible { background: #0a3c75; border-color: #0a3c75; color: #fff; }
+.f-btn--primary:active, .f-btn--primary:visited { color: #fff; }
 .f-btn--glass:hover, .f-btn--glass:focus-visible,
 .f-btn--white:hover, .f-btn--white:focus-visible,
 .f-btn--sky:hover, .f-btn--sky:focus-visible { background: #0d4a8f; border-color: #0d4a8f; color: #fff; filter: none; }
